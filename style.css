@@ -2564,7 +2564,7 @@ footer {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .preview.is-visible .preview-insight-tag svg {
+  .preview.is-in-view .preview-insight-tag svg {
     animation: starPulse 2.2s ease-in-out infinite;
   }
   .preview .preview-header,

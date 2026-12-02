@@ -9,7 +9,7 @@ const ro = new IntersectionObserver(
 );
 document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
 
-// Hero preview staggered reveal on viewport entry
+// Hero preview staggered reveal + viewport-aware insight typewriter
 const heroPreview = document.querySelector('.preview');
 if (heroPreview) {
   const insightBar = heroPreview.querySelector('.preview-insight');
@@ -17,90 +17,131 @@ if (heroPreview) {
   const reduceMotion = window.matchMedia &&
     window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  function runInsightTypewriter() {
-    if (!insightBar || !insightTextEl || reduceMotion) return;
+  const insights = [
+    {
+      bold: 'Heavy week ahead:',
+      rest: ' Spotify Family and Netflix Standard renew within 7 days (₦2,900 your share).',
+    },
+    {
+      bold: 'Access update needed:',
+      rest: ' Lara opted out of Spotify Family. Update your access notes when ready.',
+    },
+    {
+      bold: '1 response pending:',
+      rest: ' Tunde hasn’t confirmed for Netflix Standard yet. Nudge on WhatsApp in 1 click.',
+    },
+  ];
 
-    const insights = [
-      {
-        bold: 'Heavy week ahead:',
-        rest: ' Spotify Family and Netflix Standard renew within 7 days (₦2,900 your share).',
-      },
-      {
-        bold: 'Access update needed:',
-        rest: ' Lara opted out of Spotify Family. Update your access notes when ready.',
-      },
-      {
-        bold: '1 response pending:',
-        rest: ' Tunde hasn’t confirmed for Netflix Standard yet. Nudge on WhatsApp in 1 click.',
-      },
-    ];
+  let idx = 0;
+  let activeTimeout = null;
+  let activeInterval = null;
+  let isRunning = false;
+  let hasStartedOnce = false;
 
-    let idx = 0;
-
-    function renderSlice(item, count, showCursor) {
-      const full = item.bold + item.rest;
-      const typedBold = full.slice(0, Math.min(count, item.bold.length));
-      const typedRest = count > item.bold.length ? full.slice(item.bold.length, count) : '';
-      const cursor = showCursor ? '<span class="insight-cursor"></span>' : '';
-      insightTextEl.innerHTML =
-        (typedBold ? `<strong>${typedBold}</strong>` : '') + typedRest + cursor;
+  function clearInsightTimers() {
+    if (activeTimeout) {
+      clearTimeout(activeTimeout);
+      activeTimeout = null;
     }
-
-    function triggerShimmer() {
-      insightBar.classList.remove('is-shimmering');
-      void insightBar.offsetWidth;
-      insightBar.classList.add('is-shimmering');
+    if (activeInterval) {
+      clearInterval(activeInterval);
+      activeInterval = null;
     }
+  }
 
-    function typeCurrent() {
-      const item = insights[idx];
-      const fullLen = item.bold.length + item.rest.length;
-      let count = 0;
-      renderSlice(item, 0, true);
+  function renderSlice(item, count, showCursor) {
+    const full = item.bold + item.rest;
+    const typedBold = full.slice(0, Math.min(count, item.bold.length));
+    const typedRest = count > item.bold.length ? full.slice(item.bold.length, count) : '';
+    const cursor = showCursor ? '<span class="insight-cursor"></span>' : '';
+    insightTextEl.innerHTML =
+      (typedBold ? `<strong>${typedBold}</strong>` : '') + typedRest + cursor;
+  }
 
-      const typeTimer = setInterval(() => {
-        count += 1;
-        if (count < fullLen) {
-          renderSlice(item, count, true);
-        } else {
-          clearInterval(typeTimer);
-          renderSlice(item, fullLen, false);
-          triggerShimmer();
-          setTimeout(() => eraseCurrent(item, fullLen), 3200);
-        }
-      }, 18);
-    }
+  function triggerShimmer() {
+    insightBar.classList.remove('is-shimmering');
+    void insightBar.offsetWidth;
+    insightBar.classList.add('is-shimmering');
+  }
 
-    function eraseCurrent(item, startCount) {
-      let count = startCount;
-      renderSlice(item, count, true);
+  function typeCurrent() {
+    if (!isRunning) return;
+    const item = insights[idx];
+    const fullLen = item.bold.length + item.rest.length;
+    let count = 0;
+    renderSlice(item, 0, true);
 
-      const eraseTimer = setInterval(() => {
-        count = Math.max(0, count - 2);
+    activeInterval = setInterval(() => {
+      if (!isRunning) {
+        clearInsightTimers();
+        return;
+      }
+      count += 1;
+      if (count < fullLen) {
         renderSlice(item, count, true);
-        if (count === 0) {
-          clearInterval(eraseTimer);
-          idx = (idx + 1) % insights.length;
-          setTimeout(typeCurrent, 260);
-        }
-      }, 14);
-    }
+      } else {
+        clearInterval(activeInterval);
+        activeInterval = null;
+        renderSlice(item, fullLen, false);
+        triggerShimmer();
+        activeTimeout = setTimeout(() => eraseCurrent(item, fullLen), 3200);
+      }
+    }, 18);
+  }
 
+  function eraseCurrent(item, startCount) {
+    if (!isRunning) return;
+    let count = startCount;
+    renderSlice(item, count, true);
+
+    activeInterval = setInterval(() => {
+      if (!isRunning) {
+        clearInsightTimers();
+        return;
+      }
+      count = Math.max(0, count - 2);
+      renderSlice(item, count, true);
+      if (count === 0) {
+        clearInterval(activeInterval);
+        activeInterval = null;
+        idx = (idx + 1) % insights.length;
+        activeTimeout = setTimeout(typeCurrent, 260);
+      }
+    }, 14);
+  }
+
+  function startInsightLoop() {
+    if (!insightBar || !insightTextEl || reduceMotion || isRunning) return;
+    isRunning = true;
+    const initialDelay = hasStartedOnce ? 200 : 360;
+    hasStartedOnce = true;
     insightTextEl.innerHTML = '<span class="insight-cursor"></span>';
-    setTimeout(typeCurrent, 360);
+    activeTimeout = setTimeout(typeCurrent, initialDelay);
+  }
+
+  function stopInsightLoop() {
+    if (!isRunning) return;
+    isRunning = false;
+    clearInsightTimers();
+    if (insightTextEl) {
+      const item = insights[idx];
+      renderSlice(item, item.bold.length + item.rest.length, false);
+    }
   }
 
   const previewObserver = new IntersectionObserver(
     entries => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
-          heroPreview.classList.add('is-visible');
-          runInsightTypewriter();
-          previewObserver.unobserve(heroPreview);
+          heroPreview.classList.add('is-visible', 'is-in-view');
+          startInsightLoop();
+        } else {
+          heroPreview.classList.remove('is-in-view');
+          stopInsightLoop();
         }
       });
     },
-    { threshold: 0.2 }
+    { threshold: 0.15 }
   );
   previewObserver.observe(heroPreview);
 }
