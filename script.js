@@ -20,31 +20,74 @@ if (heroPreview) {
   function runInsightTypewriter() {
     if (!insightBar || !insightTextEl || reduceMotion) return;
 
-    const boldPart = 'Heavy week ahead:';
-    const restPart = ' Spotify Family and Netflix Standard renew within 7 days (₦2,900 your share).';
-    const fullText = boldPart + restPart;
+    const insights = [
+      {
+        bold: 'Heavy week ahead:',
+        rest: ' Spotify Family and Netflix Standard renew within 7 days (₦2,900 your share).',
+      },
+      {
+        bold: 'Access update needed:',
+        rest: ' Lara opted out of Spotify Family. Update your access notes when ready.',
+      },
+      {
+        bold: '1 response pending:',
+        rest: ' Tunde hasn’t confirmed for Netflix Standard yet. Nudge on WhatsApp in 1 click.',
+      },
+    ];
+
+    let idx = 0;
+
+    function renderSlice(item, count, showCursor) {
+      const full = item.bold + item.rest;
+      const typedBold = full.slice(0, Math.min(count, item.bold.length));
+      const typedRest = count > item.bold.length ? full.slice(item.bold.length, count) : '';
+      const cursor = showCursor ? '<span class="insight-cursor"></span>' : '';
+      insightTextEl.innerHTML =
+        (typedBold ? `<strong>${typedBold}</strong>` : '') + typedRest + cursor;
+    }
+
+    function triggerShimmer() {
+      insightBar.classList.remove('is-shimmering');
+      void insightBar.offsetWidth;
+      insightBar.classList.add('is-shimmering');
+    }
+
+    function typeCurrent() {
+      const item = insights[idx];
+      const fullLen = item.bold.length + item.rest.length;
+      let count = 0;
+      renderSlice(item, 0, true);
+
+      const typeTimer = setInterval(() => {
+        count += 1;
+        if (count < fullLen) {
+          renderSlice(item, count, true);
+        } else {
+          clearInterval(typeTimer);
+          renderSlice(item, fullLen, false);
+          triggerShimmer();
+          setTimeout(() => eraseCurrent(item, fullLen), 3200);
+        }
+      }, 18);
+    }
+
+    function eraseCurrent(item, startCount) {
+      let count = startCount;
+      renderSlice(item, count, true);
+
+      const eraseTimer = setInterval(() => {
+        count = Math.max(0, count - 2);
+        renderSlice(item, count, true);
+        if (count === 0) {
+          clearInterval(eraseTimer);
+          idx = (idx + 1) % insights.length;
+          setTimeout(typeCurrent, 260);
+        }
+      }, 14);
+    }
 
     insightTextEl.innerHTML = '<span class="insight-cursor"></span>';
-
-    let i = 0;
-    const stepMs = 18;
-
-    setTimeout(() => {
-      const timer = setInterval(() => {
-        i += 1;
-        const typedBold = fullText.slice(0, Math.min(i, boldPart.length));
-        const typedRest = i > boldPart.length ? fullText.slice(boldPart.length, i) : '';
-
-        if (i < fullText.length) {
-          insightTextEl.innerHTML =
-            `<strong>${typedBold}</strong>${typedRest}<span class="insight-cursor"></span>`;
-        } else {
-          clearInterval(timer);
-          insightTextEl.innerHTML = `<strong>${boldPart}</strong>${restPart}`;
-          insightBar.classList.add('is-shimmering');
-        }
-      }, stepMs);
-    }, 360);
+    setTimeout(typeCurrent, 360);
   }
 
   const previewObserver = new IntersectionObserver(
