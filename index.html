@@ -48,7 +48,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=5" />
+  <link rel="stylesheet" href="style.css?v=26" />
   <link rel="icon" href="/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
 </head>
@@ -60,20 +60,20 @@
       <a href="#problem">Problem</a>
       <a href="#features">Features</a>
       <a href="#how">How it works</a>
-      <a href="#pricing">Pricing</a>
+      <a href="#calculator">Calculator</a>
     </div>
-    <a href="#waitlist" class="nav-cta">Join waitlist</a>
+    <a href="#waitlist" class="nav-cta" data-open-waitlist>Get early access</a>
   </nav>
 
   <section class="hero">
     <div class="hero-badge">Let Duepad be the bad guy.</div>
     <h1>Know who’s still in.<br /><em>Before your card gets charged.</em></h1>
     <p class="hero-sub">
-      Stop chasing friends every month. Invite your group once, and let Duepad handle the awkward follow-ups before
-      every subscription renewal.
+      Stop chasing friends every month. Invite your group once, and let Duepad handle the awkward follow-ups, fair
+      splits and payment collection before every renewal.
     </p>
     <div class="hero-actions">
-      <a href="#waitlist" class="btn-primary">
+      <a href="#waitlist" class="btn-primary" data-open-waitlist>
         Get early access
         <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
           <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
@@ -101,63 +101,105 @@
       <div class="preview-body">
         <div class="preview-header">
           <div class="preview-title">My subscriptions</div>
-        </div>
-        <div class="sub-grid">
-          <div class="sub-card green">
-            <div class="sub-name">ChatGPT Plus</div>
-            <div class="sub-meta">4 members · renews in 6 days</div>
-            <div class="sub-members">
-              <div class="avatar av1">AK</div>
-              <div class="avatar av2">ME</div>
-              <div class="avatar av3">OB</div>
-              <div class="avatar av4">LT</div>
+          <div class="preview-stats">
+            <div class="preview-stat">
+              <span class="preview-stat-lbl">Monthly spend</span>
+              <span class="preview-stat-val">₦7,650</span>
             </div>
-            <div class="sub-amount">₦1,250 <span>/ person</span></div>
-            <div class="sub-row">
-              <div class="sub-due">Due May 12</div>
-              <div class="sub-badge badge-green">All confirmed</div>
+            <div class="preview-stat saving">
+              <span class="preview-stat-lbl">Saving</span>
+              <span class="preview-stat-val">₦12,250</span>
             </div>
           </div>
-          <div class="sub-card amber">
-            <div class="sub-name">Netflix Standard</div>
-            <div class="sub-meta">3 members · renews in 3 days</div>
-            <div class="sub-members">
-              <div class="avatar av2">ME</div>
-              <div class="avatar av3">OB</div>
-              <div class="avatar av1">TF</div>
+        </div>
+        <div class="preview-insight">
+          <div class="preview-insight-left">
+            <span class="preview-insight-tag" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z"></path>
+              </svg>
+            </span>
+            <span class="preview-insight-text"><strong>Heavy week ahead:</strong> Spotify Family and Netflix Standard
+              renew within 7 days (₦2,900 your share).</span>
+          </div>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0;">
+            <path d="M5 12h14"></path>
+            <path d="m12 5 7 7-7 7"></path>
+          </svg>
+        </div>
+        <div class="sub-grid">
+          <div class="sub-card">
+            <div class="sub-card-head">
+              <img src="Assets/Spotify.png" alt="Spotify" class="sub-logo" />
+              <div>
+                <div class="sub-name">Spotify Family</div>
+                <div class="sub-meta">Renews tomorrow</div>
+              </div>
             </div>
-            <div class="sub-amount">₦2,100 <span>/ person</span></div>
+            <div class="sub-amount">₦800 <span>each</span></div>
             <div class="sub-row">
-              <div class="sub-due">Due May 8</div>
+              <div class="sub-members">
+                <div class="avatar av2">ME</div>
+                <div class="avatar av3">CH</div>
+                <div class="avatar av4 opted-out" title="Lara opted out">LT</div>
+              </div>
+              <div class="sub-badge" style="background: var(--accent); color: #ffffff;">Ready</div>
+            </div>
+          </div>
+          <div class="sub-card">
+            <div class="sub-card-head">
+              <img src="Assets/Netflix.webp" alt="Netflix" class="sub-logo" />
+              <div>
+                <div class="sub-name">Netflix Standard</div>
+                <div class="sub-meta">Renews in 6 days</div>
+              </div>
+            </div>
+            <div class="sub-amount">₦2,100 <span>each</span></div>
+            <div class="sub-row">
+              <div class="sub-members">
+                <div class="avatar av2">ME</div>
+                <div class="avatar av3">OB</div>
+                <div class="avatar pending" title="Pending confirmation">TF</div>
+              </div>
               <div class="sub-badge badge-amber">1 pending</div>
             </div>
           </div>
-          <div class="sub-card blue">
-            <div class="sub-name">Spotify Family</div>
-            <div class="sub-meta">5 members · renews in 14 days</div>
-            <div class="sub-members">
-              <div class="avatar av2">ME</div>
-              <div class="avatar av1">KA</div>
-              <div class="avatar av4">RI</div>
-              <div class="avatar av3">FO</div>
+          <div class="sub-card">
+            <div class="sub-card-head">
+              <img src="Assets/ChatGPT.jpg" alt="ChatGPT" class="sub-logo" />
+              <div>
+                <div class="sub-name">ChatGPT Plus</div>
+                <div class="sub-meta">Renews in 12 days</div>
+              </div>
             </div>
-            <div class="sub-amount">₦900 <span>/ person</span></div>
+            <div class="sub-amount">₦1,250 <span>each</span></div>
             <div class="sub-row">
-              <div class="sub-due">Due May 19</div>
-              <div class="sub-badge badge-green">All confirmed</div>
+              <div class="sub-members">
+                <div class="avatar av1">AK</div>
+                <div class="avatar av2">ME</div>
+                <div class="avatar av3">OB</div>
+                <div class="avatar av4">LT</div>
+              </div>
+              <div class="sub-badge badge-green">All paid</div>
             </div>
           </div>
-          <div class="sub-card red">
-            <div class="sub-name">Canva Pro</div>
-            <div class="sub-meta">2 members · renews in 1 day</div>
-            <div class="sub-members">
-              <div class="avatar av2">ME</div>
-              <div class="avatar av3">CH</div>
+          <div class="sub-card">
+            <div class="sub-card-head">
+              <img src="Assets/Canva.webp" alt="Canva" class="sub-logo" />
+              <div>
+                <div class="sub-name">Canva Pro</div>
+                <div class="sub-meta">Renews in 19 days</div>
+              </div>
             </div>
-            <div class="sub-amount">₦3,500 <span>/ person</span></div>
+            <div class="sub-amount">₦3,500 <span>each</span></div>
             <div class="sub-row">
-              <div class="sub-due">Due May 6</div>
-              <div class="sub-badge badge-red">LT opted out</div>
+              <div class="sub-members">
+                <div class="avatar av2">ME</div>
+                <div class="avatar av3">CH</div>
+              </div>
+              <div class="sub-badge badge-green">All paid</div>
             </div>
           </div>
         </div>
@@ -272,9 +314,9 @@
           </div>
           <div class="f-title">Automatic reminders</div>
           <div class="f-desc">
-            Everyone in the group gets notified 7 days and 2 days before
-            renewal. No one can say they didn't know, and you never have to
-            ask.
+            Everyone gets notified by email before renewal (5 days ahead by
+            default, customizable per plan), with a 1-day payment follow-up and
+            1-click WhatsApp share links.
           </div>
         </div>
         <div class="feature-tab" data-idx="1">
@@ -306,8 +348,9 @@
           </div>
           <div class="f-title">Payment collection</div>
           <div class="f-desc">
-            Once a member confirms they're in, we show them exactly where to send their share. No need to paste your
-            account details in the group chat.
+            Confirmed members pay by bank transfer or card via Paystack, and
+            100% of their share goes straight to your bank account, even for
+            USD plans collected in Naira.
           </div>
         </div>
         <div class="feature-tab" data-idx="4">
@@ -339,41 +382,46 @@
         <!-- Panel 0: Reminders -->
         <div class="asset-card" data-panel="0">
           <div class="asset-body">
-            <div style="font-size: 13px; font-weight: 500; color: var(--ink)">
-              Reminder schedule
-            </div>
-            <div style="font-size: 12px; color: var(--muted2)">
-              ChatGPT Plus · renews May 12
+            <div class="pay-brand" style="margin-bottom: 4px;">
+              <div class="dash-ic"><img src="Assets/Spotify.png" alt="Spotify"></div>
+              <div>
+                <div style="font-size: 13px; font-weight: 500; color: var(--ink)">
+                  Reminder schedule
+                </div>
+                <div style="font-size: 12px; color: var(--muted2)">
+                  Spotify Family · renews May 1
+                </div>
+              </div>
             </div>
             <div class="rt">
               <div class="rt-row">
-                <img src="Assets/notification.svg" class="rt-svg" alt="Email Reminder" />
+                <img src="Assets/notification.svg" class="rt-svg" alt="Check-in reminder" />
                 <div class="rt-bd">
-                  <div class="rt-t">7 days before</div>
+                  <div class="rt-t">5 days before</div>
                   <div class="rt-s">
-                    May 5 · Email + push to all members
+                    Apr 26 · Check-in email sent to all members
                   </div>
                 </div>
                 <div class="rt-b badge-green">Sent</div>
               </div>
               <div class="rt-row">
-                <img src="Assets/whatsapp.svg" class="rt-svg" alt="WhatsApp" />
+                <img src="Assets/new-email.svg" class="rt-svg" alt="Payment reminder" />
                 <div class="rt-bd">
-                  <div class="rt-t">2 days before</div>
+                  <div class="rt-t">1 day before</div>
                   <div class="rt-s">
-                    May 10 · Final reminder with poll results
+                    Apr 30 · Payment follow-up to unpaid members
                   </div>
                 </div>
                 <div class="rt-b badge-amber">Scheduled</div>
               </div>
               <div class="rt-row">
-                <img src="Assets/reuse.svg" class="rt-svg" alt="Renewal" />
+                <img src="Assets/whatsapp.svg" class="rt-svg" alt="WhatsApp nudge" />
                 <div class="rt-bd">
-                  <div class="rt-t">Renewal day</div>
-                  <div class="rt-s">May 12 · Summary sent to group</div>
+                  <div class="rt-t">Anytime nudge</div>
+                  <div class="rt-s">1-click WhatsApp check-in &amp; payment link</div>
                 </div>
                 <div class="rt-b" style="background: var(--bg2); color: var(--muted2)">
-                  Upcoming
+                  Ready
                 </div>
               </div>
             </div>
@@ -385,13 +433,9 @@
           <div class="asset-body">
             <div class="poll-wrap">
               <div class="poll-label">
-                <span style="
-                      width: 7px;
-                      height: 7px;
-                      border-radius: 50%;
-                      background: var(--accent);
-                      display: inline-block;
-                    "></span>Canva Pro · Due May 8
+                <img src="Assets/Spotify.png" alt="Spotify"
+                  style="width: 18px; height: 18px; border-radius: 50%; object-fit: cover; display: inline-block;" />Spotify
+                Family · Due May 1
               </div>
               <div class="poll-q">Are you still in for next month?</div>
               <div class="poll-btns">
@@ -436,8 +480,13 @@
         <div class="asset-card" data-panel="2">
           <div class="asset-body">
             <div class="split-wrap">
-              <div class="split-hd">Canva Pro · ₦7,000/month</div>
-              <div class="split-sd">2 of 3 members confirmed</div>
+              <div class="pay-brand" style="margin-bottom: 12px;">
+                <div class="dash-ic"><img src="Assets/Spotify.png" alt="Spotify"></div>
+                <div>
+                  <div class="split-hd" style="margin-bottom: 1px;">Spotify Family · ₦1,600/month</div>
+                  <div class="split-sd" style="margin-bottom: 0;">2 of 3 members confirmed</div>
+                </div>
+              </div>
               <div class="split-bar">
                 <div class="split-fill" style="width: 66%"></div>
               </div>
@@ -449,7 +498,7 @@
                   </div>
                   <div style="display: flex; align-items: center; gap: 8px">
                     <div class="spl-tg tg-in">In</div>
-                    <div class="spl-amt">₦3,500</div>
+                    <div class="spl-amt">₦800</div>
                   </div>
                 </div>
                 <div class="spl-r">
@@ -459,7 +508,7 @@
                   </div>
                   <div style="display: flex; align-items: center; gap: 8px">
                     <div class="spl-tg tg-in">In</div>
-                    <div class="spl-amt">₦3,500</div>
+                    <div class="spl-amt">₦800</div>
                   </div>
                 </div>
                 <div class="spl-r">
@@ -469,13 +518,13 @@
                   </div>
                   <div style="display: flex; align-items: center; gap: 8px">
                     <div class="spl-tg tg-out">Out</div>
-                    <div class="spl-amt old">₦2,333</div>
+                    <div class="spl-amt old">₦533</div>
                   </div>
                 </div>
               </div>
               <div class="split-new">
                 <div class="sn-lbl">New split</div>
-                <div class="sn-val">₦3,500 each</div>
+                <div class="sn-val">₦800 each</div>
               </div>
             </div>
           </div>
@@ -484,18 +533,60 @@
         <!-- Panel 3: Payment -->
         <div class="asset-card" data-panel="3">
           <div class="asset-body">
-            <div
-              style="background: white; border: 1px solid var(--border); border-radius: 12px; padding: 24px; box-shadow: 0 4px 12px rgba(0,0,0,0.02);">
-              <div style="font-size: 13px; color: var(--muted); margin-bottom: 16px; text-align: center;">Kindly
-                transfer ₦3,500 to</div>
-              <div
-                style="background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 20px; text-align: center; margin-bottom: 20px;">
-                <div style="font-size: 14px; color: var(--muted); margin-top: 8px;">Guaranty Trust Bank (GTB)</div>
-                <div style="font-size: 28px; font-weight: 600; color: var(--ink); letter-spacing: 2px;">0123456789</div>
-                <div style="font-size: 15px; font-weight: 500; color: var(--ink); margin-top: 8px;">Sarah Chen
+            <div class="pay-wrap">
+              <div class="pay-hd">
+                <div class="pay-brand">
+                  <div class="dash-ic"><img src="Assets/Spotify.png" alt="Spotify"></div>
+                  <div>
+                    <div class="pay-name">Spotify Family</div>
+                    <div class="pay-meta">May renewal · Due May 1</div>
+                  </div>
+                </div>
+                <div class="sub-badge badge-green">In</div>
+              </div>
+
+              <div class="pay-methods">
+                <div class="pay-method active">Bank transfer</div>
+                <div class="pay-method">Card</div>
+              </div>
+
+              <div class="pay-rows">
+                <div class="pay-row">
+                  <span>Your share</span>
+                  <span>₦800</span>
+                </div>
+                <div class="pay-row">
+                  <span>Processing fee</span>
+                  <span>₦36</span>
+                </div>
+                <div class="pay-row credit">
+                  <span class="pay-credit-lbl">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="3" y="8" width="18" height="4" rx="1"></rect>
+                      <path d="M12 8v13"></path>
+                      <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"></path>
+                      <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"></path>
+                    </svg>
+                    Fee credit
+                  </span>
+                  <span>-₦24</span>
+                </div>
+                <div class="pay-row total">
+                  <span>Total</span>
+                  <span>₦812</span>
                 </div>
               </div>
-              <button class="btn-primary" style="width: 100%; justify-content: center; height: 48px;">I've paid</button>
+
+              <button type="button" class="pay-btn">Pay ₦812</button>
+              <div class="pay-ft">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+                Secured by Paystack
+              </div>
             </div>
           </div>
         </div>
@@ -505,30 +596,45 @@
           <div class="asset-body">
             <div class="acc-wrap">
               <div class="acc-hd">
-                <div class="acc-name">Canva Pro · Access details</div>
-                <div class="acc-lk">🔒 Private</div>
+                <div class="pay-brand" style="gap: 8px;">
+                  <img src="Assets/Spotify.png" alt="Spotify"
+                    style="width: 22px; height: 22px; border-radius: 50%; object-fit: cover;" />
+                  <div class="acc-name">Spotify Family · Access notes</div>
+                </div>
+                <div class="acc-lk" style="display: inline-flex; align-items: center; gap: 5px;">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                  End-to-end encrypted
+                </div>
               </div>
               <div class="acc-bd">
                 <div class="acc-row">
-                  <div class="acc-lbl">Email</div>
-                  <div class="acc-val">
-                    email.address </div>
-                </div>
-                <div class="acc-row">
-                  <div class="acc-lbl">Password</div>
-                  <div class="acc-val">
-                    ••••••••••••
+                  <div class="acc-lbl">Access notes</div>
+                  <div class="acc-note-box">
+                    <span class="acc-note-mask">**********</span>
+                    <span class="acc-eye" aria-label="Reveal notes">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path>
+                        <circle cx="12" cy="12" r="3"></circle>
+                      </svg>
+                    </span>
                   </div>
-                </div>
-                <div class="acc-row">
-                  <div class="acc-lbl">Notes</div>
-                  <div class="acc-val" style="font-size: 13px; color: var(--muted)">
-                    Canva Pro · 3 slots
+                  <div class="acc-caption">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                    </svg>
+                    Visible to only confirmed members
                   </div>
                 </div>
               </div>
               <div class="acc-ft">
-                ⚠️ Lara opted out — update your password when ready
+                ⚠️ Lara opted out. Update your access details when ready
               </div>
             </div>
           </div>
@@ -548,15 +654,15 @@
             <div class="dash-rows">
               <div class="dash-r">
                 <div class="dash-l">
-                  <div class="dash-ic"><img src="Assets/Canva.webp" alt="Canva"></div>
+                  <div class="dash-ic"><img src="Assets/Spotify.png" alt="Spotify"></div>
                   <div>
-                    <div class="dash-sn">Canva Pro</div>
+                    <div class="dash-sn">Spotify Family</div>
                     <div class="dash-sd">Due tomorrow · 2 confirmed</div>
                   </div>
                 </div>
                 <div class="dash-rr">
-                  <div class="dash-amt">₦3,500</div>
-                  <div class="dash-st badge-red">Urgent</div>
+                  <div class="dash-amt">₦800</div>
+                  <div class="dash-st" style="background: var(--accent); color: #ffffff;">Ready</div>
                 </div>
               </div>
               <div class="dash-r">
@@ -587,14 +693,14 @@
               </div>
               <div class="dash-r">
                 <div class="dash-l">
-                  <div class="dash-ic"><img src="Assets/Spotify.png" alt="Spotify"></div>
+                  <div class="dash-ic"><img src="Assets/Canva.webp" alt="Canva"></div>
                   <div>
-                    <div class="dash-sn">Spotify Family</div>
+                    <div class="dash-sn">Canva Pro</div>
                     <div class="dash-sd">Due May 19 · All confirmed</div>
                   </div>
                 </div>
                 <div class="dash-rr">
-                  <div class="dash-amt">₦900</div>
+                  <div class="dash-amt">₦3,500</div>
                   <div class="dash-st badge-green">All in</div>
                 </div>
               </div>
@@ -616,28 +722,29 @@
           <div class="step-num">01</div>
           <div class="step-title">Add a subscription</div>
           <div class="step-desc">
-            Name it, set the cost, pick the renewal date.
+            Name it, set the cost (NGN or USD), pick the renewal date, and connect your bank.
           </div>
         </div>
         <div class="step">
           <div class="step-num">02</div>
-          <div class="step-title">Add members via email</div>
+          <div class="step-title">Invite your group</div>
           <div class="step-desc">
-            No contact swap. They join in one click.
+            Add members by email. They accept in one click and see their share.
           </div>
         </div>
         <div class="step">
           <div class="step-num">03</div>
-          <div class="step-title">Automatic reminders</div>
+          <div class="step-title">Automatic check-ins</div>
           <div class="step-desc">
-            Everyone gets reminders days before renewal. You never have to ask again.
+            Days before renewal, everyone gets reminded to tap Still in or Opt out. Splits adjust automatically.
           </div>
         </div>
         <div class="step">
           <div class="step-num">04</div>
-          <div class="step-title">One tap "Still in?" poll</div>
+          <div class="step-title">Collect &amp; get paid</div>
           <div class="step-desc">
-            Everyone sees who's in. Cost recalculates when someone opts out.
+            Confirmed members pay via Paystack, and 100% of every share routes straight to your bank so you can renew
+            with the provider as usual.
           </div>
         </div>
       </div>
@@ -645,170 +752,78 @@
 
 
 
-  <section class="pricing-section section" id="pricing">
+  <section class="pricing-section section" id="calculator">
     <div class="section-inner">
-      <p class="section-label reveal">Pricing</p>
-      <h2 class="section-h reveal" style="margin-bottom: 1rem;">Never be the bad guy again.</h2>
-      <p class="reveal"
-        style="text-align: center; color: var(--muted); margin: 0 auto 3rem; max-width: 580px; font-size: 1.1rem; line-height: 1.5;">
-        Start free with one shared subscription, then upgrade when you're ready to manage them all.
-      </p>
+      <p class="section-label reveal">Split calculator</p>
+      <h2 class="section-h reveal" style="margin-bottom: 2rem;">See what your group<br /><em>actually pays.</em></h2>
 
-      <div style="display: flex; justify-content: center; width: 100%;">
-        <div class="pricing-segmented-control reveal" id="pricing-toggle-wrap">
-          <div class="segment-slider" id="segment-slider"></div>
-          <div class="segment-btn active" id="monthly-label">Monthly</div>
-          <div class="segment-btn" id="yearly-label">
-            Yearly
-            <span class="segment-badge">Save 25%</span>
+      <div class="calc-wrap reveal">
+        <div class="calc-currency-wrap">
+          <div class="calc-currency" role="tablist" aria-label="Plan currency">
+            <button type="button" class="calc-curr-btn active" data-curr="NGN" role="tab" aria-selected="true">
+              NGN (₦)
+            </button>
+            <button type="button" class="calc-curr-btn" data-curr="USD" role="tab" aria-selected="false">
+              USD ($)
+            </button>
           </div>
         </div>
-      </div>
-      <!--<div class="reveal" style="display: flex; justify-content: center; width: 100%; margin-top: -2rem; margin-bottom: 3.5rem; gap: 12px; font-size: 14px; font-weight: 500;">
-        <span id="curr-usd" style="color: var(--ink); cursor: pointer; transition: color 0.2s;">USD</span>
-        <span style="color: var(--muted2);">|</span>
-        <span id="curr-ngn" style="color: var(--muted); cursor: pointer; transition: color 0.2s;">NGN</span>
-      </div>-->
 
-      <div class="pricing-grid reveal">
-        <!-- Free Tier -->
-        <div class="pricing-card">
-          <div class="pricing-tier">Standard</div>
-          <div class="pricing-price-wrap">
-            <span class="pricing-price">$0</span>
+        <div class="calc-card">
+          <div class="calc-eyebrow">Each member pays</div>
+          <div class="calc-figure">
+            <span class="calc-amount" id="calcTotal">₦914</span>
+            <span class="calc-period">/ month</span>
           </div>
-          <div class="pricing-discount">Free forever</div>
-          <p class="pricing-intro">Everything you need to manage a shared subscription.</p>
-
-          <ul class="pricing-features">
-            <li>
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                  stroke-linejoin="round" />
-              </svg>
-              <span>1 shared subscription</span>
-            </li>
-            <li>
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path
-                  d="M12 12c-2-2.67-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.33 6-4Zm0 0c2 2.67 4 4 6 4a4 4 0 1 0 0-8c-2 0-4 1.33-6 4Z"
-                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-              <span>Unlimited participants</span>
-            </li>
-            <li>
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                  stroke-linejoin="round" />
-              </svg>
-              <span>Renewal check-ins</span>
-            </li>
-            <li>
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                  stroke-linejoin="round" />
-              </svg>
-              <span>Automatic reminders</span>
-            </li>
-            <li>
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                  stroke-linejoin="round" />
-              </svg>
-              <span>Access Protection</span>
-            </li>
-            <li>
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                  stroke-linejoin="round" />
-              </svg>
-              <span>Payment tracking</span>
-            </li>
-            <li>
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                  stroke-linejoin="round" />
-              </svg>
-              <span>Dashboard</span>
-            </li>
-          </ul>
-
-          <a href="#waitlist" class="btn-primary">Join waitlist</a>
-          <p
-            style="font-size: 13px; display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 12px; margin-bottom: -8px; visibility: hidden;">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <rect width="20" height="14" x="2" y="5" rx="2" />
-              <line x1="2" x2="22" y1="10" y2="10" />
-            </svg>
-            No payment today.
+          <div class="calc-divider"></div>
+          <p class="calc-summary" id="calcSummary">
+            Admin receives <strong>₦2,625</strong> (100% of contributions).
+          </p>
+          <p class="calc-subsummary" id="calcSubSummary">
+            That’s <strong>₦31,500</strong> saved per year vs paying alone.
           </p>
         </div>
 
-        <!-- Pro Tier -->
-        <div class="pricing-card pro">
-          <div class="pricing-card-badge">Best Value</div>
-          <div class="pricing-tier">Duepad Pro</div>
-          <div class="pricing-price-wrap">
-            <span class="pricing-price" id="pro-price">$2.99</span>
-            <span class="pricing-price-period" id="pro-period">/mo</span>
+        <div class="calc-control">
+          <div class="calc-control-head">
+            <label for="calcMembers" class="calc-label">Members</label>
           </div>
-          <div class="pricing-discount" id="pro-discount">
-            <s>$3.99/mo</s> · Founding member pricing
+          <div class="calc-slider-wrap">
+            <input type="range" id="calcMembers" class="calc-slider" min="2" max="10" value="4" step="1" />
+            <div class="calc-scale">
+              <span id="calcScaleMin">2</span>
+              <span id="calcScaleMax">10</span>
+            </div>
+            <span class="calc-knob-val" id="calcKnobVal">4</span>
           </div>
-          <p class="pricing-intro">Built to manage your shared digital life.</p>
-          <div style="font-size: 14px; font-weight: 600; color: var(--ink); margin-bottom: 1rem;">Everything in
-            Standard, scaled for multiple shared subscriptions.</div>
+        </div>
 
-          <ul class="pricing-features">
-            <li>
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path
-                  d="M12 12c-2-2.67-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.33 6-4Zm0 0c2 2.67 4 4 6 4a4 4 0 1 0 0-8c-2 0-4 1.33-6 4Z"
-                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-              <span>Unlimited shared subscriptions</span>
-            </li>
-            <li>
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                  stroke-linejoin="round" />
-              </svg>
-              <span>WhatsApp & Telegram reminders</span>
-            </li>
-            <li>
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                  stroke-linejoin="round" />
-              </svg>
-              <span>Advanced Smart Insights</span>
-            </li>
-            <li>
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                  stroke-linejoin="round" />
-              </svg>
-              <span>Activity Timeline</span>
-            </li>
-            <li>
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                  stroke-linejoin="round" />
-              </svg>
-              <span>Early access to new features</span>
-            </li>
-          </ul>
+        <div class="calc-control">
+          <div class="calc-control-head">
+            <span class="calc-label">Monthly plan</span>
+          </div>
+          <div class="calc-pills" id="calcPills">
+            <!-- Populated by script.js -->
+          </div>
+          <div class="calc-custom-row" id="calcCustomRow" hidden>
+            <span class="calc-custom-prefix" id="calcCustomPrefix">₦</span>
+            <input type="number" id="calcCustomInput" class="calc-custom-input" min="100" step="any"
+              placeholder="Amount" inputmode="decimal" />
+          </div>
+        </div>
 
-          <a href="#" id="openProModalBtn" class="btn-primary">Reserve Pro</a>
-          <p
-            style="font-size: 13px; color: var(--muted2); display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 12px; margin-bottom: -8px;">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <rect width="20" height="14" x="2" y="5" rx="2" />
-              <line x1="2" x2="22" y1="10" y2="10" />
+        <p class="calc-footnote" id="calcFootnote">
+          4.5% under ₦2,500 · ₦100 + 3% from ₦2,500+. <strong>No extra charges.</strong>
+        </p>
+
+        <div style="display: flex; justify-content: center; margin-top: 2rem;">
+          <a href="#waitlist" class="btn-primary" data-open-waitlist>
+            Get early access
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" />
             </svg>
-            No payment today.
-          </p>
+          </a>
         </div>
       </div>
     </div>
@@ -830,9 +845,28 @@
           </button>
           <div class="faq-a">
             <div class="faq-a-inner">
-              Only the person managing the shared subscription needs a Duepad plan. Everyone else can join the group,
-              receive reminders, and confirm
-              they're still in for free.
+              Nobody pays a monthly subscription. Admins use Duepad for free and receive 100% of every share. Members
+              only pay a small processing fee at checkout (4.5% under ₦2,500, or ₦100 + 3% from ₦2,500+), which can be
+              reduced with fee credits earned from paying on time or referring friends.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            <span>Does Duepad pay Netflix, Spotify, or ChatGPT directly?</span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="faq-a">
+            <div class="faq-a-inner">
+              No. Duepad handles check-ins and contribution collection. Payments typically reach the Admin's bank
+              account the next
+              working day after a member pays. The Admin pays the provider as usual, then confirm renewal in Duepad to
+              start
+              the next cycle.
             </div>
           </div>
         </div>
@@ -847,8 +881,8 @@
           </button>
           <div class="faq-a">
             <div class="faq-a-inner">
-              Yes. That's exactly what Duepad Pro is for. Standard lets you manage one shared subscription, while Duepad
-              Pro lets you manage as many as you need.
+              Yes. You can create and manage unlimited shared subscriptions for free, whether they’re billed in Naira
+              (NGN) or USD with Naira collection enabled.
             </div>
           </div>
         </div>
@@ -863,8 +897,9 @@
           </button>
           <div class="faq-a">
             <div class="faq-a-inner">
-              Duepad automatically reminds participants 7 days and 2 days before renewal. If they don't respond after
-              both reminders, we'll notify you so you're never caught off guard.
+              Duepad automatically emails participants when your check-in window opens (5 days before renewal by
+              default) and sends a payment follow-up 1 day before renewal. Anyone who hasn't responded is flagged on
+              your dashboard, and you can send them a 1-click WhatsApp nudge anytime.
             </div>
           </div>
         </div>
@@ -939,7 +974,7 @@
         <div class="pill">Gaming subscriptions</div>
         <div class="pill">Claude Max</div>
         <div class="pill">Cloud storage</div>
-        <div class="pill">Any shared tool</div>
+        <div class="pill">Any shared service</div>
       </div>
     </div>
   </section>
@@ -949,7 +984,7 @@
     <p class="cta-sub">Duepad is launching soon. Join the waitlist.</p>
     <div class="waitlist-form">
       <input type="email" placeholder="you@email.com" />
-      <button type="button" id="waitlistBtn">Join waitlist</button>
+      <button type="button" id="waitlistBtn">Get early access</button>
     </div>
   </section>
 
@@ -957,25 +992,32 @@
     <a href="#" class="footer-logo"><img src="Assets/Logo.svg" alt="Duepad logo"></a>
     <div class="footer-copy">© 2026 Duepad. All rights reserved.</div>
     <div style="display: flex; gap: 1.5rem; align-items: center">
+      <a href="https://x.com/duepad" target="_blank" rel="noopener noreferrer" aria-label="Duepad on X"
+        style="display: inline-flex; align-items: center; gap: 5px; font-size: 13px; color: var(--muted); text-decoration: none;">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path
+            d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+        </svg>
+      </a>
       <a href="/privacy" style="font-size: 13px; color: var(--muted); text-decoration: none">Privacy Policy</a>
       <a href="/terms" style="font-size: 13px; color: var(--muted); text-decoration: none">Terms of Service</a>
     </div>
   </footer>
 
-  <div class="modal-overlay" id="proModal">
+  <div class="modal-overlay" id="earlyAccessModal">
     <div class="modal-content" style="position: relative; max-width: 450px;">
-      <button id="closeProModalIcon"
+      <button type="button" id="closeEarlyAccessIcon" aria-label="Close modal"
         style="position: absolute; top: 16px; right: 16px; background: none; border: none; font-size: 24px; cursor: pointer; color: var(--muted); line-height: 1;">&times;</button>
       <div class="modal-icon pro-shimmer" style="background: var(--accent); color: white; border: none;">✦</div>
-      <h3 class="modal-title">Reserve Duepad Pro</h3>
-      <p class="modal-desc">Enter your email to lock in your Founding member pricing. No payment required today.
-      </p>
+      <h3 class="modal-title">Get early access</h3>
+      <p class="modal-desc">Stop chasing friends for splits. Drop your email for early access when we launch.</p>
 
       <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 1.5rem; align-items: center;">
-        <input type="email" id="proEmailInput" placeholder="you@email.com"
-          style="width: 100%; max-width: 320px; font-size: 15px; padding: 0 1rem; border: 1px solid var(--border); border-radius: 32px; height: 48px; outline: none; background: transparent; color: var(--ink);" />
-        <button type="button" id="proWaitlistBtn" class="btn-primary"
-          style="width: 100%; max-width: 320px; height: 48px; margin: 0; justify-content: center;">Reserve</button>
+        <input type="email" id="earlyAccessEmailInput" placeholder="you@email.com"
+          style="width: 100%; max-width: 320px; font-size: 16px; padding: 0 1rem; border: 1px solid var(--border); border-radius: 32px; height: 48px; outline: none; background: transparent; color: var(--ink);" />
+        <button type="button" id="earlyAccessSubmitBtn" class="btn-primary"
+          style="width: 100%; max-width: 320px; height: 48px; margin: 0; justify-content: center;">Get early
+          access</button>
       </div>
     </div>
   </div>
@@ -986,20 +1028,20 @@
       <h3 class="modal-title">You're on the list!</h3>
       <p class="modal-desc">Thanks for joining the Duepad waitlist. We'll send you an email when we launch!</p>
       <button class="modal-close" id="closeModalBtn">Got it</button>
+      <div style="margin-top: 1rem;">
+        <a href="https://x.com/duepad" target="_blank" rel="noopener noreferrer"
+          style="display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 500; color: var(--muted); text-decoration: none;">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+          </svg>
+          Follow @duepad for updates
+        </a>
+      </div>
     </div>
   </div>
 
-  <div class="modal-overlay" id="proSuccessModal">
-    <div class="modal-content">
-      <div class="modal-icon">✓</div>
-      <h3 class="modal-title">Welcome, Founding Member.</h3>
-      <p class="modal-desc">You've reserved your spot for Duepad Pro. We'll send you an email as
-        soon as we launch!</p>
-      <button class="modal-close" id="closeProSuccessModalBtn">Got it</button>
-    </div>
-  </div>
-
-  <script src="script.js?v=2"></script>
+  <script src="script.js?v=22"></script>
 </body>
 
 </html>
