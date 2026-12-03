@@ -8,6 +8,7 @@
 
 .blog-hero .section-label {
   margin-bottom: 0.85rem;
+  text-align: left;
 }
 
 .blog-hero-title {
@@ -645,7 +646,95 @@
   margin-bottom: 1.15rem;
 }
 
+/* /compare Hub & Head-to-Head Verdict Cards */
+.compare-thesis-banner {
+  margin-top: 1.5rem;
+  max-width: 720px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 14px;
+  padding: 1.15rem 1.4rem;
+  font-family: "Instrument Serif", serif;
+  font-size: clamp(21px, 2.5vw, 26px);
+  line-height: 1.32;
+  color: var(--ink);
+}
+
+.compare-verdict-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+  margin-bottom: 2.25rem;
+}
+
+.compare-verdict-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.35rem 1.4rem;
+}
+
+.compare-verdict-card.is-duepad {
+  background: #F4FAF6;
+  border-color: #C5E2D3;
+}
+
+.compare-verdict-title {
+  font-family: "Instrument Serif", serif;
+  font-size: 23px;
+  font-weight: 400;
+  color: var(--ink);
+  margin-bottom: 0.75rem;
+}
+
+.compare-verdict-card.is-duepad .compare-verdict-title {
+  color: #163826;
+}
+
+.compare-verdict-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.compare-verdict-list li {
+  position: relative;
+  padding-left: 1.25rem;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #3D3B36;
+}
+
+.compare-verdict-list li::before {
+  content: "•";
+  position: absolute;
+  left: 0.15rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.compare-verdict-card.is-duepad .compare-verdict-list li::before {
+  content: "✓";
+  left: 0;
+  color: var(--accent);
+}
+
+.compare-hub-section-title {
+  font-family: "Instrument Serif", serif;
+  font-size: 28px;
+  font-weight: 400;
+  color: var(--ink);
+  margin: 3rem 0 1.15rem;
+}
+
 @media (max-width: 820px) {
+  .compare-verdict-grid {
+    grid-template-columns: 1fr;
+  }
   .blog-featured {
     grid-template-columns: 1fr;
     gap: 1.25rem;

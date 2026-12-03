@@ -1,3 +1,10 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/blog/duepad-vs-splitwise-recurring-subscriptions",
+      "destination": "/compare/splitwise",
+      "permanent": true
+    }
+  ]
 }

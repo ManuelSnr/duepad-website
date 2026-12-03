@@ -142,7 +142,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=29" />
+  <link rel="stylesheet" href="style.css?v=30" />
   <link rel="icon" href="/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
 </head>
@@ -158,7 +158,12 @@
       <a href="#pricing">Pricing</a>
       <a href="/blog">Blog</a>
     </div>
-    <a href="#waitlist" class="nav-cta" data-open-waitlist>Get early access</a>
+    <div class="nav-actions">
+      <a href="#waitlist" class="nav-cta" data-open-waitlist>Get early access</a>
+      <button type="button" class="nav-burger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="nav-burger-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
   </nav>
 
   <section class="hero">
@@ -1165,6 +1170,84 @@
     </div>
   </section>
 
+  <section class="home-blog-section" id="guides">
+    <div class="section-inner">
+      <p class="section-label reveal">Journal &amp; guides</p>
+      <h2 class="section-h reveal">
+        Read before your<br /><em>next renewal day.</em>
+      </h2>
+
+      <div class="home-blog-grid reveal">
+        <a href="/blog/group-chat-active-until-you-asked-for-money" class="home-blog-card">
+          <div class="home-blog-cover">
+            <img src="Assets/blog/group-chat-active-until-you-asked-for-money.svg"
+              alt="Group chat illustration showing active banter stopping immediately after someone asks for ₦1,500 subscription renewal money"
+              loading="lazy" />
+          </div>
+          <div class="home-blog-body">
+            <div class="home-blog-meta">
+              <span class="home-blog-tag is-perspectives">Perspectives</span>
+              <span>4 min read</span>
+            </div>
+            <h3 class="home-blog-title">The Group Chat Was Active Until You Asked for Money</h3>
+            <p class="home-blog-excerpt">
+              Ten minutes ago everyone was debating football. Then you posted your account number for Friday's renewal, and six people vanished.
+            </p>
+            <span class="home-blog-more">Read essay →</span>
+          </div>
+        </a>
+
+        <a href="/blog/the-unpaid-admin-problem" class="home-blog-card">
+          <div class="home-blog-cover">
+            <img src="Assets/blog/the-unpaid-admin-problem.svg"
+              alt="Comparison card showing what members see versus the unpaid admin tax of fronting bills and chasing transfers"
+              loading="lazy" />
+          </div>
+          <div class="home-blog-body">
+            <div class="home-blog-meta">
+              <span class="home-blog-tag is-playbooks">Playbooks</span>
+              <span>5 min read</span>
+            </div>
+            <h3 class="home-blog-title">The Unpaid Admin Problem: Why One Friend Quietly Loses Money</h3>
+            <p class="home-blog-excerpt">
+              Volunteering your card for a family or team subscription starts as a two-minute favour. Without clear rules, you become an unpaid billing department.
+            </p>
+            <span class="home-blog-more">Read playbook →</span>
+          </div>
+        </a>
+
+        <a href="/blog/split-usd-subscriptions-in-naira" class="home-blog-card">
+          <div class="home-blog-cover">
+            <img src="Assets/blog/split-usd-subscriptions-in-naira.svg"
+              alt="Diagram showing a $20 USD subscription converted with a locked cycle FX rate into Naira shares paid via Paystack"
+              loading="lazy" />
+          </div>
+          <div class="home-blog-body">
+            <div class="home-blog-meta">
+              <span class="home-blog-tag is-guides">Guides</span>
+              <span>5 min read</span>
+            </div>
+            <h3 class="home-blog-title">How to Split and Collect USD Subscriptions in Naira</h3>
+            <p class="home-blog-excerpt">
+              Why group admins lose money sharing dollar-billed tools in Nigeria, and how to lock a fair Naira rate before your card gets charged.
+            </p>
+            <span class="home-blog-more">Read guide →</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="home-blog-footer reveal">
+        <a href="/blog" class="home-blog-view-all">
+          View all guides
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+            <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <section class="cta-section" id="waitlist">
     <h2>No more chasing.<br /><em>Just coordination.</em></h2>
     <p class="cta-sub">Duepad is launching soon. Join the waitlist.</p>
@@ -1186,8 +1269,9 @@
         </svg>
       </a>
       <a href="/blog" style="font-size: 13px; color: var(--muted); text-decoration: none">Blog</a>
-      <a href="/privacy" style="font-size: 13px; color: var(--muted); text-decoration: none">Privacy Policy</a>
-      <a href="/terms" style="font-size: 13px; color: var(--muted); text-decoration: none">Terms of Service</a>
+      <a href="/compare" style="font-size: 13px; color: var(--muted); text-decoration: none">Compare</a>
+      <a href="/privacy" style="font-size: 13px; color: var(--muted); text-decoration: none">Policy</a>
+      <a href="/terms" style="font-size: 13px; color: var(--muted); text-decoration: none">Terms</a>
     </div>
   </footer>
 
@@ -1228,7 +1312,7 @@
     </div>
   </div>
 
-  <script src="script.js?v=27"></script>
+  <script src="script.js?v=28"></script>
 </body>
 
 </html>

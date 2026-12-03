@@ -10,15 +10,20 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { POSTS } from "../blog/posts.mjs";
+import { COMPARISONS, COMPARE_TAGLINE } from "../compare/comparisons.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const BLOG_DIR = path.join(ROOT, "blog");
+const COMPARE_DIR = path.join(ROOT, "compare");
 const ASSETS_BLOG_DIR = path.join(ROOT, "Assets", "blog");
+const ASSETS_COMPARE_DIR = path.join(ROOT, "Assets", "compare");
 const SITE_URL = "https://duepad.com";
 
 fs.mkdirSync(BLOG_DIR, { recursive: true });
+fs.mkdirSync(COMPARE_DIR, { recursive: true });
 fs.mkdirSync(ASSETS_BLOG_DIR, { recursive: true });
+fs.mkdirSync(ASSETS_COMPARE_DIR, { recursive: true });
 
 function esc(str = "") {
   return String(str)
@@ -426,6 +431,47 @@ function buildCoverSvg(post) {
         <text x="640" y="426" font-family="-apple-system, sans-serif" font-size="13.5" fill="#2D6A4F">Zero manual reminders</text>
       </g>
     `;
+  } else if (
+    post.coverVariant === "roundup-shared-apps" ||
+    post.coverVariant === "roundup-splitwise-alt" ||
+    post.coverVariant === "roundup-nigeria-collect"
+  ) {
+    const rows =
+      post.coverVariant === "roundup-shared-apps"
+        ? [
+            ["Trips & uneven IOUs", "Splitwise / Tricount", "#EAF0FB", "#2B4C8C"],
+            ["Solo subscription audit", "Rocket Money", "#F4F1EA", "#6B6860"],
+            ["Recurring group plans", "Duepad (Pre-renewal)", "#E8F5EF", "#2D6A4F"],
+          ]
+        : post.coverVariant === "roundup-splitwise-alt"
+          ? [
+              ["Group vacations", "Tricount (Free)", "#EAF0FB", "#2B4C8C"],
+              ["Open-source web tab", "Spliit.app", "#F4F1EA", "#6B6860"],
+              ["Monthly shared plans", "Duepad + Paystack", "#E8F5EF", "#2D6A4F"],
+            ]
+          : [
+              ["One-off event / aso-ebi", "Paystack Pages", "#EAF0FB", "#2B4C8C"],
+              ["Long-term group savings", "PiggyVest Targets", "#FDF3DF", "#8A5600"],
+              ["Monthly subscriptions", "Duepad (Auto-cycle)", "#E8F5EF", "#2D6A4F"],
+            ];
+    diagram = `
+      <g filter="url(#cardShadow)">
+        <rect x="195" y="155" width="810" height="335" rx="22" fill="#FFFFFF" stroke="#E0DDD6"/>
+        <text x="245" y="206" font-family="Georgia, serif" font-size="27" fill="#1A1916">Match the tool to the job</text>
+        <line x1="245" y1="230" x2="955" y2="230" stroke="#ECE9E2"/>
+
+        ${rows
+          .map(
+            ([scenario, winner, bg, fg], idx) => `
+          <text x="245" y="${280 + idx * 72}" font-family="-apple-system, sans-serif" font-size="17" font-weight="500" fill="#1A1916">${esc(scenario)}</text>
+          <rect x="695" y="${254 + idx * 72}" width="260" height="38" rx="19" fill="${bg}"/>
+          <text x="825" y="${279 + idx * 72}" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="14.5" font-weight="600" fill="${fg}">${esc(winner)}</text>
+          ${idx < 2 ? `<line x1="245" y1="${308 + idx * 72}" x2="955" y2="${308 + idx * 72}" stroke="#F2EFE8"/>` : ""}
+        `,
+          )
+          .join("")}
+      </g>
+    `;
   } else {
     diagram = `
       <g filter="url(#cardShadow)">
@@ -459,7 +505,7 @@ function buildCoverSvg(post) {
   </svg>`;
 }
 
-function navAndModalsHtml() {
+function navAndModalsHtml(activeSection = "blog") {
   return {
     nav: `  <nav id="nav">
     <a href="/" class="nav-logo"><img src="/Assets/Logo.svg" alt="Duepad logo"></a>
@@ -469,9 +515,14 @@ function navAndModalsHtml() {
       <a href="/#features">Features</a>
       <a href="/#calculator">Calculator</a>
       <a href="/#pricing">Pricing</a>
-      <a href="/blog" style="color: var(--ink); font-weight: 500;">Blog</a>
+      <a href="/blog"${activeSection === "blog" ? ' style="color: var(--ink); font-weight: 500;"' : ""}>Blog</a>
     </div>
-    <a href="/#waitlist" class="nav-cta" data-open-waitlist>Get early access</a>
+    <div class="nav-actions">
+      <a href="/#waitlist" class="nav-cta" data-open-waitlist>Get early access</a>
+      <button type="button" class="nav-burger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="nav-burger-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
   </nav>`,
     footerAndModals: `  <footer>
     <a href="/" class="footer-logo"><img src="/Assets/Logo.svg" alt="Duepad logo"></a>
@@ -484,8 +535,9 @@ function navAndModalsHtml() {
         </svg>
       </a>
       <a href="/blog" style="font-size: 13px; color: var(--muted); text-decoration: none">Blog</a>
-      <a href="/privacy" style="font-size: 13px; color: var(--muted); text-decoration: none">Privacy Policy</a>
-      <a href="/terms" style="font-size: 13px; color: var(--muted); text-decoration: none">Terms of Service</a>
+      <a href="/compare" style="font-size: 13px; color: var(--muted); text-decoration: none">Compare</a>
+      <a href="/privacy" style="font-size: 13px; color: var(--muted); text-decoration: none">Policy</a>
+      <a href="/terms" style="font-size: 13px; color: var(--muted); text-decoration: none">Terms</a>
     </div>
   </footer>
 
@@ -514,7 +566,7 @@ function navAndModalsHtml() {
     </div>
   </div>
 
-  <script src="/script.js?v=27"></script>`,
+  <script src="/script.js?v=28"></script>`,
   };
 }
 
@@ -685,8 +737,8 @@ function buildArticleHtml(post, allPosts) {
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/style.css?v=29" />
-  <link rel="stylesheet" href="/blog/blog.css?v=5" />
+  <link rel="stylesheet" href="/style.css?v=30" />
+  <link rel="stylesheet" href="/blog/blog.css?v=7" />
   <link rel="icon" href="/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
 </head>
@@ -834,8 +886,8 @@ function buildBlogIndexHtml(posts) {
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/style.css?v=29" />
-  <link rel="stylesheet" href="/blog/blog.css?v=5" />
+  <link rel="stylesheet" href="/style.css?v=30" />
+  <link rel="stylesheet" href="/blog/blog.css?v=7" />
   <link rel="icon" href="/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
 </head>
@@ -927,10 +979,421 @@ ${footerAndModals}
 `;
 }
 
-function buildSitemapXml(posts) {
+function buildCompareCoverSvg(comp) {
+  return `<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E6E2D9" stroke-width="1"/>
+      </pattern>
+      <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+        <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#1A1916" flood-opacity="0.06"/>
+      </filter>
+    </defs>
+    <rect width="1200" height="630" fill="#F5F3EE"/>
+    <rect width="1200" height="630" fill="url(#grid)" opacity="0.55"/>
+    <circle cx="1020" cy="110" r="240" fill="#EAF0FB" opacity="0.8"/>
+    <circle cx="180" cy="540" r="210" fill="#EAE6DC" opacity="0.7"/>
+    ${duepadMarkSvg(64, 54, 38)}
+    <text x="114" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1A1916">Duepad</text>
+    <rect x="950" y="54" width="186" height="36" rx="18" fill="#EAF0FB" stroke="#C9D8F4"/>
+    <text x="1043" y="77" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13" font-weight="600" fill="#2B4C8C">Honest Comparison</text>
+
+    <!-- Left: Competitor -->
+    <g filter="url(#cardShadow)">
+      <rect x="125" y="175" width="435" height="285" rx="22" fill="#FFFFFF" stroke="#E0DDD6"/>
+      <rect x="162" y="210" width="160" height="28" rx="14" fill="#F4F1EA"/>
+      <text x="242" y="229" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" font-weight="600" fill="#6B6860">WHEN IT WINS</text>
+      <text x="162" y="284" font-family="Georgia, serif" font-size="36" fill="#1A1916">${esc(comp.competitor)}</text>
+      <line x1="162" y1="312" x2="522" y2="312" stroke="#ECE9E2"/>
+      <text x="162" y="352" font-family="-apple-system, sans-serif" font-size="15.5" fill="#6B6860">Great for who owes what right now</text>
+      <text x="162" y="384" font-family="-apple-system, sans-serif" font-size="14.5" fill="#8C887E">One-off tabs, casual chats, or DIY sheets</text>
+    </g>
+
+    <!-- VS Pill -->
+    <g filter="url(#cardShadow)">
+      <circle cx="600" cy="318" r="28" fill="#1A1916"/>
+      <text x="600" y="324" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">VS</text>
+    </g>
+
+    <!-- Right: Duepad -->
+    <g filter="url(#cardShadow)">
+      <rect x="640" y="175" width="435" height="285" rx="22" fill="#163826"/>
+      <rect x="677" y="210" width="168" height="28" rx="14" fill="rgba(255,255,255,0.14)"/>
+      <text x="761" y="229" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" font-weight="600" fill="#A8E5C3">WHEN DUEPAD WINS</text>
+      <text x="677" y="284" font-family="Georgia, serif" font-size="36" fill="#FFFFFF">Duepad</text>
+      <line x1="677" y1="312" x2="1037" y2="312" stroke="rgba(255,255,255,0.14)"/>
+      <text x="677" y="352" font-family="-apple-system, sans-serif" font-size="15.5" fill="#FFFFFF">Built for next month, and the month after</text>
+      <text x="677" y="384" font-family="-apple-system, sans-serif" font-size="14.5" fill="#A8E5C3">Pre-renewal check-ins &amp; Paystack Naira splits</text>
+    </g>
+
+    <text x="600" y="575" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="14" fill="#8C887E">duepad.com/compare/${esc(comp.slug)}</text>
+  </svg>`;
+}
+
+function buildComparePageHtml(comp, allComparisons) {
+  const { nav, footerAndModals } = navAndModalsHtml("compare");
+  const canonical = `${SITE_URL}/compare/${comp.slug}`;
+  const ogPng = `${SITE_URL}/Assets/compare/${comp.slug}.png`;
+  const coverSvgPath = `/Assets/compare/${comp.slug}.svg`;
+  const otherComparisons = allComparisons.filter((c) => c.slug !== comp.slug);
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        headline: comp.title,
+        description: comp.metaDescription,
+        image: [ogPng],
+        datePublished: comp.publishedIso,
+        dateModified: comp.updatedIso,
+        author: { "@type": "Organization", name: "Duepad", url: SITE_URL },
+        publisher: {
+          "@type": "Organization",
+          name: "Duepad",
+          logo: { "@type": "ImageObject", url: `${SITE_URL}/favicon.png` },
+        },
+        mainEntityOfPage: { "@type": "WebPage", "@id": canonical },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+          { "@type": "ListItem", position: 2, name: "Compare", item: `${SITE_URL}/compare` },
+          { "@type": "ListItem", position: 3, name: comp.title, item: canonical },
+        ],
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: comp.faqs.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
+      },
+    ],
+  };
+
+  return `<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>${esc(comp.seoTitle)}</title>
+  <meta name="description" content="${esc(comp.metaDescription)}" />
+  <meta name="keywords" content="${esc(comp.keywords.join(", "))}" />
+  <link rel="canonical" href="${canonical}" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="${canonical}" />
+  <meta property="og:title" content="${esc(comp.title)}" />
+  <meta property="og:description" content="${esc(comp.metaDescription)}" />
+  <meta property="og:image" content="${ogPng}" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="${canonical}" />
+  <meta name="twitter:title" content="${esc(comp.title)}" />
+  <meta name="twitter:description" content="${esc(comp.metaDescription)}" />
+  <meta name="twitter:image" content="${ogPng}" />
+
+  <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css?v=30" />
+  <link rel="stylesheet" href="/blog/blog.css?v=7" />
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
+</head>
+
+<body>
+${nav}
+
+  <article class="article-shell">
+    <div class="article-breadcrumb" role="navigation" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <span class="article-breadcrumb-sep" aria-hidden="true">/</span>
+      <a href="/compare">Compare</a>
+      <span class="article-breadcrumb-sep" aria-hidden="true">/</span>
+      <span class="article-breadcrumb-current">${esc(comp.title)}</span>
+    </div>
+
+    <h1 class="article-title">${esc(comp.title)}</h1>
+    <p class="article-subtitle">${esc(comp.subtitle)}</p>
+
+    <div class="article-byline">
+      <div class="article-byline-meta">
+        <span class="blog-cat-pill cat-indigo">Comparison</span>
+        <span>Updated ${esc(comp.displayDate)}</span>
+        <span>·</span>
+        <span>${esc(comp.readTime)}</span>
+      </div>
+      ${buildShareButtonsHtml(comp, canonical, true)}
+    </div>
+
+    <div class="article-hero-cover">
+      <img src="${coverSvgPath}" alt="${esc(comp.coverAlt)}" width="1200" height="630" />
+    </div>
+
+    <div class="compare-verdict-grid">
+      <div class="compare-verdict-card is-other">
+        <h2 class="compare-verdict-title">${esc(comp.competitorWinsTitle)}</h2>
+        <ul class="compare-verdict-list">
+          ${comp.competitorWins.map((item) => `<li>${esc(item)}</li>`).join("\n          ")}
+        </ul>
+      </div>
+      <div class="compare-verdict-card is-duepad">
+        <h2 class="compare-verdict-title">${esc(comp.duepadWinsTitle)}</h2>
+        <ul class="compare-verdict-list">
+          ${comp.duepadWins.map((item) => `<li>${esc(item)}</li>`).join("\n          ")}
+        </ul>
+      </div>
+    </div>
+
+    <div class="article-prose">
+      <h2>Side-by-side breakdown</h2>
+      <div class="article-table-wrap">
+        <table class="article-table">
+          <thead>
+            <tr>
+              <th>Capability</th>
+              <th>Duepad</th>
+              <th>${esc(comp.competitor)}</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${comp.tableRows
+              .map(
+                (r) => `<tr>
+              <td><strong>${esc(r.feature)}</strong></td>
+              <td>${esc(r.duepad)}</td>
+              <td>${esc(r.other)}</td>
+            </tr>`,
+              )
+              .join("\n            ")}
+          </tbody>
+        </table>
+      </div>
+
+${comp.bodyHtml}
+    </div>
+
+    <div class="article-share-bar">
+      <div class="article-share-prompt">
+        <strong>Deciding how to run your group's shared plans?</strong>
+        <span>Share this breakdown with your group in one tap.</span>
+      </div>
+      ${buildShareButtonsHtml(comp, canonical, false)}
+    </div>
+
+    <div class="article-cta-box">
+      <div>
+        <h3>Built for next month, and the month after that.</h3>
+        <p>Automate pre-renewal check-ins, fair cost splits, and Paystack Naira collection for up to 3 shared workspaces free.</p>
+      </div>
+      <div class="article-cta-actions">
+        <a href="/#waitlist" class="article-cta-btn" data-open-waitlist>Get early access →</a>
+        <a href="/#calculator" class="article-cta-link">Try split calculator</a>
+      </div>
+    </div>
+
+    <section class="article-faq">
+      <h2 class="article-faq-heading">Frequently asked questions</h2>
+      <div class="faq-list">
+        ${comp.faqs
+          .map(
+            (f, idx) => `<div class="faq-item${idx === 0 ? " active" : ""}">
+          <button class="faq-q">
+            <span>${esc(f.q)}</span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="faq-a">
+            <div class="faq-a-inner">${esc(f.a)}</div>
+          </div>
+        </div>`,
+          )
+          .join("\n")}
+      </div>
+    </section>
+
+    <section class="article-related">
+      <h2 class="article-related-heading">More honest comparisons</h2>
+      <div class="blog-grid">
+        ${otherComparisons
+          .map(
+            (c) => `<a href="/compare/${c.slug}" class="blog-card">
+          <div class="blog-cover-frame">
+            <img src="/Assets/compare/${c.slug}.svg" alt="${esc(c.coverAlt)}" loading="lazy" />
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-meta-row">
+              <span class="blog-cat-pill cat-indigo">Comparison</span>
+              <span>${esc(c.readTime)}</span>
+            </div>
+            <h3 class="blog-card-title">${esc(c.title)}</h3>
+            <span class="blog-read-more">Compare side by side →</span>
+          </div>
+        </a>`,
+          )
+          .join("\n")}
+      </div>
+    </section>
+  </article>
+
+  <script>
+    (function () {
+      document.querySelectorAll("[data-copy-article-url]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var url = btn.getAttribute("data-copy-article-url") || window.location.href;
+          var label = btn.querySelector("[data-copy-label]");
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(url);
+          }
+          btn.classList.add("is-copied");
+          if (label) label.textContent = "Copied!";
+          setTimeout(function () {
+            btn.classList.remove("is-copied");
+            if (label) label.textContent = "Copy link";
+          }, 2000);
+        });
+      });
+    })();
+  </script>
+
+${footerAndModals}
+</body>
+
+</html>
+`;
+}
+
+function buildCompareHubHtml(comparisons, posts) {
+  const { nav, footerAndModals } = navAndModalsHtml("compare");
+  const canonical = `${SITE_URL}/compare`;
+  const roundups = posts.filter((p) => p.category === "Comparisons");
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: "Duepad Comparisons · Expense Splitting vs. Subscription Management",
+    description: COMPARE_TAGLINE,
+    url: canonical,
+  };
+
+  return `<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Compare Duepad · Expense Splitting vs. Subscription Management</title>
+  <meta name="description" content="${esc(COMPARE_TAGLINE)} Honest comparisons of Duepad vs Splitwise, WhatsApp groups, and Google Sheets." />
+  <link rel="canonical" href="${canonical}" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="${canonical}" />
+  <meta property="og:title" content="Compare Duepad · Expense Splitting vs. Subscription Management" />
+  <meta property="og:description" content="${esc(COMPARE_TAGLINE)}" />
+  <meta property="og:image" content="${SITE_URL}/Assets/compare/splitwise.png" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Compare Duepad · Expense Splitting vs. Subscription Management" />
+  <meta name="twitter:description" content="${esc(COMPARE_TAGLINE)}" />
+  <meta name="twitter:image" content="${SITE_URL}/Assets/compare/splitwise.png" />
+
+  <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css?v=30" />
+  <link rel="stylesheet" href="/blog/blog.css?v=7" />
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
+</head>
+
+<body>
+${nav}
+
+  <header class="blog-hero">
+    <p class="section-label">Compare</p>
+    <h1 class="blog-hero-title">Expense splitting vs.<br /><em>subscription management.</em></h1>
+    <div class="compare-thesis-banner">
+      "${esc(COMPARE_TAGLINE)}"
+    </div>
+    <p class="blog-hero-sub">
+      Every tool below is good at what it was designed for. Here is an honest look at when another app fits your group better, and when Duepad saves you hours every month.
+    </p>
+  </header>
+
+  <main class="blog-index-wrap">
+    <div class="blog-grid">
+      ${comparisons
+        .map(
+          (c) => `<a href="/compare/${c.slug}" class="blog-card">
+        <div class="blog-cover-frame">
+          <img src="/Assets/compare/${c.slug}.svg" alt="${esc(c.coverAlt)}" width="1200" height="630" />
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-meta-row">
+            <span class="blog-cat-pill cat-indigo">Head-to-Head</span>
+            <span>${esc(c.readTime)}</span>
+          </div>
+          <h2 class="blog-card-title">${esc(c.title)}</h2>
+          <p class="blog-card-excerpt">${esc(c.subtitle)}</p>
+          <span class="blog-read-more">Read honest comparison →</span>
+        </div>
+      </a>`,
+        )
+        .join("\n")}
+    </div>
+
+    ${
+      roundups.length
+        ? `<h2 class="compare-hub-section-title">Multi-app roundups &amp; alternatives</h2>
+    <div class="blog-grid">
+      ${roundups
+        .map(
+          (p) => `<a href="/blog/${p.slug}" class="blog-card">
+        <div class="blog-cover-frame">
+          <img src="/Assets/blog/${p.slug}.svg" alt="${esc(p.coverAlt)}" width="1200" height="630" loading="lazy" />
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-meta-row">
+            <span class="blog-cat-pill cat-indigo">Roundup</span>
+            <span>${esc(p.readTime)}</span>
+          </div>
+          <h3 class="blog-card-title">${esc(p.title)}</h3>
+          <p class="blog-card-excerpt">${esc(p.subtitle)}</p>
+          <span class="blog-read-more">Read roundup →</span>
+        </div>
+      </a>`,
+        )
+        .join("\n")}
+    </div>`
+        : ""
+    }
+  </main>
+
+${footerAndModals}
+</body>
+
+</html>
+`;
+}
+
+function buildSitemapXml(posts, comparisons) {
   const today = "2026-12-03";
   const staticPages = [
     { loc: `${SITE_URL}/`, lastmod: today, priority: "1.0" },
+    { loc: `${SITE_URL}/compare`, lastmod: today, priority: "0.9" },
+    ...comparisons.map((c) => ({
+      loc: `${SITE_URL}/compare/${c.slug}`,
+      lastmod: c.updatedIso,
+      priority: "0.85",
+    })),
     { loc: `${SITE_URL}/blog`, lastmod: today, priority: "0.9" },
     ...posts.map((p) => ({
       loc: `${SITE_URL}/blog/${p.slug}`,
@@ -970,6 +1433,39 @@ for (const post of POSTS) {
 }
 
 fs.writeFileSync(path.join(BLOG_DIR, "index.html"), buildBlogIndexHtml(POSTS), "utf8");
-fs.writeFileSync(path.join(ROOT, "sitemap.xml"), buildSitemapXml(POSTS), "utf8");
 
-console.log(`Built ${POSTS.length} blog posts, SVG covers, blog index, and sitemap.xml.`);
+for (const comp of COMPARISONS) {
+  const svg = buildCompareCoverSvg(comp);
+  fs.writeFileSync(path.join(ASSETS_COMPARE_DIR, `${comp.slug}.svg`), svg, "utf8");
+  const html = buildComparePageHtml(comp, COMPARISONS);
+  const compDir = path.join(COMPARE_DIR, comp.slug);
+  fs.mkdirSync(compDir, { recursive: true });
+  fs.writeFileSync(path.join(compDir, "index.html"), html, "utf8");
+}
+fs.writeFileSync(
+  path.join(COMPARE_DIR, "index.html"),
+  buildCompareHubHtml(COMPARISONS, POSTS),
+  "utf8",
+);
+
+// Redirect legacy /blog/duepad-vs-splitwise-recurring-subscriptions -> /compare/splitwise
+const legacySplitwiseDir = path.join(
+  BLOG_DIR,
+  "duepad-vs-splitwise-recurring-subscriptions",
+);
+fs.mkdirSync(legacySplitwiseDir, { recursive: true });
+fs.writeFileSync(
+  path.join(legacySplitwiseDir, "index.html"),
+  `<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta http-equiv="refresh" content="0; url=/compare/splitwise"/><link rel="canonical" href="${SITE_URL}/compare/splitwise"/><title>Redirecting to Duepad vs. Splitwise</title></head><body><p>Redirecting to <a href="/compare/splitwise">Duepad vs. Splitwise</a>...</p></body></html>`,
+  "utf8",
+);
+
+fs.writeFileSync(
+  path.join(ROOT, "sitemap.xml"),
+  buildSitemapXml(POSTS, COMPARISONS),
+  "utf8",
+);
+
+console.log(
+  `Built ${POSTS.length} blog posts, ${COMPARISONS.length} /compare pages, SVG covers, and sitemap.xml.`,
+);

@@ -1,8 +1,36 @@
-// Nav scroll effect
+// Nav scroll effect + mobile hamburger menu
 const nav = document.getElementById('nav');
+const navBurger = nav ? nav.querySelector('.nav-burger') : null;
 const syncNavScroll = () => {
   if (nav) nav.classList.toggle('scrolled', window.scrollY > 40);
 };
+const closeMobileMenu = () => {
+  if (!nav) return;
+  nav.classList.remove('menu-open');
+  if (navBurger) navBurger.setAttribute('aria-expanded', 'false');
+};
+if (nav && navBurger) {
+  navBurger.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const nextOpen = !nav.classList.contains('menu-open');
+    nav.classList.toggle('menu-open', nextOpen);
+    navBurger.setAttribute('aria-expanded', nextOpen ? 'true' : 'false');
+  });
+  nav.querySelectorAll('.nav-links a').forEach((link) => {
+    link.addEventListener('click', closeMobileMenu);
+  });
+  document.addEventListener('click', (e) => {
+    if (nav.classList.contains('menu-open') && !nav.contains(e.target)) {
+      closeMobileMenu();
+    }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeMobileMenu();
+  });
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 860) closeMobileMenu();
+  });
+}
 window.addEventListener('scroll', syncNavScroll);
 syncNavScroll();
 

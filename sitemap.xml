@@ -6,6 +6,26 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://duepad.com/compare</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://duepad.com/compare/splitwise</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://duepad.com/compare/whatsapp</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://duepad.com/compare/google-sheets</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://duepad.com/blog</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.9</priority>
@@ -46,8 +66,18 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://duepad.com/blog/duepad-vs-splitwise-recurring-subscriptions</loc>
-    <lastmod>2026-11-19</lastmod>
+    <loc>https://duepad.com/blog/best-apps-for-shared-subscriptions</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://duepad.com/blog/splitwise-alternatives-recurring-expenses</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://duepad.com/blog/apps-for-collecting-money-from-friends-nigeria</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>

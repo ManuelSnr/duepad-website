@@ -746,126 +746,359 @@ export const POSTS = [
     ],
   },
   {
-    slug: "duepad-vs-splitwise-recurring-subscriptions",
+    slug: "best-apps-for-shared-subscriptions",
     category: "Comparisons",
-    coverVariant: "vs-splitwise",
+    coverVariant: "roundup-shared-apps",
     coverAlt:
-      "Comparison graphic contrasting expense trackers that log IOUs after billing against Duepad collecting shares before renewal",
-    title: "Duepad vs. Splitwise for Recurring Subscriptions: Why IOU Trackers Break Every Month",
+      "Comparison matrix of the 7 best apps for managing shared subscriptions, matching each tool to the exact group use case it is built for",
+    title: "7 Best Apps for Managing Shared Subscriptions in 2026 (Honest Breakdown)",
     seoTitle:
-      "Duepad vs Splitwise for Shared Subscriptions (2026 Comparison) | Duepad",
+      "7 Best Apps for Managing Shared Subscriptions (2026 Comparison) | Duepad",
     subtitle:
-      "Splitwise is great for weekend trips and dinner bills. Recurring monthly renewals have a different problem: knowing who is still in before your card gets charged.",
+      "Not every group needs the same tool. Here is an honest look at seven apps people use to split bills and subscriptions, including where other tools beat Duepad.",
     metaDescription:
-      "Compare Duepad vs Splitwise for shared subscriptions. See why pre-renewal check-ins, Paystack Naira collection, and USD-to-NGN FX locks beat manual IOU ledgers.",
+      "Compare the 7 best apps for managing shared subscriptions in 2026: Duepad, Splitwise, Tricount, Cino, Spliiit, Rocket Money, and Google Sheets.",
     keywords: [
-      "Duepad vs Splitwise",
-      "Splitwise alternative Nigeria",
-      "best app to split subscriptions",
-      "track shared subscriptions with friends",
-      "recurring payment collection Nigeria",
+      "best apps for managing shared subscriptions",
+      "apps to split subscriptions with friends",
+      "shared subscription manager",
+      "family plan cost splitting app",
+      "split recurring bills Nigeria",
     ],
-    publishedIso: "2026-11-19",
-    updatedIso: "2026-11-19",
-    displayDate: "19 Nov 2026",
-    readTime: "5 min read",
+    publishedIso: "2026-11-26",
+    updatedIso: "2026-12-03",
+    displayDate: "26 Nov 2026",
+    readTime: "7 min read",
     quickAnswerHtml:
-      "<strong>Splitwise</strong> is an expense ledger built to record who owes whom <em>after</em> someone has already paid for a dinner, trip, or house bill. <strong>Duepad</strong> is built specifically for recurring shared subscriptions: it asks members if they are still in <em>before</em> renewal, recalculates the split if someone opts out, and collects Naira payments straight into the admin's Nigerian bank account via Paystack.",
+      "Most expense-splitting apps help you figure out who owes what. <strong>Duepad</strong> helps you manage what happens next month, and the month after that. Pick <strong>Duepad</strong> for ongoing shared subscriptions (especially in Nigeria with Paystack &amp; USD-to-NGN pricing), <strong>Splitwise</strong> or <strong>Tricount</strong> for trips and uneven roommate IOUs, <strong>Cino</strong> in Europe/UK for virtual group cards, and <strong>Rocket Money</strong> for tracking solo bills.",
     bodyHtml: `
       <p>
-        If you go on a group trip to Accra or split groceries with flatmates, Splitwise does exactly what you need: everyone logs receipts as they spend, and you settle the net balance at the end.
+        Most expense-splitting apps help you figure out who owes what. Duepad helps you manage what happens next month, and the month after that.
       </p>
       <p>
-        When groups try to run ongoing monthly or annual subscriptions through a general expense tracker, four cracks show up by month two.
+        Because "splitting bills" covers everything from a weekend road trip to a 6-person Apple One plan, no single app wins every scenario. Here is a straightforward guide to the seven best options in 2026, including when another product is genuinely a better fit than Duepad.
       </p>
 
-      <h2>Where general expense trackers fall short on subscriptions</h2>
-      <ol>
-        <li>
-          <strong>They start after your card is already charged:</strong> A ledger records a debt after you paid the bill. If someone quietly stopped using the family plan three weeks ago, you find out only when they push back on paying you back.
-        </li>
-        <li>
-          <strong>Balances pile up instead of settling per cycle:</strong> An IOU of ₦1,500 sits in an app for four months without moving actual money into your bank account.
-        </li>
-        <li>
-          <strong>No native Naira checkout or Paystack settlement:</strong> In Nigeria, settling an Splitwise balance still means copying an account number into WhatsApp, transferring manually, sending a PDF receipt screenshot, and waiting for the admin to tick "settled."
-        </li>
-        <li>
-          <strong>No workspace access management:</strong> Expense trackers have nowhere to keep encrypted workspace invite notes or remind the admin to rotate access when someone opts out.
-        </li>
-      </ol>
-
-      <h2>Side-by-side: Duepad vs. Splitwise for recurring plans</h2>
+      <h2>Quick verdict by use case</h2>
 
       <div class="article-table-wrap">
         <table class="article-table">
           <thead>
             <tr>
-              <th>Capability</th>
-              <th>Duepad</th>
-              <th>Splitwise</th>
+              <th>App</th>
+              <th>Best For</th>
+              <th>Where It Falls Short</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><strong>Primary use case</strong></td>
-              <td>Recurring family, household, and team subscriptions</td>
-              <td>One-off shared expenses, trips, dinners, roommate IOUs</td>
+              <td><strong>1. Duepad</strong></td>
+              <td>Recurring family &amp; team subscriptions (pre-renewal check-ins + Paystack Naira &amp; USD-to-NGN collection)</td>
+              <td>Not built for one-off restaurant bills or multi-payer vacation tabs</td>
             </tr>
             <tr>
-              <td><strong>Pre-renewal "Still in?" check-in</strong></td>
-              <td>Automated magic-link check-in before billing day</td>
-              <td>Not built-in</td>
+              <td><strong>2. Splitwise</strong></td>
+              <td>Roommates &amp; group trips with many uneven one-off expenses</td>
+              <td>Free tier limits daily entries; logs debts after billing instead of collecting ahead</td>
             </tr>
             <tr>
-              <td><strong>Automatic split recalculation</strong></td>
-              <td>Updates instantly when a member opts out before renewal</td>
-              <td>Manual edit required each month</td>
+              <td><strong>3. Tricount</strong></td>
+              <td>Free, low-friction group travel splits without paywalls</td>
+              <td>Pure IOU ledger; no automated pre-renewal check-ins or Naira checkout</td>
             </tr>
             <tr>
-              <td><strong>Nigerian bank &amp; card collection</strong></td>
-              <td>Built-in via Paystack (100% of share to admin's bank)</td>
-              <td>Manual off-app bank transfers in Nigeria</td>
+              <td><strong>4. Cino</strong></td>
+              <td>Couples &amp; friends in the UK/EU wanting an auto-splitting virtual card</td>
+              <td>Requires UK/EEA banking; not available for Nigerian cards or Naira</td>
             </tr>
             <tr>
-              <td><strong>USD-to-NGN cycle FX lock</strong></td>
-              <td>Locks live FX + card buffer per renewal cycle</td>
-              <td>Paid Pro feature / manual FX entry</td>
+              <td><strong>5. Spliiit / Together Price</strong></td>
+              <td>Joining public co-subscription marketplaces in Europe</td>
+              <td>Marketplace fees &amp; region limits; awkward if you just want private friends/family</td>
             </tr>
             <tr>
-              <td><strong>Encrypted access notes</strong></td>
-              <td>Visible only to confirmed members; flags opt-outs</td>
-              <td>Not included</td>
+              <td><strong>6. Rocket Money</strong></td>
+              <td>Auditing and cancelling your own personal solo subscriptions</td>
+              <td>Single-player personal finance app; no group splitting or collection</td>
             </tr>
             <tr>
-              <td><strong>Free tier limits</strong></td>
-              <td>Manage up to 3 active workspaces free, join unlimited</td>
-              <td>Daily expense-entry caps on free tier</td>
+              <td><strong>7. Google Sheets</strong></td>
+              <td>Custom annual household budgets and total formula freedom</td>
+              <td>Zero automatic reminders or payment verification</td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <h2>When to use Splitwise vs. when to use Duepad</h2>
+      <h2>1. Duepad (Best for ongoing private group subscriptions)</h2>
       <p>
-        Use <strong>Splitwise</strong> when five friends are splitting Uber rides, Airbnb nights, and restaurant bills where different people pay at different times and want one net balance at the end of the weekend.
+        Duepad is purpose-built for private friend circles, households, and small teams sharing legitimate multi-seat plans (Spotify Family, YouTube Family, Apple One, Canva Teams, Claude Team). Seven days before renewal, Duepad asks everyone if they are still in, recalculates shares if someone opts out, locks a buffered USD-to-NGN rate for dollar plans, and collects Naira shares directly to the organizer's bank account via Paystack.
       </p>
       <p>
-        Use <strong>Duepad</strong> when one organizer holds the billing card for a recurring family or team subscription and wants every confirmed member's share in their bank account <em>before</em> renewal day, without sending awkward follow-up messages every month. See how that timeline works in our guide on <a href="/blog/collect-group-subscription-payments-without-chasing">collecting group subscription shares without chasing</a>.
+        <strong>Skip Duepad if:</strong> You want to split 25 Uber and dinner receipts from a holiday. Use Splitwise or Tricount for that.
+      </p>
+
+      <h2>2. Splitwise (Best for uneven roommate and travel tabs)</h2>
+      <p>
+        Splitwise remains the most mature ledger when five people are all paying for different things throughout a month. Its "Simplify debts" feature reduces ten messy IOUs into two clean transfers. Read our full <a href="/compare/splitwise">Duepad vs. Splitwise comparison</a> for a deeper look.
+      </p>
+
+      <h2>3. Tricount by bunq (Best free travel splitter)</h2>
+      <p>
+        If Splitwise's daily entry cap frustrates your travel group, Tricount lets anyone join a shared trip link and log expenses in multiple currencies with a generous free experience. Like Splitwise, it tracks balances rather than collecting recurring subscription shares upfront.
+      </p>
+
+      <h2>4. Cino (Best in UK/EU for virtual shared cards)</h2>
+      <p>
+        For users with UK or European bank accounts, Cino takes a clever angle: it creates a shared virtual Mastercard that pulls each member's percentage from their own bank card at the moment of purchase. It is not currently supported for Nigerian banks or Naira cards.
+      </p>
+
+      <h2>5. Spliiit &amp; Together Price (Best for European public marketplaces)</h2>
+      <p>
+        If you live in Europe and do not have friends to fill empty seats, marketplace platforms match strangers into open slots. Keep in mind that many subscription providers strictly require members to live in the same household, so sharing exclusively with your real household or team on a private tool avoids marketplace compliance headaches.
+      </p>
+
+      <h2>6. Rocket Money (Best for solo subscription cleanup)</h2>
+      <p>
+        Before sharing plans, if your real goal is finding forgotten trials draining your own bank statement in supported regions, Rocket Money (or manual quarterly bank audits) solves the solo side of subscription creep.
+      </p>
+
+      <h2>7. Google Sheets (Best for DIY budgeters)</h2>
+      <p>
+        When you want every utility bill, rent payment, and streaming plan inside one custom workbook, Google Sheets is unbeatable on flexibility, though you remain the human reminder engine. See our <a href="/compare/google-sheets">Duepad vs. Google Sheets breakdown</a>.
       </p>
     `,
     faqs: [
       {
-        q: "Is Duepad free to use like Splitwise?",
-        a: "Yes. On Duepad's Free plan, you can manage up to 3 active shared workspaces as an admin and join unlimited workspaces as a member with no monthly subscription fee. Power admins managing 4+ groups can optionally upgrade to Duepad Pro.",
+        q: "Which shared subscription app works best with Nigerian banks and Naira?",
+        a: "Duepad is built natively around Paystack Naira bank transfers and cards, routing 100% of each confirmed share to the organizer's Nigerian bank account and locking buffered USD-to-NGN rates for dollar-billed plans.",
       },
       {
-        q: "Does Duepad hold group funds in a wallet?",
-        a: "No. Member payments are processed by Paystack and 100% of each confirmed share routes directly to the admin's verified Nigerian bank account, typically settling the next working day.",
+        q: "Should I use Splitwise or Duepad if my flatmates share both groceries and Netflix?",
+        a: "Many households use Splitwise or Tricount for variable weekly groceries and Duepad for fixed monthly/annual subscriptions where pre-renewal check-ins and automatic Paystack collection save manual bank transfers.",
       },
       {
-        q: "Can members confirm they are still in without remembering a password?",
-        a: "After accepting their initial workspace invite, members can answer pre-renewal check-ins directly from a one-tap magic link in their email.",
+        q: "Are public subscription-sharing marketplaces safe for every plan?",
+        a: "Sharing consumer family plans with strangers outside your household often violates provider terms (such as Netflix Household, Spotify Family, and YouTube Family rules). Private coordination tools like Duepad are designed for your real household, family, or team.",
+      },
+    ],
+  },
+  {
+    slug: "splitwise-alternatives-recurring-expenses",
+    category: "Comparisons",
+    coverVariant: "roundup-splitwise-alt",
+    coverAlt:
+      "Comparison of the 5 best Splitwise alternatives for recurring group expenses, matching tools to subscriptions, trips, open-source privacy, and spreadsheets",
+    title: "5 Best Splitwise Alternatives for Recurring Group Expenses (2026)",
+    seoTitle:
+      "5 Best Splitwise Alternatives for Recurring Expenses (2026) | Duepad",
+    subtitle:
+      "Since Splitwise tightened its free tier, groups have been looking for cleaner alternatives. The right replacement depends on whether your bills are one-off or recurring.",
+    metaDescription:
+      "Looking for a Splitwise alternative without daily entry limits? Compare Duepad, Tricount, Spliit, Settle Up, and Google Sheets for recurring group bills.",
+    keywords: [
+      "Splitwise alternatives",
+      "Splitwise alternative for recurring expenses",
+      "free apps like Splitwise",
+      "Splitwise alternative Nigeria",
+      "recurring bill splitting app",
+    ],
+    publishedIso: "2026-11-18",
+    updatedIso: "2026-12-03",
+    displayDate: "18 Nov 2026",
+    readTime: "6 min read",
+    quickAnswerHtml:
+      "If you want a free replacement for <strong>group trips and uneven roommate tabs</strong>, pick <strong>Tricount</strong> or open-source <strong>Spliit</strong>. If your main recurring bills are <strong>shared subscriptions</strong> (Spotify Family, YouTube Family, Canva Teams, Apple One), pick <strong>Duepad</strong> so members check in and pay via Paystack <em>before</em> your card gets charged each month.",
+    bodyHtml: `
+      <p>
+        When Splitwise added daily expense caps and cooldown timers to its free plan, millions of friend groups went hunting for a replacement. Most people quickly discovered that "group expenses" actually split into two completely different jobs.
+      </p>
+      <p>
+        Most expense-splitting apps help you figure out who owes what. Duepad helps you manage what happens next month, and the month after that. Here are the five best Splitwise alternatives in 2026, matched honestly to what each one does best.
+      </p>
+
+      <div class="article-table-wrap">
+        <table class="article-table">
+          <thead>
+            <tr>
+              <th>Alternative</th>
+              <th>Sweet Spot</th>
+              <th>Pricing Model</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Duepad</strong></td>
+              <td>Recurring shared subscriptions &amp; Paystack Naira collection</td>
+              <td>Free up to 3 managed workspaces; Pro for unlimited</td>
+            </tr>
+            <tr>
+              <td><strong>2. Tricount</strong></td>
+              <td>Group holidays, road trips, and multi-payer tabs</td>
+              <td>Generous free tier</td>
+            </tr>
+            <tr>
+              <td><strong>3. Spliit (spliit.app)</strong></td>
+              <td>No-signup, open-source web IOU sharing</td>
+              <td>Free &amp; open-source</td>
+            </tr>
+            <tr>
+              <td><strong>4. Settle Up</strong></td>
+              <td>Roommate households across iOS, Android &amp; web</td>
+              <td>Free with ads; low-cost premium</td>
+            </tr>
+            <tr>
+              <td><strong>5. Google Sheets</strong></td>
+              <td>Custom household ledgers with full manual control</td>
+              <td>Free</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>1. Duepad: Best when your recurring bills are shared subscriptions</h2>
+      <p>
+        If 80% of what you logged in Splitwise was monthly streaming, cloud storage, internet, or team software where <em>your</em> card gets billed every month, switching to another IOU ledger leaves the real problem unsolved. Duepad emails pre-renewal check-ins 7 days out, updates the split if someone opts out, locks USD-to-NGN FX rates, and routes shares straight to your Nigerian bank account via Paystack. Compare them directly on <a href="/compare/splitwise">Duepad vs. Splitwise</a>.
+      </p>
+
+      <h2>2. Tricount: Best 1-for-1 replacement for group trips</h2>
+      <p>
+        For vacations where four friends take turns paying for taxis, boat rides, and dinners, Tricount is fast, intuitive, works offline on flights, and does not punish free users for logging five expenses in an afternoon.
+      </p>
+
+      <h2>3. Spliit (spliit.app): Best minimalist open-source option</h2>
+      <p>
+        Developers and privacy-minded groups love Spliit because nobody even has to create an account: you create a group URL, drop the link in chat, and log shared expenses cleanly in the browser. Because anyone with the link can edit entries and there is no payment rail attached, it works best for high-trust small circles settling manually.
+      </p>
+
+      <h2>4. Settle Up: Best traditional roommate ledger</h2>
+      <p>
+        Settle Up handles uneven roommate weightings (for example, when one flatmate has the en-suite room and pays 40% of utilities) and supports recurring ledger entries, though members still transfer money manually outside the app.
+      </p>
+
+      <h2>5. Google Sheets: Best when one person wants total control</h2>
+      <p>
+        Zero app installs, zero daily limits, infinite formulas. Just remember that a spreadsheet never nudges a late payer for you (see <a href="/compare/google-sheets">Duepad vs. Google Sheets</a>).
+      </p>
+    `,
+    faqs: [
+      {
+        q: "What is the best completely free alternative to Splitwise for a weekend trip?",
+        a: "Tricount and open-source Spliit (spliit.app) are both excellent free choices for logging variable trip expenses across multiple payers without hitting daily entry caps.",
+      },
+      {
+        q: "What is the best Splitwise alternative for monthly shared subscriptions?",
+        a: "Duepad is purpose-built for recurring shared subscriptions: instead of tracking post-payment IOUs, it runs pre-renewal 'Still in?' check-ins and collects shares ahead of billing day via Paystack.",
+      },
+      {
+        q: "Can I migrate just my recurring subscriptions to Duepad and keep another app for trips?",
+        a: "Yes, and that is what most groups prefer: use Tricount or Splitwise when travelling, and put ongoing monthly or annual plans on Duepad so renewals run automatically.",
+      },
+    ],
+  },
+  {
+    slug: "apps-for-collecting-money-from-friends-nigeria",
+    category: "Comparisons",
+    coverVariant: "roundup-nigeria-collect",
+    coverAlt:
+      "Guide comparing the best ways to collect money from friends in Nigeria across one-off events, group savings targets, casual transfers, and recurring subscriptions",
+    title: "Best Ways to Collect Money From Friends in Nigeria (2026 Comparison)",
+    seoTitle:
+      "Best Apps to Collect Money From Friends in Nigeria (2026 Guide) | Duepad",
+    subtitle:
+      "Collecting for aso-ebi, saving for December travel, and splitting a monthly subscription are three totally different jobs. Pick the Nigerian tool built for yours.",
+    metaDescription:
+      "Compare the best ways to collect money from friends in Nigeria: Paystack Payment Pages, PiggyVest/Cowrywise group targets, WhatsApp transfers, and Duepad.",
+    keywords: [
+      "apps for collecting money from friends in Nigeria",
+      "group contribution app Nigeria",
+      "collect group payments Nigeria",
+      "Paystack payment link vs Duepad",
+      "split bills in Nigeria",
+    ],
+    publishedIso: "2026-11-06",
+    updatedIso: "2026-12-03",
+    displayDate: "6 Nov 2026",
+    readTime: "6 min read",
+    quickAnswerHtml:
+      "In Nigeria, match the tool to the timeline: use <strong>Paystack or Flutterwave Payment Links</strong> for one-off event or birthday collections, <strong>PiggyVest or Cowrywise Group Targets</strong> when friends are saving toward a future goal and earning interest, <strong>WhatsApp + bank transfer</strong> for a quick 2-person split, and <strong>Duepad</strong> for recurring monthly or annual shared subscriptions.",
+    bodyHtml: `
+      <p>
+        Search for "how to collect money from friends in Nigeria" and most lists mash together savings apps, merchant payment links, and expense trackers as if they solve the same problem. They don't.
+      </p>
+      <p>
+        Picking the wrong one creates unnecessary friction: you should not open a fintech savings pool just to split ₦2,500 Spotify Family, and you should not use a subscription tool to sell 80 wedding aso-ebi packages. Here is an honest breakdown of which Nigerian-friendly option fits each scenario best.
+      </p>
+
+      <div class="article-table-wrap">
+        <table class="article-table">
+          <thead>
+            <tr>
+              <th>Option</th>
+              <th>Ideal Scenario in Nigeria</th>
+              <th>Why It Fits</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Duepad</strong></td>
+              <td>Recurring shared subscriptions (NGN &amp; USD plans)</td>
+              <td>Automated pre-renewal check-ins, auto split updates, USD→NGN lock, direct Paystack payout</td>
+            </tr>
+            <tr>
+              <td><strong>2. Paystack / Flutterwave Pages</strong></td>
+              <td>One-off group collections (birthdays, dinners, tickets, aso-ebi)</td>
+              <td>Anyone can pay via bank transfer/card with a single link; no ongoing cycle logic needed</td>
+            </tr>
+            <tr>
+              <td><strong>3. PiggyVest / Cowrywise Targets</strong></td>
+              <td>Group savings toward a future target (trips, rent, projects)</td>
+              <td>Holds pooled funds safely over months and pays interest while the group saves</td>
+            </tr>
+            <tr>
+              <td><strong>4. WhatsApp + Bank Transfer</strong></td>
+              <td>Casual 2-person splits or instant lunch payback</td>
+              <td>Zero setup when only one friend owes you right now</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>1. One-off group collections: Use Paystack or Flutterwave Payment Pages</h2>
+      <p>
+        If thirty classmates are pitching in ₦10,000 each for a friend's wedding gift or reunion dinner, a simple Paystack or Flutterwave Payment Page is hard to beat. You create one link, drop it in the group, get a clean CSV of who paid, and close the link when the event is over. Because there is no "next month," you do not need recurring check-ins.
+      </p>
+
+      <h2>2. Long-term group goals: Use PiggyVest or Cowrywise Group Targets</h2>
+      <p>
+        When five friends want to save ₦500,000 each toward a December trip, keeping that money in one friend's personal current account is risky and earns nothing. Dedicated Nigerian savings platforms lock the target, show transparent progress, and earn yield until the maturity date.
+      </p>
+
+      <h2>3. Two-person everyday splits: Stick with WhatsApp + Bank Transfer</h2>
+      <p>
+        If it is just you and your sibling splitting one bill, don't overcomplicate it. A bank standing order or a ten-second NIP transfer works fine (see our honest <a href="/compare/whatsapp">Duepad vs. WhatsApp comparison</a>).
+      </p>
+
+      <h2>4. Recurring shared subscriptions: Use Duepad</h2>
+      <p>
+        Most expense-splitting apps help you figure out who owes what. Duepad helps you manage what happens next month, and the month after that.
+      </p>
+      <p>
+        Subscriptions have moving parts that static payment links cannot handle: Lara opts out before May's cycle so the 5-way split becomes 4-way; the USD exchange rate shifts before your ChatGPT Team or Canva Teams renewal; someone forgets whether they paid for June. Duepad automates that entire monthly loop and still settles 100% of every Naira share straight to your Nigerian bank account via Paystack.
+      </p>
+    `,
+    faqs: [
+      {
+        q: "Does Duepad hold my group's money like a savings app?",
+        a: "No. Duepad is not a wallet or savings pool. Contributions are processed by Paystack and 100% of each confirmed share settles directly to the organizer's verified Nigerian bank account, typically the next working day.",
+      },
+      {
+        q: "When is a plain Paystack Payment Page better than Duepad?",
+        a: "A standalone Paystack Payment Page is better for one-time collections (like birthday gifts, charity drives, or event tickets) where there is no recurring monthly renewal, seat opt-out, or changing per-person split.",
+      },
+      {
+        q: "Can Duepad collect Naira for dollar-billed subscriptions in Nigeria?",
+        a: "Yes. Duepad locks the live USD-to-NGN exchange rate plus a card FX buffer when each renewal cycle opens so members pay an exact Naira share via bank transfer or card.",
       },
     ],
   },
