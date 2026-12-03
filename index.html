@@ -48,7 +48,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=27" />
+  <link rel="stylesheet" href="style.css?v=28" />
   <link rel="icon" href="/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
 </head>
@@ -58,15 +58,16 @@
     <a href="#" class="nav-logo"><img src="Assets/Logo.svg" alt="Duepad logo"></a>
     <div class="nav-links">
       <a href="#problem">Problem</a>
-      <a href="#features">Features</a>
       <a href="#how">How it works</a>
+      <a href="#features">Features</a>
       <a href="#calculator">Calculator</a>
+      <a href="#pricing">Pricing</a>
     </div>
     <a href="#waitlist" class="nav-cta" data-open-waitlist>Get early access</a>
   </nav>
 
   <section class="hero">
-    <div class="hero-badge">Let Duepad be the bad guy.</div>
+    <div class="hero-badge">Share Subscriptions. Not the Stress</div>
     <h1>Know who’s still in.<br /><em>Before your card gets charged.</em></h1>
     <p class="hero-sub">
       Stop chasing friends every month. Invite your group once, and let Duepad handle the awkward follow-ups, fair
@@ -100,7 +101,7 @@
       </div>
       <div class="preview-body">
         <div class="preview-header">
-          <div class="preview-title">My subscriptions</div>
+          <div class="preview-title">Shared subscriptions</div>
           <div class="preview-stats">
             <div class="preview-stat">
               <span class="preview-stat-lbl">Monthly spend</span>
@@ -288,6 +289,46 @@
             <span class="bubble-time">1:42 PM</span>
           </div>
           <div class="chat-label">The subscription isn't the problem. The people are.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how-section" id="how">
+    <div class="section-inner">
+      <p class="section-label reveal">How it works</p>
+      <h2 class="section-h reveal">
+        Autopilot.<br /><em>Zero group chat nudges.</em>
+      </h2>
+      <div class="steps reveal">
+        <div class="step">
+          <div class="step-num">01</div>
+          <div class="step-title">Add a subscription</div>
+          <div class="step-desc">
+            Name it, set the cost (NGN or USD), pick the renewal date, and connect your bank.
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <div class="step-title">Invite your group</div>
+          <div class="step-desc">
+            Add members by email. They accept in one click and see their share.
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <div class="step-title">Automatic check-ins</div>
+          <div class="step-desc">
+            Days before renewal, everyone gets reminded to tap Still in or Opt out. Splits adjust automatically.
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <div class="step-title">Collect &amp; get paid</div>
+          <div class="step-desc">
+            Confirmed members pay via Paystack, and 100% of every share routes straight to your bank so you can renew
+            with the provider as usual.
+          </div>
         </div>
       </div>
     </div>
@@ -709,51 +750,10 @@
     </div>
   </section>
 
-  <section class="how-section" id="how">
-    <div class="section-inner">
-      <p class="section-label reveal">How it works</p>
-      <h2 class="section-h reveal">
-        Autopilot.<br /><em>Zero group chat nudges.</em>
-      </h2>
-      <div class="steps reveal">
-        <div class="step">
-          <div class="step-num">01</div>
-          <div class="step-title">Add a subscription</div>
-          <div class="step-desc">
-            Name it, set the cost (NGN or USD), pick the renewal date, and connect your bank.
-          </div>
-        </div>
-        <div class="step">
-          <div class="step-num">02</div>
-          <div class="step-title">Invite your group</div>
-          <div class="step-desc">
-            Add members by email. They accept in one click and see their share.
-          </div>
-        </div>
-        <div class="step">
-          <div class="step-num">03</div>
-          <div class="step-title">Automatic check-ins</div>
-          <div class="step-desc">
-            Days before renewal, everyone gets reminded to tap Still in or Opt out. Splits adjust automatically.
-          </div>
-        </div>
-        <div class="step">
-          <div class="step-num">04</div>
-          <div class="step-title">Collect &amp; get paid</div>
-          <div class="step-desc">
-            Confirmed members pay via Paystack, and 100% of every share routes straight to your bank so you can renew
-            with the provider as usual.
-          </div>
-        </div>
-      </div>
-  </section>
-
-
-
   <section class="pricing-section section" id="calculator">
     <div class="section-inner">
       <p class="section-label reveal">Split calculator</p>
-      <h2 class="section-h reveal" style="margin-bottom: 2rem;">See what your group<br /><em>actually pays.</em></h2>
+      <h2 class="section-h reveal" style="margin-bottom: 2rem;">See how much you save<br /><em>splitting a plan.</em></h2>
 
       <div class="calc-wrap reveal">
         <div class="calc-currency-wrap">
@@ -768,7 +768,7 @@
         </div>
 
         <div class="calc-card">
-          <div class="calc-eyebrow">Each member pays</div>
+          <div class="calc-eyebrow">Estimated share per person</div>
           <div class="calc-figure">
             <span class="calc-amount" id="calcTotal">₦914</span>
             <span class="calc-period">/ month</span>
@@ -798,7 +798,7 @@
 
         <div class="calc-control">
           <div class="calc-control-head">
-            <span class="calc-label">Monthly plan</span>
+            <span class="calc-label">Shared subscription cost</span>
           </div>
           <div class="calc-pills" id="calcPills">
             <!-- Populated by script.js -->
@@ -811,7 +811,7 @@
         </div>
 
         <p class="calc-footnote" id="calcFootnote">
-          4.5% under ₦2,500 · ₦100 + 3% from ₦2,500+. <strong>No extra charges.</strong>
+          Est. based on a 3% processing fee under ₦2,500 · ₦100 + 3% from ₦2,500+
         </p>
 
         <div style="display: flex; justify-content: center; margin-top: 2rem;">
@@ -822,6 +822,75 @@
                 stroke-linejoin="round" />
             </svg>
           </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="plans-section section" id="pricing">
+    <div class="section-inner">
+      <div class="plans-head reveal">
+        <div>
+          <p class="section-label">Pricing</p>
+          <h2 class="section-h" style="margin-bottom: 0;">Simple pricing for<br /><em>shared subscriptions.</em></h2>
+        </div>
+        <div class="plans-toggle" role="tablist" aria-label="Billing interval">
+          <button type="button" class="plans-toggle-btn active" data-plan-interval="monthly" role="tab"
+            aria-selected="true">Monthly</button>
+          <button type="button" class="plans-toggle-btn" data-plan-interval="yearly" role="tab" aria-selected="false">
+            Yearly <span class="plans-save-tag">2 months free</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="plans-grid reveal">
+        <div class="plan-card">
+          <div class="plan-card-top">
+            <h3 class="plan-name">Free</h3>
+            <span class="plan-pill">Admin</span>
+          </div>
+          <div class="plan-price-row">
+            <span class="plan-price">₦0</span>
+          </div>
+          <p class="plan-sub">For everyday subscription sharing.</p>
+          <hr class="plan-divider" />
+          <ul class="plan-features">
+            <li>3 active workspaces you manage</li>
+            <li>Unlimited joined workspaces</li>
+            <li>Automated renewal reminders</li>
+            <li>Participation check-ins &amp; fair splits</li>
+            <li>Payment collection &amp; live USD → NGN FX pricing</li>
+            <li>Encrypted credential vault</li>
+            <li>Smart Insights</li>
+            <li>Payment receipts and history</li>
+          </ul>
+          <a href="#waitlist" class="plan-btn plan-btn-secondary" data-open-waitlist>Get early access</a>
+        </div>
+
+        <div class="plan-card-pro-wrap">
+          <div class="plan-card plan-card-pro">
+            <div class="plan-card-top">
+              <h3 class="plan-name">Pro</h3>
+              <span class="plan-pill plan-pill-dark">Super Admin</span>
+            </div>
+            <div class="plan-price-row">
+              <span class="plan-price" id="proPlanPrice">₦2,500</span>
+              <span class="plan-cadence" id="proPlanCadence">/ month</span>
+            </div>
+            <p class="plan-sub">For organizers who need more control.</p>
+            <hr class="plan-divider" />
+            <ul class="plan-features">
+              <li>Everything in Free</li>
+              <li>Unlimited workspaces you manage</li>
+              <li>Lower processing fees for your group</li>
+              <li>Early-bird fee credits (auto-applied to the first 3 members who pay each month)</li>
+              <li>Custom reminders &amp; payment nudges</li>
+              <li>Downloadable PDF cycle summaries</li>
+              <li>CSV data exports</li>
+            </ul>
+            <a href="#waitlist" class="plan-btn plan-btn-primary pro-btn-shimmer" id="proPlanCta" data-open-waitlist>Get
+              early access</a>
+          </div>
         </div>
       </div>
     </div>
@@ -843,9 +912,10 @@
           </button>
           <div class="faq-a">
             <div class="faq-a-inner">
-              Nobody pays a monthly subscription. Admins use Duepad for free and receive 100% of every share. Members
-              only pay a small processing fee at checkout (4.5% under ₦2,500, or ₦100 + 3% from ₦2,500+), which can be
-              reduced with fee credits earned from paying on time or referring friends.
+              Admins can manage up to 3 active workspaces for free (and join unlimited groups as a member), receiving
+              100% of every share. Organizers managing more groups can upgrade to Duepad Pro for
+              unlimited workspaces, lower member processing fees, early-bird fee credits, and custom payment nudges.
+              Members pay a small processing fee at checkout, which can be reduced with fee credits.
             </div>
           </div>
         </div>
@@ -862,7 +932,7 @@
             <div class="faq-a-inner">
               No. Duepad handles check-ins and contribution collection. Payments typically reach the Admin's bank
               account the next
-              working day after a member pays. The Admin pays the provider as usual, then confirm renewal in Duepad to
+              working day after a member pays. The Admin pays the provider as usual, then confirms renewal in Duepad to
               start
               the next cycle.
             </div>
@@ -879,8 +949,9 @@
           </button>
           <div class="faq-a">
             <div class="faq-a-inner">
-              Yes. You can create and manage unlimited shared subscriptions for free, whether they’re billed in Naira
-              (NGN) or USD with Naira collection enabled.
+              Yes. You can manage up to 3 active shared subscriptions for free (and join unlimited groups as a member),
+              or upgrade to Duepad Pro for unlimited workspaces, whether billed in Naira (NGN) or USD with Naira
+              collection enabled.
             </div>
           </div>
         </div>
@@ -895,9 +966,10 @@
           </button>
           <div class="faq-a">
             <div class="faq-a-inner">
-              Duepad automatically emails participants when your check-in window opens (5 days before renewal by
+              Duepad automatically emails participants when your check-in window opens (7 days before renewal by
               default) and sends a payment follow-up 1 day before renewal. Anyone who hasn't responded is flagged on
-              your dashboard, and you can send them a 1-click WhatsApp nudge anytime.
+              your dashboard, and you can send them a 1-click WhatsApp nudge anytime, or trigger instant email payment
+              nudges on Duepad Pro.
             </div>
           </div>
         </div>
@@ -945,6 +1017,23 @@
             <div class="faq-a-inner">
               Yes. Participants need a Duepad account to accept an invite and access the shared workspace. After that,
               renewal check-ins can be answered from a magic link without signing in.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            <span>What happens if I cancel Duepad Pro?</span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="faq-a">
+            <div class="faq-a-inner">
+              You keep full Pro access until the end of your current billing period. After that, your account returns
+              to Free (up to 3 active workspaces you manage). Your data, members, and payment history are never
+              deleted, and you can upgrade again anytime.
             </div>
           </div>
         </div>
@@ -1039,7 +1128,7 @@
     </div>
   </div>
 
-  <script src="script.js?v=24"></script>
+  <script src="script.js?v=26"></script>
 </body>
 
 </html>

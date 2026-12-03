@@ -434,7 +434,7 @@ if (calcMembersInput) {
   // Matches Duepad's ngn-contribution-v1 quote & default USD/NGN FX settings
   const FLAT_FEE_THRESHOLD_KOBO = 250000; // ₦2,500
   const FLAT_FEE_KOBO = 10000;            // ₦100
-  const USD_NGN_BASE = 1550;
+  const USD_NGN_BASE = 1400;
   const USD_NGN_MARKUP = 1.15;            // 15% card FX buffer
   const EFFECTIVE_USD_RATE = USD_NGN_BASE * USD_NGN_MARKUP;
 
@@ -529,7 +529,7 @@ if (calcMembersInput) {
 
   function quoteShareKobo(shareKobo) {
     const micro = shareKobo < FLAT_FEE_THRESHOLD_KOBO;
-    const bps = micro ? 450 : 300;
+    const bps = 300;
     const pctFee = Math.floor((shareKobo * bps + 5000) / 10000);
     const feeKobo = pctFee + (micro ? 0 : FLAT_FEE_KOBO);
     return {
@@ -636,7 +636,7 @@ if (calcMembersInput) {
     calcSubSummary.innerHTML =
       `That’s <strong>${formatShortNgn(yearlyCollectedNaira)}</strong> saved per year vs paying alone.`;
     calcFootnote.innerHTML =
-      '4.5% under ₦2,500 · ₦100 + 3% from ₦2,500+. <strong>No extra charges.</strong>';
+      'Est. based on a 3% processing fee under ₦2,500 · ₦100 + 3% from ₦2,500+';
   }
 
   calcMembersInput.addEventListener('input', () => {
@@ -673,3 +673,27 @@ if (calcMembersInput) {
   renderPills();
   renderResult();
 }
+
+
+// Pricing plans Monthly / Yearly toggle
+(function initPricingPlansToggle() {
+  const buttons = document.querySelectorAll('[data-plan-interval]');
+  const priceEl = document.getElementById('proPlanPrice');
+  const cadenceEl = document.getElementById('proPlanCadence');
+  const ctaEl = document.getElementById('proPlanCta');
+  if (!buttons.length || !priceEl || !cadenceEl) return;
+
+  buttons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const interval = btn.getAttribute('data-plan-interval');
+      const isYearly = interval === 'yearly';
+      buttons.forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+      priceEl.textContent = isYearly ? '₦25,000' : '₦2,500';
+      cadenceEl.textContent = isYearly ? '/ year' : '/ month';
+    });
+  });
+})();
