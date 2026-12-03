@@ -35,17 +35,17 @@ const CATEGORY_THEMES = {
     border: "#BFE0E5",
     text: "#1D636E",
   },
+  Perspectives: {
+    cls: "cat-terracotta",
+    bg: "#FBECE8",
+    border: "#F0CFC6",
+    text: "#9E3B24",
+  },
   Playbooks: {
     cls: "cat-emerald",
     bg: "#E8F5EF",
     border: "#C5E2D3",
     text: "#2D6A4F",
-  },
-  "Nigeria & FX": {
-    cls: "cat-amber",
-    bg: "#FDF3DF",
-    border: "#EED7A8",
-    text: "#8A5600",
   },
   Comparisons: {
     cls: "cat-indigo",
@@ -341,6 +341,91 @@ function buildCoverSvg(post) {
         <text x="661" y="424" font-family="-apple-system, sans-serif" font-size="14" font-weight="600" fill="#A8E5C3">100% provider-compliant</text>
       </g>
     `;
+  } else if (post.coverVariant === "essay-group-chat") {
+    diagram = `
+      <g filter="url(#cardShadow)">
+        <rect x="230" y="145" width="740" height="350" rx="22" fill="#FFFFFF" stroke="#E0DDD6"/>
+        <text x="276" y="192" font-family="-apple-system, sans-serif" font-size="14" font-weight="600" fill="#6B6860">Family Plan Group · 6 members</text>
+        <line x1="265" y1="212" x2="935" y2="212" stroke="#ECE9E2"/>
+
+        <rect x="276" y="232" width="290" height="42" rx="16" fill="#F4F1EA"/>
+        <text x="298" y="258" font-family="-apple-system, sans-serif" font-size="14.5" fill="#1A1916">Did anyone see that match last night?</text>
+        <text x="580" y="258" font-family="-apple-system, sans-serif" font-size="12" fill="#9A968E">10:12 AM</text>
+
+        <rect x="276" y="286" width="245" height="42" rx="16" fill="#F4F1EA"/>
+        <text x="298" y="312" font-family="-apple-system, sans-serif" font-size="14.5" fill="#1A1916">Drop the link! Sending memes now</text>
+        <text x="535" y="312" font-family="-apple-system, sans-serif" font-size="12" fill="#9A968E">10:13 AM</text>
+
+        <rect x="445" y="346" width="480" height="48" rx="16" fill="#163826"/>
+        <text x="470" y="375" font-family="-apple-system, sans-serif" font-size="14.5" font-weight="500" fill="#FFFFFF">Hey guys, renewal is Friday. Everyone sending ₦1,500?</text>
+
+        <text x="600" y="446" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13.5" font-style="italic" fill="#9E3B24">Seen by everyone · 0 replies since 10:15 AM</text>
+      </g>
+    `;
+  } else if (post.coverVariant === "essay-one-thousand-naira") {
+    diagram = `
+      <g filter="url(#cardShadow)">
+        <rect x="220" y="155" width="760" height="335" rx="22" fill="#FFFFFF" stroke="#E0DDD6"/>
+        <text x="270" y="212" font-family="Georgia, serif" font-size="38" fill="#1A1916">Share owed: ₦1,000</text>
+        <rect x="775" y="184" width="155" height="34" rx="17" fill="#FBECE8"/>
+        <text x="852" y="206" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13" font-weight="600" fill="#9E3B24">3rd follow-up</text>
+        <line x1="270" y1="238" x2="930" y2="238" stroke="#ECE9E2"/>
+
+        <text x="270" y="286" font-family="-apple-system, sans-serif" font-size="16" fill="#6B6860">1st reminder (Monday)</text>
+        <text x="930" y="286" text-anchor="end" font-family="-apple-system, sans-serif" font-size="15" font-weight="600" fill="#2D6A4F">"No wahala, sending tonight"</text>
+        <line x1="270" y1="308" x2="930" y2="308" stroke="#F2EFE8"/>
+
+        <text x="270" y="346" font-family="-apple-system, sans-serif" font-size="16" fill="#6B6860">2nd reminder (Thursday)</text>
+        <text x="930" y="346" text-anchor="end" font-family="-apple-system, sans-serif" font-size="15" font-weight="600" fill="#8A5600">Feels like nagging</text>
+        <line x1="270" y1="368" x2="930" y2="368" stroke="#F2EFE8"/>
+
+        <text x="270" y="406" font-family="-apple-system, sans-serif" font-size="16" fill="#6B6860">3rd reminder (Sunday)</text>
+        <text x="930" y="406" text-anchor="end" font-family="-apple-system, sans-serif" font-size="15" font-weight="600" fill="#9E3B24">Admin quietly eats the ₦1,000</text>
+      </g>
+    `;
+  } else if (post.coverVariant === "essay-dont-ghost") {
+    diagram = `
+      <g filter="url(#cardShadow)">
+        <rect x="215" y="165" width="770" height="315" rx="22" fill="#FFFFFF" stroke="#E0DDD6"/>
+        <text x="265" y="218" font-family="Georgia, serif" font-size="30" fill="#1A1916">YouTube Family renews in 7 days</text>
+        <text x="265" y="248" font-family="-apple-system, sans-serif" font-size="15" fill="#6B6860">Still in for next month? Pick one in 1 tap so the group can plan.</text>
+        <line x1="265" y1="274" x2="935" y2="274" stroke="#ECE9E2"/>
+
+        <rect x="265" y="304" width="315" height="62" rx="16" fill="#163826"/>
+        <text x="422" y="341" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">✓ Yes, I'm still in (₦467)</text>
+
+        <rect x="610" y="304" width="325" height="62" rx="16" fill="#F7F5F0" stroke="#CCC9C0"/>
+        <text x="772" y="341" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="16" font-weight="600" fill="#1A1916">Sitting next month out</text>
+
+        <text x="600" y="428" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="14" fill="#6B6860">Both answers keep friendships intact. Only silence breaks the split.</text>
+      </g>
+    `;
+  } else if (post.coverVariant === "essay-who-reminds") {
+    diagram = `
+      <g filter="url(#cardShadow)">
+        <rect x="200" y="160" width="800" height="325" rx="22" fill="#FFFFFF" stroke="#E0DDD6"/>
+        <text x="248" y="212" font-family="Georgia, serif" font-size="29" fill="#1A1916">The "Organized Friend" Mental Calendar</text>
+        <rect x="780" y="186" width="172" height="34" rx="17" fill="#E8F5EF"/>
+        <text x="866" y="208" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13" font-weight="600" fill="#2D6A4F">Automated on Duepad</text>
+        <line x1="248" y1="238" x2="952" y2="238" stroke="#ECE9E2"/>
+
+        <rect x="248" y="264" width="336" height="82" rx="14" fill="#F7F5F0"/>
+        <text x="272" y="298" font-family="-apple-system, sans-serif" font-size="15.5" font-weight="600" fill="#1A1916">Spotify Family · 4th of month</text>
+        <text x="272" y="324" font-family="-apple-system, sans-serif" font-size="13.5" fill="#2D6A4F">Check-ins sent automatically</text>
+
+        <rect x="616" y="264" width="336" height="82" rx="14" fill="#F7F5F0"/>
+        <text x="640" y="298" font-family="-apple-system, sans-serif" font-size="15.5" font-weight="600" fill="#1A1916">YouTube Family · 12th of month</text>
+        <text x="640" y="324" font-family="-apple-system, sans-serif" font-size="13.5" fill="#2D6A4F">5 of 5 shares settled</text>
+
+        <rect x="248" y="366" width="336" height="82" rx="14" fill="#F7F5F0"/>
+        <text x="272" y="400" font-family="-apple-system, sans-serif" font-size="15.5" font-weight="600" fill="#1A1916">Canva Teams · 19th of month</text>
+        <text x="272" y="426" font-family="-apple-system, sans-serif" font-size="13.5" fill="#2D6A4F">USD → NGN rate locked</text>
+
+        <rect x="616" y="366" width="336" height="82" rx="14" fill="#F7F5F0"/>
+        <text x="640" y="400" font-family="-apple-system, sans-serif" font-size="15.5" font-weight="600" fill="#1A1916">Apple One · 27th of month</text>
+        <text x="640" y="426" font-family="-apple-system, sans-serif" font-size="13.5" fill="#2D6A4F">Zero manual reminders</text>
+      </g>
+    `;
   } else {
     diagram = `
       <g filter="url(#cardShadow)">
@@ -431,6 +516,31 @@ function navAndModalsHtml() {
 
   <script src="/script.js?v=27"></script>`,
   };
+}
+
+function buildShareButtonsHtml(post, canonical, compact = false) {
+  const shareText = `${post.title} (${canonical})`;
+  const waHref = `https://wa.me/?text=${encodeURIComponent(shareText)}`;
+  const xHref = `https://x.com/intent/tweet?text=${encodeURIComponent(post.title)}&url=${encodeURIComponent(canonical)}`;
+
+  const waIcon = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>`;
+  const xIcon = `<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>`;
+  const linkIcon = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>`;
+
+  return `<div class="article-share-btns${compact ? " is-compact" : ""}">
+      <a href="${waHref}" target="_blank" rel="noopener noreferrer" class="share-pill share-pill-wa" aria-label="Share on WhatsApp">
+        ${waIcon}
+        <span>${compact ? "WhatsApp" : "Share on WhatsApp"}</span>
+      </a>
+      <a href="${xHref}" target="_blank" rel="noopener noreferrer" class="share-pill" aria-label="Share on X">
+        ${xIcon}
+        <span>${compact ? "Post" : "Post on X"}</span>
+      </a>
+      <button type="button" class="share-pill" data-copy-article-url="${esc(canonical)}" aria-label="Copy link">
+        ${linkIcon}
+        <span data-copy-label>Copy link</span>
+      </button>
+    </div>`;
 }
 
 function buildArticleHtml(post, allPosts) {
@@ -576,7 +686,7 @@ function buildArticleHtml(post, allPosts) {
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css?v=29" />
-  <link rel="stylesheet" href="/blog/blog.css?v=4" />
+  <link rel="stylesheet" href="/blog/blog.css?v=5" />
   <link rel="icon" href="/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
 </head>
@@ -597,23 +707,38 @@ ${nav}
     <p class="article-subtitle">${esc(post.subtitle)}</p>
 
     <div class="article-byline">
-      <span class="blog-cat-pill ${getCategoryTheme(post.category).cls}">${esc(post.category)}</span>
-      <span>Updated ${esc(post.displayDate)}</span>
-      <span>·</span>
-      <span>${esc(post.readTime)}</span>
+      <div class="article-byline-meta">
+        <span class="blog-cat-pill ${getCategoryTheme(post.category).cls}">${esc(post.category)}</span>
+        <span>Updated ${esc(post.displayDate)}</span>
+        <span>·</span>
+        <span>${esc(post.readTime)}</span>
+      </div>
+      ${buildShareButtonsHtml(post, canonical, true)}
     </div>
 
     <div class="article-hero-cover">
       <img src="${coverSvgPath}" alt="${esc(post.coverAlt)}" width="1200" height="630" />
     </div>
 
-    <div class="article-tldr">
+    ${
+      post.quickAnswerHtml
+        ? `<div class="article-tldr">
       <div class="article-tldr-label">Quick answer</div>
       <p>${post.quickAnswerHtml}</p>
-    </div>
+    </div>`
+        : ""
+    }
 
     <div class="article-prose">
 ${post.bodyHtml}
+    </div>
+
+    <div class="article-share-bar">
+      <div class="article-share-prompt">
+        <strong>Know a group chat that needs this?</strong>
+        <span>Send it over in one tap.</span>
+      </div>
+      ${buildShareButtonsHtml(post, canonical, false)}
     </div>
 
     <div class="article-cta-box">
@@ -630,6 +755,26 @@ ${post.bodyHtml}
     ${faqHtml}
     ${relatedHtml}
   </article>
+
+  <script>
+    (function () {
+      document.querySelectorAll("[data-copy-article-url]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var url = btn.getAttribute("data-copy-article-url") || window.location.href;
+          var label = btn.querySelector("[data-copy-label]");
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(url);
+          }
+          btn.classList.add("is-copied");
+          if (label) label.textContent = "Copied!";
+          setTimeout(function () {
+            btn.classList.remove("is-copied");
+            if (label) label.textContent = "Copy link";
+          }, 2000);
+        });
+      });
+    })();
+  </script>
 
 ${footerAndModals}
 </body>
@@ -690,7 +835,7 @@ function buildBlogIndexHtml(posts) {
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css?v=29" />
-  <link rel="stylesheet" href="/blog/blog.css?v=4" />
+  <link rel="stylesheet" href="/blog/blog.css?v=5" />
   <link rel="icon" href="/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
 </head>
@@ -709,7 +854,7 @@ ${nav}
   <main class="blog-index-wrap">
     <div class="blog-filter-bar" role="tablist" aria-label="Filter articles by category">
       <button type="button" class="blog-filter-btn active" data-blog-filter="all">All (${posts.length})</button>
-      ${["Guides", "Playbooks", "Nigeria & FX", "Comparisons"]
+      ${["Guides", "Perspectives", "Playbooks", "Comparisons"]
         .map((cat) => {
           const count = posts.filter((p) => p.category === cat).length;
           return `<button type="button" class="blog-filter-btn" data-blog-filter="${esc(cat)}">${esc(cat)} (${count})</button>`;

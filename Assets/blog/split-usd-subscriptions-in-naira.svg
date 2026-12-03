@@ -10,7 +10,7 @@
     </defs>
     <rect width="1200" height="630" fill="#F5F3EE"/>
     <rect width="1200" height="630" fill="url(#grid)" opacity="0.55"/>
-    <circle cx="1020" cy="110" r="240" fill="#FDF3DF" opacity="0.8"/>
+    <circle cx="1020" cy="110" r="240" fill="#E6F4F6" opacity="0.8"/>
     <circle cx="180" cy="540" r="210" fill="#EAE6DC" opacity="0.7"/>
     <g transform="translate(64, 54) scale(0.07421875)">
     <rect width="512" height="512" rx="96" fill="#2D6A4F"/>
@@ -18,8 +18,8 @@
     <path d="M323.07 184.296C329.775 183.723 334.899 184.041 340.67 188.127C345.471 191.47 348.68 196.644 349.536 202.428C350.111 206.262 349.285 213.722 346.944 216.663C341.592 223.384 335.145 229.929 329.242 236.224L300.31 267.035L258.687 311.492C249.779 321.091 240.967 330.727 231.868 340.209C227.324 345.59 221.132 348.144 214.066 347.967C202.356 347.674 192.681 334.55 185.214 326.507L162.475 302.155C153.099 291.791 137.464 279.902 137.645 266.468C137.761 260.543 140.288 254.921 144.641 250.899C148.95 246.856 154.69 244.694 160.596 244.891C172.471 245.31 181.114 257.538 188.757 265.728L215.405 294.347L285.781 218.506C295.012 208.63 304.74 197.522 314.522 188.158C316.497 186.264 320.394 185.078 323.07 184.296Z" fill="#2D6A4F"/>
   </g>
     <text x="114" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1A1916" letter-spacing="-0.02em">Duepad</text>
-    <rect x="980" y="54" width="156" height="36" rx="18" fill="#FDF3DF" stroke="#EED7A8"/>
-    <text x="1058" y="77" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#8A5600">Nigeria &amp; FX</text>
+    <rect x="980" y="54" width="156" height="36" rx="18" fill="#E6F4F6" stroke="#BFE0E5"/>
+    <text x="1058" y="77" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1D636E">Guides</text>
   
     
       <!-- Left USD Billing Card -->
