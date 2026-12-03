@@ -21,9 +21,12 @@
 }
 
 html {
-  scroll-behavior: smooth;
   overflow-x: hidden;
   width: 100%;
+}
+
+html.smooth-scroll {
+  scroll-behavior: smooth;
 }
 
 body {

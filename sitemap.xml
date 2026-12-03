@@ -2,17 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://duepad.com/</loc>
-    <lastmod>2026-07-20</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://duepad.com/privacy.html</loc>
-    <lastmod>2026-07-20</lastmod>
-    <priority>0.5</priority>
+    <loc>https://duepad.com/blog</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://duepad.com/terms.html</loc>
-    <lastmod>2026-07-20</lastmod>
-    <priority>0.5</priority>
+    <loc>https://duepad.com/blog/the-unpaid-admin-problem</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://duepad.com/blog/netflix-sharing-guide</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://duepad.com/blog/split-usd-subscriptions-in-naira</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://duepad.com/blog/shared-subscription-prices-nigeria</loc>
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://duepad.com/blog/spotify-family-plan-guide</loc>
+    <lastmod>2026-11-24</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://duepad.com/blog/duepad-vs-splitwise-recurring-subscriptions</loc>
+    <lastmod>2026-11-19</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://duepad.com/blog/youtube-premium-family-guide</loc>
+    <lastmod>2026-11-15</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://duepad.com/blog/collect-group-subscription-payments-without-chasing</loc>
+    <lastmod>2026-11-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://duepad.com/blog/claude-max-sharing-guide</loc>
+    <lastmod>2026-11-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://duepad.com/blog/when-someone-drops-out-shared-subscription</loc>
+    <lastmod>2026-11-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://duepad.com/privacy</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://duepad.com/terms</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.4</priority>
   </url>
 </urlset>

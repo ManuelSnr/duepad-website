@@ -1,6 +1,24 @@
 // Nav scroll effect
 const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 40));
+const syncNavScroll = () => {
+  if (nav) nav.classList.toggle('scrolled', window.scrollY > 40);
+};
+window.addEventListener('scroll', syncNavScroll);
+syncNavScroll();
+
+// Jump instantly on cross-page #hash arrival; enable smooth scrolling only after initial load
+if (window.location.hash && !window.location.hash.startsWith('#waitlist')) {
+  const hashTarget = document.querySelector(window.location.hash);
+  if (hashTarget) {
+    hashTarget.scrollIntoView({ behavior: 'auto', block: 'start' });
+    syncNavScroll();
+  }
+}
+requestAnimationFrame(() => {
+  requestAnimationFrame(() => {
+    document.documentElement.classList.add('smooth-scroll');
+  });
+});
 
 // Reveal on scroll
 const ro = new IntersectionObserver(
@@ -20,7 +38,7 @@ if (heroPreview) {
   const insights = [
     {
       bold: 'Heavy week ahead:',
-      rest: ' Spotify Family and Netflix Standard renew within 7 days (₦2,900 your share).',
+      rest: ' Spotify Family and Netflix Household renew within 7 days (₦2,900 your share).',
     },
     {
       bold: 'Access update needed:',
@@ -28,7 +46,7 @@ if (heroPreview) {
     },
     {
       bold: '1 response pending:',
-      rest: ' Tunde hasn’t confirmed for Netflix Standard yet. Nudge on WhatsApp in 1 click.',
+      rest: ' Tunde hasn’t confirmed for Netflix Household yet. Nudge on WhatsApp in 1 click.',
     },
   ];
 

@@ -7,6 +7,7 @@
   <title>Duepad · Shared subscriptions without the awkward follow-up.</title>
 
   <!-- Primary Meta Tags -->
+  <link rel="canonical" href="https://duepad.com/" />
   <meta name="title" content="Duepad · Shared subscriptions without the awkward follow-up." />
   <meta name="description"
     content="The easiest way to manage shared subscriptions. Invite your group, automate the follow-ups, and know exactly who’s in before every renewal." />
@@ -31,24 +32,117 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Duepad",
-    "applicationCategory": "FinanceApplication",
-    "operatingSystem": "Web",
-    "url": "https://duepad.com",
-    "description": "Shared subscriptions without the awkward follow-ups. Stop chasing friends every month. Duepad automates check-ins, reminders, and payment tracking so you don’t have to.",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Duepad",
+        "url": "https://duepad.com",
+        "logo": "https://duepad.com/favicon.png",
+        "sameAs": [
+          "https://x.com/duepad"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Duepad",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web",
+        "url": "https://duepad.com",
+        "description": "Shared subscriptions without the awkward follow-ups. Automate pre-renewal check-ins, fair cost splits, USD-to-NGN cycle pricing, and group payment collection via Paystack.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "NGN",
+            "description": "Manage up to 3 active shared workspaces for free and join unlimited workspaces as a member."
+          },
+          {
+            "@type": "Offer",
+            "name": "Duepad Pro",
+            "price": "2500",
+            "priceCurrency": "NGN",
+            "description": "Unlimited workspaces, lower member processing fees, Early-bird fee credits, custom reminders, PDF summaries, and CSV exports."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Who pays for Duepad?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Admins can manage up to 3 active workspaces for free (and join unlimited groups as a member), receiving 100% of every share. Organizers managing more groups can upgrade to Duepad Pro for unlimited workspaces, lower member processing fees, early-bird fee credits, and custom payment nudges. Members pay a small processing fee at checkout, which can be reduced with fee credits."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Duepad pay Netflix, Spotify, or ChatGPT directly?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Duepad handles check-ins and contribution collection. Payments typically reach the Admin's bank account the next working day after a member pays. The Admin pays the provider as usual, then confirms renewal in Duepad to start the next cycle."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I manage more than one shared subscription?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can manage up to 3 active shared subscriptions for free (and join unlimited groups as a member), or upgrade to Duepad Pro for unlimited workspaces, whether billed in Naira (NGN) or USD with Naira collection enabled."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if someone ignores Duepad's reminders?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Duepad automatically emails participants when your check-in window opens (7 days before renewal by default) and sends a payment follow-up 1 day before renewal. Anyone who hasn't responded is flagged on your dashboard, and you can send them a 1-click WhatsApp nudge anytime, or trigger instant email payment nudges on Duepad Pro."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can Duepad remove someone automatically if they opt out?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. When someone opts out, Duepad automatically removes them from your Duepad workspace, preventing further access to stored access notes, and reminds you to update your provider access."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if someone opts out mid-cycle?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They're removed from future splits and future reminders, but they stay visible in the current cycle's summary so the group has context on what changed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do all my participants need a Duepad account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Participants need a Duepad account to accept an invite and access the shared workspace. After that, renewal check-ins can be answered from a magic link without signing in."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if I cancel Duepad Pro?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You keep full Pro access until the end of your current billing period. After that, your account returns to Free (up to 3 active workspaces you manage). Your data, members, and payment history are never deleted, and you can upgrade again anytime."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link
     href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=28" />
+  <link rel="stylesheet" href="style.css?v=29" />
   <link rel="icon" href="/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
 </head>
@@ -62,6 +156,7 @@
       <a href="#features">Features</a>
       <a href="#calculator">Calculator</a>
       <a href="#pricing">Pricing</a>
+      <a href="/blog">Blog</a>
     </div>
     <a href="#waitlist" class="nav-cta" data-open-waitlist>Get early access</a>
   </nav>
@@ -1090,6 +1185,7 @@
             d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
         </svg>
       </a>
+      <a href="/blog" style="font-size: 13px; color: var(--muted); text-decoration: none">Blog</a>
       <a href="/privacy" style="font-size: 13px; color: var(--muted); text-decoration: none">Privacy Policy</a>
       <a href="/terms" style="font-size: 13px; color: var(--muted); text-decoration: none">Terms of Service</a>
     </div>
@@ -1132,7 +1228,7 @@
     </div>
   </div>
 
-  <script src="script.js?v=26"></script>
+  <script src="script.js?v=27"></script>
 </body>
 
 </html>

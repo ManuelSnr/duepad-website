@@ -1,0 +1,1142 @@
+export const POSTS = [
+  {
+    slug: "the-unpaid-admin-problem",
+    category: "Playbooks",
+    coverVariant: "unpaid-admin",
+    coverAlt:
+      "Comparison card showing what members see (a simple monthly share) versus the unpaid admin tax of fronting bills, chasing transfers, and eating FX spreads",
+    title: "The Unpaid Admin Problem: Why One Friend Quietly Loses Money on Every Shared Plan",
+    seoTitle:
+      "The Unpaid Subscription Admin Problem (And How to Fix It) | Duepad",
+    subtitle:
+      "Volunteering your card for a family or team subscription starts as a two-minute favour. Without clear rules, you become an unpaid billing department.",
+    metaDescription:
+      "Every shared subscription has one organizer fronting the card, absorbing late drop-outs, and eating FX spreads. Here is how to fix the unpaid admin problem.",
+    keywords: [
+      "unpaid admin problem",
+      "managing shared subscriptions",
+      "shared family plan organizer",
+      "stop fronting money for friends",
+      "subscription group admin Nigeria",
+    ],
+    publishedIso: "2026-12-03",
+    updatedIso: "2026-12-03",
+    displayDate: "3 Dec 2026",
+    readTime: "5 min read",
+    quickAnswerHtml:
+      "The <strong>unpaid admin problem</strong> happens when one person puts their card on a shared family or team plan and quietly absorbs four hidden costs every cycle: fronting 100% of the cash upfront, eating uncollected shares from late drop-outs, losing 8% to 15% on USD card FX spreads, and spending hours reconciling manual bank transfers.",
+    bodyHtml: `
+      <p>
+        Every shared plan has an accidental CFO. Usually it is whoever had a working card on the evening the group decided to get Spotify Family, Apple One, Microsoft 365, or Canva Teams.
+      </p>
+      <p>
+        Nobody offers to pay that person extra for managing the plan. In theory, there is nothing to manage: divide the bill by five, collect the shares, and forget about it. In practice, the person whose card is on file ends up paying more than everyone else on the plan.
+      </p>
+
+      <h2>The 4 hidden taxes paid by the group admin</h2>
+      <p>
+        Across hundreds of shared subscriptions, the organizer's losses almost always come from the same four places:
+      </p>
+
+      <div class="article-table-wrap">
+        <table class="article-table">
+          <thead>
+            <tr>
+              <th>Hidden Cost</th>
+              <th>How It Happens</th>
+              <th>Typical Annual Leak</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Cash-flow float</strong></td>
+              <td>Provider charges your card on the 1st; two members send their share on the 14th</td>
+              <td>₦15,000 – ₦60,000 tied up every cycle</td>
+            </tr>
+            <tr>
+              <td><strong>2. Silent drop-outs</strong></td>
+              <td>Someone says "I stopped using it last month" <em>after</em> renewal already went through</td>
+              <td>1 to 3 unrecovered shares per year</td>
+            </tr>
+            <tr>
+              <td><strong>3. FX &amp; card spreads</strong></td>
+              <td>Group splits $20 at headline rate while your virtual USD card charges 12% more</td>
+              <td>₦20,000 – ₦45,000/yr on USD tools</td>
+            </tr>
+            <tr>
+              <td><strong>4. Reminder fatigue</strong></td>
+              <td>Writing off a ₦1,200 share because nagging a good friend three times feels worse</td>
+              <td>₦5,000 – ₦15,000/yr + social friction</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Why "just remind us in the group chat" stops working</h2>
+      <p>
+        Manual reminders put the organizer in an unfair social position. If you remind people early, they say they will send it on payday and forget. If you remind them twice on renewal day, you feel like a debt collector over ₦1,500.
+      </p>
+      <p>
+        Worse, if you manage three or four shared plans across different circles (siblings on YouTube Family, flatmates on internet or streaming, colleagues on ChatGPT Team), you are running mini billing cycles nearly every week of the month.
+      </p>
+
+      <h2>How to retire from being the unpaid billing clerk</h2>
+      <ol>
+        <li>
+          <strong>Flip the order from post-pay to pre-pay:</strong> Never treat your personal card as a bridge loan. Check-ins and share collection happen 7 days <em>before</em> renewal so 100% of confirmed shares are in your bank account before the provider charges you. (See our <a href="/blog/collect-group-subscription-payments-without-chasing">7-day pre-renewal schedule</a>.)
+        </li>
+        <li>
+          <strong>Let neutral software ask "Still in?":</strong> An automated check-in email with a one-tap opt-out button removes all awkwardness. Anyone who wants out leaves cleanly before billing day, and the remaining split recalculates automatically.
+        </li>
+        <li>
+          <strong>Price in real USD card costs upfront:</strong> On dollar-billed plans, lock one cycle Naira rate that includes your card FX buffer so you never subsidise currency spreads. Read our <a href="/blog/split-usd-subscriptions-in-naira">USD-to-NGN split guide</a> for the exact math.
+        </li>
+        <li>
+          <strong>Keep workspace access tied to confirmed seats:</strong> Store shared access notes in an encrypted workspace visible only to active, confirmed members, with an automatic prompt to rotate access whenever someone opts out.
+        </li>
+      </ol>
+
+      <div class="article-callout">
+        <strong>Built for power organizers:</strong> Managing up to 3 active shared workspaces on Duepad is completely free, and 100% of every share settles straight to your Nigerian bank account via Paystack. If you organize 4 or more groups, <a href="/#pricing">Duepad Pro</a> unlocks unlimited workspaces, lower member processing fees, Early-bird fee credits for your fastest payers, and 1-click payment nudges.
+      </div>
+    `,
+    faqs: [
+      {
+        q: "Should the subscription admin pay less than other members for managing the group?",
+        a: "Most friends prefer an equal split as long as the admin never loses money out of pocket. Using automated pre-renewal collection, buffered FX rates, and member-paid checkout processing fees ensures the admin receives 100% of every share without doing manual follow-ups.",
+      },
+      {
+        q: "How many shared workspaces can an admin manage for free on Duepad?",
+        a: "You can manage up to 3 active shared workspaces as an admin on Duepad's Free plan and join unlimited workspaces as a member. Upgrading to Duepad Pro unlocks unlimited managed workspaces.",
+      },
+      {
+        q: "What if one member still has not paid 24 hours before renewal?",
+        a: "Instead of fronting their share, send a one-click nudge and stick to a clear cutoff rule: only confirmed, paid seats stay on the plan when you renew.",
+      },
+    ],
+  },
+  {
+    slug: "netflix-sharing-guide",
+    category: "Guides",
+    coverVariant: "netflix-guide",
+    coverAlt:
+      "Comparison of Netflix Household sharing on the same home Wi-Fi versus adding an official Extra Member slot outside the home",
+    title: "Netflix Sharing Rules in Nigeria (2026): Household vs. Extra Member Explained",
+    seoTitle:
+      "Netflix Sharing Rules in Nigeria (2026): Household & Extra Member Guide | Duepad",
+    subtitle:
+      "What Netflix officially allows inside one home, how Extra Member slots and Profile Transfer work for people living elsewhere, and how to split the monthly bill.",
+    metaDescription:
+      "Understand Netflix's official 2026 sharing rules in Nigeria: how a Netflix Household works, Standard (₦6,500) vs Premium (₦8,500) tiers, and Extra Member slots.",
+    keywords: [
+      "Netflix sharing rules Nigeria",
+      "Netflix Household explained",
+      "Netflix Extra Member Nigeria",
+      "Netflix Standard vs Premium price Nigeria",
+      "how to share Netflix legally",
+    ],
+    publishedIso: "2026-12-01",
+    updatedIso: "2026-12-01",
+    displayDate: "1 Dec 2026",
+    readTime: "6 min read",
+    quickAnswerHtml:
+      "Under Netflix's official rules, a standard account is shared only within one <strong>Netflix Household</strong> (devices connected to the same primary residential internet connection). To share legitimately with someone living at a different address, the account owner must be on <strong>Standard (₦6,500/mo)</strong> or <strong>Premium (₦8,500/mo)</strong> and add an official paid <strong>Extra Member</strong> slot in the same country.",
+    bodyHtml: `
+      <p>
+        Netflix changed subscription sharing permanently when it introduced household verification. Handing out a single login across three different apartments now triggers "This TV isn't part of your Netflix Household" prompts within weeks.
+      </p>
+      <p>
+        Sharing Netflix is still completely allowed when you follow Netflix's two official setups: sharing inside one primary home, or adding an official Extra Member slot for someone who lives elsewhere.
+      </p>
+
+      <h2>1. How a Netflix Household works</h2>
+      <p>
+        Netflix defines a Household as the collection of TVs and devices connected to the internet at the main place you watch Netflix. Netflix detects this using IP addresses, device IDs, and account activity on your home Wi-Fi or router (it does not use GPS location data).
+      </p>
+      <ul>
+        <li><strong>Living together:</strong> Flatmates or family members living under the same roof and using the same home internet are part of the same Netflix Household automatically.</li>
+        <li><strong>Travelling or commuting:</strong> Household members can still watch on phones, tablets, or laptops away from home, provided those portable devices periodically reconnect to the home Wi-Fi.</li>
+      </ul>
+
+      <h2>2. Current Netflix plans and sharing limits in Nigeria</h2>
+
+      <div class="article-table-wrap">
+        <table class="article-table">
+          <thead>
+            <tr>
+              <th>Netflix Tier</th>
+              <th>Monthly Price (NGN)</th>
+              <th>Simultaneous Household Screens</th>
+              <th>Extra Member Slots Allowed</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Mobile</strong></td>
+              <td>₦2,500 / mo</td>
+              <td>1 phone or tablet (480p)</td>
+              <td>None</td>
+            </tr>
+            <tr>
+              <td><strong>Basic</strong></td>
+              <td>₦4,000 / mo</td>
+              <td>1 screen (720p HD)</td>
+              <td>None</td>
+            </tr>
+            <tr>
+              <td><strong>Standard</strong></td>
+              <td>₦6,500 / mo</td>
+              <td>2 household screens (1080p Full HD)</td>
+              <td>Up to 1 Extra Member</td>
+            </tr>
+            <tr>
+              <td><strong>Premium</strong></td>
+              <td>₦8,500 / mo</td>
+              <td>4 household screens (4K Ultra HD)</td>
+              <td>Up to 2 Extra Members</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>3. Sharing outside your home: Extra Member slots</h2>
+      <p>
+        If a sibling at university or a parent in another city wants to stay on your plan without triggering TV blocks, Netflix's official path is an <strong>Extra Member</strong> add-on (available on Standard and Premium accounts that are not billed through third-party telecom bundles):
+      </p>
+      <ul>
+        <li><strong>Own email and password:</strong> The Extra Member receives an invite and sets up their own login credentials, while the monthly add-on charge stays on the primary account holder's bill.</li>
+        <li><strong>Profile Transfer included:</strong> If they previously had a profile on your account, they can transfer their watch history, My List, and recommendations into the new Extra Member slot in one step.</li>
+        <li><strong>Same-country rule:</strong> Both the primary account owner and the Extra Member must be in the same country (Nigeria). An Extra Member can stream on 1 device at a time.</li>
+      </ul>
+
+      <h2>Splitting the household or Extra Member bill cleanly</h2>
+      <p>
+        Whether four flatmates split a ₦8,500 Premium plan at home (₦2,125 each before checkout fees) or a sibling reimburses you every month for their Extra Member slot, the primary account owner is still billed 100% on one card. Setting up a shared workspace in Duepad lets everyone confirm they are still in 7 days before renewal and pay their exact Naira share via Paystack before Netflix charges your card.
+      </p>
+    `,
+    faqs: [
+      {
+        q: "Can I add an Extra Member to Netflix Mobile or Basic in Nigeria?",
+        a: "No. Netflix only allows Extra Member slots on the Standard plan (up to 1 Extra Member) and the Premium plan (up to 2 Extra Members).",
+      },
+      {
+        q: "Does an Extra Member see the primary owner's password?",
+        a: "No. An Extra Member creates their own separate Netflix email login and password, while the subscription fee is billed to the primary account owner.",
+      },
+      {
+        q: "Can flatmates in the same apartment share Netflix Standard or Premium?",
+        a: "Yes. Flatmates living at the same primary residence and connected to the same home internet network count as one Netflix Household.",
+      },
+    ],
+  },
+  {
+    slug: "split-usd-subscriptions-in-naira",
+    category: "Nigeria & FX",
+    coverVariant: "usd-ngn",
+    coverAlt:
+      "Diagram showing a $20 USD subscription converted with a locked cycle FX rate into Naira shares paid via Paystack",
+    title: "How to Split and Collect USD Subscriptions in Naira Without Losing Money on FX",
+    seoTitle:
+      "How to Split USD Subscriptions in Naira (2026 Guide) | Duepad",
+    subtitle:
+      "Why group admins lose money when sharing dollar-billed tools in Nigeria, and how to lock a fair Naira rate before your card gets charged.",
+    metaDescription:
+      "Learn how to split USD team and family subscriptions in Naira without eating card FX markups. Lock one cycle exchange rate and collect NGN shares via Paystack.",
+    keywords: [
+      "pay USD subscriptions in Nigeria",
+      "split dollar subscriptions in Naira",
+      "shared subscription Nigeria",
+      "USD to NGN subscription split",
+      "collect group payments Nigeria",
+    ],
+    publishedIso: "2026-11-30",
+    updatedIso: "2026-11-30",
+    displayDate: "30 Nov 2026",
+    readTime: "5 min read",
+    quickAnswerHtml:
+      "To split a USD subscription fairly in Nigeria without losing money, convert the renewal total using the live USD-to-NGN rate <strong>plus a 10% to 15% card FX buffer</strong>, lock that Naira figure 7 days before renewal, and collect every confirmed member's share in NGN before your dollar card is billed.",
+    bodyHtml: `
+      <p>
+        Anyone who manages a shared dollar-billed workspace in Nigeria knows the quiet math problem that shows up every month. The invoice says $25 or $50, your friends divide it by Google's mid-market rate, and your virtual dollar card or domiciliary card quietly charges 8% to 15% higher once card funding spreads and cross-border fees settle.
+      </p>
+      <p>
+        On a single cycle, eating a ₦2,500 shortfall feels too small to argue about in a group chat. Across twelve months, the person holding the card ends up subsidising everyone else by ₦30,000 or more.
+      </p>
+
+      <h2>Why Google's exchange rate breaks group splits in Nigeria</h2>
+      <p>
+        When a software provider bills in USD, Nigerian group admins rarely pay the CBN official window rate shown on search engines. Real card settlement includes three separate costs:
+      </p>
+      <ul>
+        <li><strong>Parallel or wallet funding rate:</strong> Funding a virtual USD card or fintech USD wallet tracks market liquidity rather than headline mid-market quotes.</li>
+        <li><strong>Card funding and cross-border fees:</strong> Most virtual card issuers charge a 1% to 2% funding fee plus $0.50 to $1.50 per transaction or FX spread.</li>
+        <li><strong>Rate movement between reminder day and billing day:</strong> If your group sends Naira five days before renewal and the Naira moves 4% before your card is charged, the admin absorbs the gap.</li>
+      </ul>
+
+      <h2>Example: What a $30 team workspace actually costs in Naira</h2>
+      <p>
+        Suppose four designers share a $30/month team tool (always verify your plan's seat terms first). Here is the difference between naive mid-market splitting and buffered cycle pricing at a base rate of ₦1,400/$:
+      </p>
+
+      <div class="article-table-wrap">
+        <table class="article-table">
+          <thead>
+            <tr>
+              <th>Method</th>
+              <th>Effective FX Rate</th>
+              <th>Total Collected (NGN)</th>
+              <th>Per Member (4 seats)</th>
+              <th>Admin Outcome</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Google rate split</strong></td>
+              <td>₦1,400 / $1</td>
+              <td>₦42,000</td>
+              <td>₦10,500</td>
+              <td>Admin loses ~₦4,000 to ₦6,300 after card spread</td>
+            </tr>
+            <tr>
+              <td><strong>Buffered cycle lock (1.15x)</strong></td>
+              <td>₦1,610 / $1</td>
+              <td>₦48,300</td>
+              <td>₦12,075</td>
+              <td>Covers real USD card funding and cross-border fees</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        You can run your own plan numbers in seconds with the <a href="/#calculator">Duepad Split Calculator</a> by toggling between NGN and USD.
+      </p>
+
+      <h2>A 4-step workflow to collect USD plans in Naira cleanly</h2>
+      <ol>
+        <li>
+          <strong>Confirm seats 7 days before renewal:</strong> Ask who is staying in for the upcoming cycle before anyone sends money. If one teammate drops from a 5-seat plan to 4 seats, everyone sees the updated share upfront. (Read our guide on <a href="/blog/when-someone-drops-out-shared-subscription">handling mid-year drop-outs</a>.)
+        </li>
+        <li>
+          <strong>Lock one NGN rate for the whole cycle:</strong> Convert the USD plan price once when the collection window opens, including the card FX buffer, and freeze that Naira total for that cycle so nobody argues over daily rate swings.
+        </li>
+        <li>
+          <strong>Collect via Naira bank transfer or card:</strong> Let members pay in NGN through a verified checkout link instead of dropping screenshots of manual transfers in WhatsApp.
+        </li>
+        <li>
+          <strong>Fund your USD card once 100% is in:</strong> Because shares arrive before the billing date, you never front your own salary to keep a group tool alive.
+        </li>
+      </ol>
+
+      <div class="article-callout">
+        <strong>How Duepad automates this:</strong> When you enable Naira collection on a USD workspace in Duepad, each renewal cycle automatically snapshots the live exchange rate plus card FX buffer, calculates each confirmed member's Naira share, and routes 100% of every share straight to your Nigerian bank account via Paystack.
+      </div>
+
+      <h2>Should you switch to Naira-billed plans where possible?</h2>
+      <p>
+        Whenever a provider offers official regional NGN pricing for multi-user plans (such as Spotify Family, YouTube Family, Apple One Family, or Microsoft 365 Family), billing directly in Naira is almost always cheaper than paying in USD. See our <a href="/blog/shared-subscription-prices-nigeria">2026 Nigeria shared subscription price breakdown</a> to compare local NGN plans against dollar-billed team tools.
+      </p>
+    `,
+    faqs: [
+      {
+        q: "Can members pay in Naira if our shared subscription is billed in USD?",
+        a: "Yes. With Duepad's USD-to-NGN collection enabled, Duepad converts the cycle cost into Naira using the live exchange rate plus a card FX buffer, locks that amount for the cycle, and lets members pay via Paystack bank transfer or card.",
+      },
+      {
+        q: "Why add a 15% FX buffer on USD subscriptions in Nigeria?",
+        a: "Headline exchange rates rarely match what virtual dollar cards, fintech wallets, or Nigerian banks actually charge once FX spreads, funding fees, and cross-border card charges are applied. A cycle buffer keeps the admin from losing money on every renewal.",
+      },
+      {
+        q: "Does the Naira share change if the exchange rate moves mid-week?",
+        a: "No. Once a renewal cycle opens in Duepad, the Naira amount is locked for that entire billing cycle so every member pays the exact same share.",
+      },
+    ],
+  },
+  {
+    slug: "shared-subscription-prices-nigeria",
+    category: "Guides",
+    coverVariant: "nigeria-prices",
+    coverAlt:
+      "Comparison table of Spotify Family, YouTube Family, and Apple One Family prices in Nigeria split per member",
+    title: "Shared Family & Team Subscription Prices in Nigeria (2026): What Each Person Pays",
+    seoTitle:
+      "Spotify Family, YouTube Family & Apple One Prices in Nigeria (2026 Split Guide) | Duepad",
+    subtitle:
+      "Side-by-side Naira costs for legitimate multi-member plans in Nigeria, what each seat costs when split, and the eligibility rules to check first.",
+    metaDescription:
+      "Compare 2026 Nigeria prices for Spotify Family, YouTube Family, Apple One Family, Microsoft 365 Family, and Canva Teams, including exact per-person Naira splits.",
+    keywords: [
+      "Spotify Family price in Nigeria",
+      "YouTube Family plan price Nigeria",
+      "Apple One Family Nigeria price",
+      "Microsoft 365 Family Nigeria",
+      "cheapest way to share subscriptions Nigeria",
+    ],
+    publishedIso: "2026-11-27",
+    updatedIso: "2026-11-27",
+    displayDate: "27 Nov 2026",
+    readTime: "6 min read",
+    quickAnswerHtml:
+      "In Nigeria, official multi-member plans cut per-person subscription costs by <strong>55% to 75%</strong> compared to individual plans. Filled to capacity, household members pay roughly <strong>₦350 to ₦500/month</strong> each for Spotify Family or YouTube Family, and around <strong>₦1,000 to ₦1,500/month</strong> for Apple One Family or Microsoft 365 Family, provided everyone meets the provider's household or team rules.",
+    bodyHtml: `
+      <p>
+        Paying solo for music, cloud storage, productivity apps, and design tools adds up quickly. Most major providers offer official Family, Household, or Team tiers specifically designed for multiple people to have their own private accounts under one bill.
+      </p>
+      <p>
+        Below is a practical breakdown of popular legitimate multi-seat subscriptions used in Nigeria, comparing solo pricing against a full shared plan. Provider prices change periodically, so always verify the current checkout figure inside your account and follow each provider's eligibility rules.
+      </p>
+
+      <h2>2026 Nigeria shared plan comparison (NGN &amp; USD tiers)</h2>
+
+      <div class="article-table-wrap">
+        <table class="article-table">
+          <thead>
+            <tr>
+              <th>Service &amp; Plan</th>
+              <th>Max Members</th>
+              <th>Approx. Plan Price</th>
+              <th>Raw Share (Full Group)</th>
+              <th>Eligibility Rule</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Spotify Premium Family</strong></td>
+              <td>Up to 6</td>
+              <td>~₦2,000 – ₦2,500 / mo</td>
+              <td>~₦335 – ₦420 / mo</td>
+              <td>Members residing at the same household address</td>
+            </tr>
+            <tr>
+              <td><strong>YouTube Premium Family</strong></td>
+              <td>Up to 6</td>
+              <td>~₦2,800 / mo</td>
+              <td>~₦470 / mo</td>
+              <td>Same household (Google family group manager + 5)</td>
+            </tr>
+            <tr>
+              <td><strong>Apple One Family</strong></td>
+              <td>Up to 6</td>
+              <td>~₦5,700 – ₦7,700 / mo</td>
+              <td>~₦950 – ₦1,285 / mo</td>
+              <td>Apple Family Sharing group (same country/region)</td>
+            </tr>
+            <tr>
+              <td><strong>Microsoft 365 Family</strong></td>
+              <td>Up to 6</td>
+              <td>~₦65,000 – ₦85,000 / yr</td>
+              <td>~₦10,850 – ₦14,170 / yr</td>
+              <td>Up to 6 people, each with 1 TB OneDrive storage</td>
+            </tr>
+            <tr>
+              <td><strong>Canva Teams</strong></td>
+              <td>Per-seat team</td>
+              <td>USD per seat / mo</td>
+              <td>Varies by seat count (<a href="/#calculator">calculate in NGN</a>)</td>
+              <td>Collaborative team workspace</td>
+            </tr>
+            <tr>
+              <td><strong>ChatGPT Team</strong></td>
+              <td>2+ workspace seats</td>
+              <td>$25 – $30 / seat / mo</td>
+              <td>Paid per active seat</td>
+              <td>Shared organization/team workspace</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Why annual family plans are the easiest to mismanage</h2>
+      <p>
+        Plans like Microsoft 365 Family or annual cloud storage save the most money per month, yet they have the highest renewal shock. Twelve months is long enough for two people to forget they joined, switch laptops, or ignore messages the week your card is due to be charged ₦75,000.
+      </p>
+      <p>
+        Setting an automated reminder window 7 to 14 days before an annual renewal gives everyone time to confirm whether they still want their seat before the charge hits.
+      </p>
+
+      <h2>What to check before starting a shared plan</h2>
+      <ul>
+        <li>
+          <strong>Household vs. team eligibility:</strong> Consumer family plans (Spotify Family, YouTube Family, Netflix Household) require members to live in the same household, whereas team plans (Canva Teams, ChatGPT Team, Notion, Figma) are built for collaborators anywhere. Always share in accordance with your provider's terms.
+        </li>
+        <li>
+          <strong>Individual privacy:</strong> Prefer official multi-seat plans where each person signs in with their own email address rather than sharing one personal login.
+        </li>
+        <li>
+          <strong>Processing and FX costs:</strong> When collecting contributions online, factor in payment processing fees (for example, 3% under ₦2,500 or ₦100 + 3% from ₦2,500+ on standard checkouts, with lower rates on <a href="/#pricing">Duepad Pro</a>) and USD card FX buffers if the plan bills in dollars.
+        </li>
+      </ul>
+
+      <div class="article-callout">
+        <strong>Want exact per-person numbers?</strong> Plug your plan total and group size into our <a href="/#calculator">free Split Calculator</a> to see what each member pays and how much your group saves per year versus paying solo.
+      </div>
+    `,
+    faqs: [
+      {
+        q: "Do members on Spotify Family or Apple One Family see each other's private files or playlists?",
+        a: "No. Official family and team plans give each invited member their own separate login, playlists, recommendations, and private iCloud or OneDrive storage.",
+      },
+      {
+        q: "Can I share any individual subscription with friends?",
+        a: "Not every plan allows sharing. Many individual tiers prohibit account sharing, while Family, Household, and Team plans have specific household or seat rules. Always check and follow your provider's terms and eligibility requirements.",
+      },
+      {
+        q: "What happens to the per-person price if only 4 out of 6 seats are filled?",
+        a: "The total plan cost is divided among the active confirmed members. For example, a ₦2,800/month family plan split across 4 confirmed members comes out to ₦700 each before any payment processing fee.",
+      },
+    ],
+  },
+  {
+    slug: "spotify-family-plan-guide",
+    category: "Guides",
+    coverVariant: "spotify-guide",
+    coverAlt:
+      "Spotify Premium Family card showing ₦2,500 per month in Nigeria, up to 6 separate accounts, and ~₦417 per person",
+    title: "Spotify Premium Family Plan Guide (2026): Rules, Nigeria Price & How to Split",
+    seoTitle:
+      "Spotify Family Plan Nigeria (2026): Official Rules, Price & Split | Duepad",
+    subtitle:
+      "Everything to know before starting a Spotify Premium Family group in Nigeria: the ₦2,500 monthly bill, separate logins, address verification, and keeping renewals tidy.",
+    metaDescription:
+      "Official 2026 guide to Spotify Premium Family in Nigeria (₦2,500/month for up to 6 members): household address rules, private playlists, and fair monthly splits.",
+    keywords: [
+      "Spotify Family plan Nigeria",
+      "Spotify Premium Family rules",
+      "how Spotify Family works",
+      "Spotify Family price Naira",
+      "split Spotify Family Nigeria",
+    ],
+    publishedIso: "2026-11-24",
+    updatedIso: "2026-11-24",
+    displayDate: "24 Nov 2026",
+    readTime: "5 min read",
+    quickAnswerHtml:
+      "<strong>Spotify Premium Family</strong> costs <strong>₦2,500/month</strong> in Nigeria and covers up to <strong>6 separate Spotify accounts</strong> (about <strong>₦417 per person</strong> when full). Every member keeps their own login, playlists, and recommendations, and Spotify requires all members to live at the same physical residential address as the Plan Manager.",
+    bodyHtml: `
+      <p>
+        Spotify Premium Family is one of the best-value official multi-member subscriptions in Nigeria. Compared to paying ₦1,300/month for an Individual plan, six household members on a ₦2,500/month Family plan save nearly 70% each while keeping completely separate music libraries.
+      </p>
+
+      <h2>What Spotify Premium Family officially includes</h2>
+      <ul>
+        <li><strong>Up to 6 individual accounts:</strong> One Plan Manager (who holds the billing card) plus up to 5 invited household members.</li>
+        <li><strong>Zero playlist mixing:</strong> Nobody shares a password. Each person logs in with their own Spotify account, so your Discover Weekly, Wrapped, and saved podcasts stay private.</li>
+        <li><strong>Explicit content controls:</strong> The Plan Manager can toggle explicit-lyric filters for younger family members' accounts.</li>
+        <li><strong>One single monthly bill:</strong> Spotify charges the Plan Manager one ₦2,500 Naira payment per month rather than billing members separately.</li>
+      </ul>
+
+      <h2>Official eligibility rules to know upfront</h2>
+
+      <div class="article-table-wrap">
+        <table class="article-table">
+          <thead>
+            <tr>
+              <th>Rule</th>
+              <th>How Spotify Enforces It</th>
+              <th>What Happens If You Break It</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Same residential address</strong></td>
+              <td>Members enter and confirm the Plan Manager's physical home address when accepting the invite (and may be re-verified periodically)</td>
+              <td>Accounts that fail address verification lose Premium access and revert to Spotify Free</td>
+            </tr>
+            <tr>
+              <td><strong>Plan switching limit</strong></td>
+              <td>Spotify restricts members to switching between different Family or Duo plans once every 12 months</td>
+              <td>Leaving a Family plan means waiting up to a year before joining a different Family manager's plan</td>
+            </tr>
+            <tr>
+              <td><strong>Same country billing</strong></td>
+              <td>A Nigerian Naira Family plan only accepts Spotify accounts registered in Nigeria</td>
+              <td>Members with foreign-region accounts cannot accept the invite link</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>What each household member pays by group size</h2>
+      <p>
+        Because Spotify charges a flat ₦2,500/month whether you fill 3 seats or all 6, the per-person share depends on how many confirmed household members are active that month:
+      </p>
+      <ul>
+        <li><strong>3 members:</strong> ~₦834 / month each</li>
+        <li><strong>4 members:</strong> ₦625 / month each</li>
+        <li><strong>5 members:</strong> ₦500 / month each</li>
+        <li><strong>6 members (full plan):</strong> ~₦417 / month each</li>
+      </ul>
+      <p>
+        You can model any seat count (including payment processing fees) on the <a href="/#calculator">Duepad Split Calculator</a>.
+      </p>
+
+      <h2>Keeping the Plan Manager out of pocket-money debt</h2>
+      <p>
+        Even at ₦417 to ₦625 per person, collecting five tiny bank transfers every month gets old fast, so most Plan Managers give up and pay the whole ₦30,000/year alone. Running the household group on Duepad automates the monthly check-in, lets members pay in two taps via Paystack, and keeps your Spotify invite link stored in encrypted workspace access notes for confirmed members.
+      </p>
+    `,
+    faqs: [
+      {
+        q: "Will I lose my playlists if I join or leave a Spotify Family plan?",
+        a: "No. Joining or leaving Spotify Premium Family only changes your billing status. Your playlists, saved songs, and followers stay attached to your personal Spotify account.",
+      },
+      {
+        q: "Can I pay for Spotify Family in Nigeria with a Naira debit card?",
+        a: "Yes. Spotify prices Premium Family directly in Naira (₦2,500/month) and accepts supported Nigerian Naira cards and local payment methods.",
+      },
+      {
+        q: "How often can someone switch Spotify Family groups?",
+        a: "Under Spotify's official terms, members can only switch between different Family or Duo plans once every 12 months.",
+      },
+    ],
+  },
+  {
+    slug: "duepad-vs-splitwise-recurring-subscriptions",
+    category: "Comparisons",
+    coverVariant: "vs-splitwise",
+    coverAlt:
+      "Comparison graphic contrasting expense trackers that log IOUs after billing against Duepad collecting shares before renewal",
+    title: "Duepad vs. Splitwise for Recurring Subscriptions: Why IOU Trackers Break Every Month",
+    seoTitle:
+      "Duepad vs Splitwise for Shared Subscriptions (2026 Comparison) | Duepad",
+    subtitle:
+      "Splitwise is great for weekend trips and dinner bills. Recurring monthly renewals have a different problem: knowing who is still in before your card gets charged.",
+    metaDescription:
+      "Compare Duepad vs Splitwise for shared subscriptions. See why pre-renewal check-ins, Paystack Naira collection, and USD-to-NGN FX locks beat manual IOU ledgers.",
+    keywords: [
+      "Duepad vs Splitwise",
+      "Splitwise alternative Nigeria",
+      "best app to split subscriptions",
+      "track shared subscriptions with friends",
+      "recurring payment collection Nigeria",
+    ],
+    publishedIso: "2026-11-19",
+    updatedIso: "2026-11-19",
+    displayDate: "19 Nov 2026",
+    readTime: "5 min read",
+    quickAnswerHtml:
+      "<strong>Splitwise</strong> is an expense ledger built to record who owes whom <em>after</em> someone has already paid for a dinner, trip, or house bill. <strong>Duepad</strong> is built specifically for recurring shared subscriptions: it asks members if they are still in <em>before</em> renewal, recalculates the split if someone opts out, and collects Naira payments straight into the admin's Nigerian bank account via Paystack.",
+    bodyHtml: `
+      <p>
+        If you go on a group trip to Accra or split groceries with flatmates, Splitwise does exactly what you need: everyone logs receipts as they spend, and you settle the net balance at the end.
+      </p>
+      <p>
+        When groups try to run ongoing monthly or annual subscriptions through a general expense tracker, four cracks show up by month two.
+      </p>
+
+      <h2>Where general expense trackers fall short on subscriptions</h2>
+      <ol>
+        <li>
+          <strong>They start after your card is already charged:</strong> A ledger records a debt after you paid the bill. If someone quietly stopped using the family plan three weeks ago, you find out only when they push back on paying you back.
+        </li>
+        <li>
+          <strong>Balances pile up instead of settling per cycle:</strong> An IOU of ₦1,500 sits in an app for four months without moving actual money into your bank account.
+        </li>
+        <li>
+          <strong>No native Naira checkout or Paystack settlement:</strong> In Nigeria, settling an Splitwise balance still means copying an account number into WhatsApp, transferring manually, sending a PDF receipt screenshot, and waiting for the admin to tick "settled."
+        </li>
+        <li>
+          <strong>No workspace access management:</strong> Expense trackers have nowhere to keep encrypted workspace invite notes or remind the admin to rotate access when someone opts out.
+        </li>
+      </ol>
+
+      <h2>Side-by-side: Duepad vs. Splitwise for recurring plans</h2>
+
+      <div class="article-table-wrap">
+        <table class="article-table">
+          <thead>
+            <tr>
+              <th>Capability</th>
+              <th>Duepad</th>
+              <th>Splitwise</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Primary use case</strong></td>
+              <td>Recurring family, household, and team subscriptions</td>
+              <td>One-off shared expenses, trips, dinners, roommate IOUs</td>
+            </tr>
+            <tr>
+              <td><strong>Pre-renewal "Still in?" check-in</strong></td>
+              <td>Automated magic-link check-in before billing day</td>
+              <td>Not built-in</td>
+            </tr>
+            <tr>
+              <td><strong>Automatic split recalculation</strong></td>
+              <td>Updates instantly when a member opts out before renewal</td>
+              <td>Manual edit required each month</td>
+            </tr>
+            <tr>
+              <td><strong>Nigerian bank &amp; card collection</strong></td>
+              <td>Built-in via Paystack (100% of share to admin's bank)</td>
+              <td>Manual off-app bank transfers in Nigeria</td>
+            </tr>
+            <tr>
+              <td><strong>USD-to-NGN cycle FX lock</strong></td>
+              <td>Locks live FX + card buffer per renewal cycle</td>
+              <td>Paid Pro feature / manual FX entry</td>
+            </tr>
+            <tr>
+              <td><strong>Encrypted access notes</strong></td>
+              <td>Visible only to confirmed members; flags opt-outs</td>
+              <td>Not included</td>
+            </tr>
+            <tr>
+              <td><strong>Free tier limits</strong></td>
+              <td>Manage up to 3 active workspaces free, join unlimited</td>
+              <td>Daily expense-entry caps on free tier</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>When to use Splitwise vs. when to use Duepad</h2>
+      <p>
+        Use <strong>Splitwise</strong> when five friends are splitting Uber rides, Airbnb nights, and restaurant bills where different people pay at different times and want one net balance at the end of the weekend.
+      </p>
+      <p>
+        Use <strong>Duepad</strong> when one organizer holds the billing card for a recurring family or team subscription and wants every confirmed member's share in their bank account <em>before</em> renewal day, without sending awkward follow-up messages every month. See how that timeline works in our guide on <a href="/blog/collect-group-subscription-payments-without-chasing">collecting group subscription shares without chasing</a>.
+      </p>
+    `,
+    faqs: [
+      {
+        q: "Is Duepad free to use like Splitwise?",
+        a: "Yes. On Duepad's Free plan, you can manage up to 3 active shared workspaces as an admin and join unlimited workspaces as a member with no monthly subscription fee. Power admins managing 4+ groups can optionally upgrade to Duepad Pro.",
+      },
+      {
+        q: "Does Duepad hold group funds in a wallet?",
+        a: "No. Member payments are processed by Paystack and 100% of each confirmed share routes directly to the admin's verified Nigerian bank account, typically settling the next working day.",
+      },
+      {
+        q: "Can members confirm they are still in without remembering a password?",
+        a: "After accepting their initial workspace invite, members can answer pre-renewal check-ins directly from a one-tap magic link in their email.",
+      },
+    ],
+  },
+  {
+    slug: "youtube-premium-family-guide",
+    category: "Guides",
+    coverVariant: "youtube-guide",
+    coverAlt:
+      "YouTube Premium Family Nigeria breakdown showing ₦2,800 monthly web price, Manager + 5 household seats, and Google's 12-month group switch limit",
+    title: "YouTube Premium Family Guide (2026): Household Rules, 12-Month Limit & Nigeria Price",
+    seoTitle:
+      "YouTube Premium Family Plan Nigeria (2026): Rules, Price & iOS Tip | Duepad",
+    subtitle:
+      "How Google's 6-person YouTube Premium Family plan works in Nigeria, why you should never subscribe inside the iPhone app, and Google's strict 12-month family group rule.",
+    metaDescription:
+      "Complete 2026 guide to YouTube Premium Family in Nigeria (₦2,800/month): household eligibility, YouTube Music inclusion, the 12-month switch rule, and fair splits.",
+    keywords: [
+      "YouTube Premium Family Nigeria",
+      "YouTube Premium price Nigeria",
+      "Google family group 12 month rule",
+      "share YouTube Premium legally",
+      "YouTube Music Family Nigeria",
+    ],
+    publishedIso: "2026-11-15",
+    updatedIso: "2026-11-15",
+    displayDate: "15 Nov 2026",
+    readTime: "5 min read",
+    quickAnswerHtml:
+      "<strong>YouTube Premium Family</strong> costs <strong>₦2,800/month</strong> in Nigeria when purchased on the web or Android (covering a Family Manager plus up to <strong>5 household members aged 13+</strong>, or ~<strong>₦467 each</strong>). Every member gets ad-free YouTube, background play, downloads, and <strong>YouTube Music Premium</strong> on their own Google account, subject to living at the same residential address and Google's once-per-12-months family switch limit.",
+    bodyHtml: `
+      <p>
+        Because YouTube Premium bundles both ad-free YouTube and a full music streaming service (YouTube Music Premium), a 6-person household plan replaces two subscriptions at once. Before you invite five people into a Google Family Group, there are three official Google rules worth understanding so nobody gets locked out.
+      </p>
+
+      <h2>1. Subscribe on a web browser, not inside the iOS app</h2>
+      <p>
+        This is the single easiest mistake to avoid: subscribing through the YouTube iPhone/iPad app bills through Apple's App Store, which adds roughly 30% on top of Google's standard Nigeria web price. Signing up at <code>youtube.com/premium</code> in a mobile or desktop browser locks in the direct <strong>₦2,800/month</strong> rate, and your benefits still work identically inside the iOS YouTube and YouTube Music apps.
+      </p>
+
+      <h2>2. Official Google Family Group &amp; YouTube rules</h2>
+
+      <div class="article-table-wrap">
+        <table class="article-table">
+          <thead>
+            <tr>
+              <th>Requirement</th>
+              <th>Official Google Policy</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Group capacity</strong></td>
+              <td>1 Family Manager (18+) plus up to 5 family members (ages 13+) = 6 people total</td>
+            </tr>
+            <tr>
+              <td><strong>Same household</strong></td>
+              <td>All family members must reside at the same residential address as the Family Manager (Google runs periodic electronic check-ins)</td>
+            </tr>
+            <tr>
+              <td><strong>12-month switch lock</strong></td>
+              <td>Google only lets an account switch to a different Google Family Group <strong>once every 12 months</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Account type</strong></td>
+              <td>Requires standard personal Google (<code>@gmail.com</code>) accounts, not Google Workspace work/school accounts</td>
+            </tr>
+            <tr>
+              <td><strong>Shared Google services</strong></td>
+              <td>Your Google Family Group is shared across Google One and Google Play; the manager sets the family payment method (which you only need to enable for Play purchases if you choose)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Why the 12-month cooldown makes reliable group billing essential</h2>
+      <p>
+        Notice that third row: if your Family Manager forgets to renew or abandons the plan after two months, everyone who leaves to join a different Google Family Group triggers their once-a-year switch quota. If that second group also falls apart, Google blocks them from joining another family group for 12 months.
+      </p>
+      <p>
+        That makes picking a reliable household setup and automating monthly collection early critical. Compare YouTube Family against Spotify and Apple One in our <a href="/blog/shared-subscription-prices-nigeria">Nigeria shared plan price guide</a>.
+      </p>
+
+      <h2>Splitting ₦2,800/month without monthly reminders</h2>
+      <p>
+        Split six ways, ₦2,800 is ~₦467 per person (or ₦560 each across five members). With Duepad, the Family Manager sets the renewal date once, Duepad checks who is still in 7 days ahead, and confirmed members pay their Naira share directly via Paystack.
+      </p>
+    `,
+    faqs: [
+      {
+        q: "Does YouTube Premium Family include YouTube Music Premium for everyone?",
+        a: "Yes. All 6 members in the Google Family Group get full access to YouTube Music Premium on their own separate Google accounts with private playlists and recommendations.",
+      },
+      {
+        q: "Can other family members see my YouTube watch history or searches?",
+        a: "No. Every member signs in with their own personal Google account, so watch history, subscriptions, comments, and recommendations remain completely private.",
+      },
+      {
+        q: "Why is YouTube Premium Family more expensive on my iPhone?",
+        a: "Billed inside the iOS app, Apple adds its App Store commission. Subscribing directly on youtube.com/premium in a browser gives you the standard ₦2,800/month Nigeria rate while working across all your iOS devices.",
+      },
+    ],
+  },
+  {
+    slug: "collect-group-subscription-payments-without-chasing",
+    category: "Playbooks",
+    coverVariant: "no-chasing",
+    coverAlt:
+      "Four-step timeline showing automated check-in 7 days before renewal, locked split, Paystack payment, and ready-to-renew status",
+    title: "How to Collect Monthly Subscription Shares Without Chasing Friends on WhatsApp",
+    seoTitle:
+      "How to Collect Group Subscription Payments Without Chasing Friends | Duepad",
+    subtitle:
+      "Nobody minds paying ₦1,500 for their seat. People just forget when reminders live inside a noisy 200-message WhatsApp thread.",
+    metaDescription:
+      "Stop chasing friends every month for shared subscription money. Use a 7-day pre-renewal check-in and direct Paystack payment links to collect on time.",
+    keywords: [
+      "collect recurring payments from friends",
+      "stop chasing friends for money",
+      "whatsapp group contribution collection Nigeria",
+      "shared subscription reminder tool",
+      "group payment link Nigeria",
+    ],
+    publishedIso: "2026-11-11",
+    updatedIso: "2026-11-11",
+    displayDate: "11 Nov 2026",
+    readTime: "4 min read",
+    quickAnswerHtml:
+      "The cleanest way to stop chasing friends every month is to separate social chat from billing: open an automated check-in <strong>7 days before renewal</strong>, send each confirmed member a direct one-tap payment link with the exact Naira amount, and set a clear rule that unpaid seats pause before the billing card is charged.",
+    bodyHtml: `
+      <p>
+        In almost every shared plan, one organized friend volunteers their card in month one. By month four, that friend has a part-time job they never applied for: checking the calendar, dropping "abeg, renewal is Friday" in the group chat, scrolling past memes to see who sent a transfer receipt, and covering for whoever forgot.
+      </p>
+      <p>
+        Late group payments are rarely malice. They happen because manual collection asks busy people to do four steps at once: read a chat message, copy a 10-digit account number, open their banking app, and send proof back.
+      </p>
+
+      <h2>Why WhatsApp threads fail as a billing system</h2>
+      <ul>
+        <li><strong>Messages get buried in minutes:</strong> One active conversation pushes your account number fifty messages up the screen.</li>
+        <li><strong>Social friction slows follow-ups:</strong> Nobody wants to tag a close friend three times over ₦1,200, so the admin stays quiet and eats the cost.</li>
+        <li><strong>Manual bank reconciliation is messy:</strong> Matching random bank narration lines to five different members across two or three plans wastes time every month.</li>
+      </ul>
+
+      <h2>The 7-day pre-renewal rhythm that works</h2>
+      <p>
+        Groups that run smoothly all year follow the same predictable schedule before every billing date:
+      </p>
+
+      <div class="article-table-wrap">
+        <table class="article-table">
+          <thead>
+            <tr>
+              <th>Timing</th>
+              <th>What Happens</th>
+              <th>Why It Removes Friction</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>7 days before renewal</strong></td>
+              <td>Automated check-in asks "Still in for next cycle?"</td>
+              <td>Gives anyone who wants to leave an easy, drama-free exit</td>
+            </tr>
+            <tr>
+              <td><strong>5 to 2 days before</strong></td>
+              <td>Confirmed members pay via bank transfer or card link</td>
+              <td>Instant receipt + automatic status update on the workspace</td>
+            </tr>
+            <tr>
+              <td><strong>1 day before renewal</strong></td>
+              <td>Automatic follow-up goes only to unpaid members</td>
+              <td>The system plays the bad cop so you don't have to</td>
+            </tr>
+            <tr>
+              <td><strong>Renewal day</strong></td>
+              <td>Admin renews with funds already settled, clicks confirm</td>
+              <td>Cycle advances cleanly to next month or next year</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Rewarding the people who pay early</h2>
+      <p>
+        Positive nudges work even better than reminders. In Duepad, members who pay on time across consecutive cycles can earn loyalty fee-waiver credits, and workspaces run by a <a href="/#pricing">Duepad Pro</a> admin automatically waive the processing fee for the first 3 members who pay each month using Early-bird credits. Suddenly, people want to be first in rather than last.
+      </p>
+
+      <h2>Set one house rule on day one</h2>
+      <p>
+        When you invite people to a new shared workspace, state one simple expectation upfront: <em>"Duepad sends check-ins 7 days before renewal. Only confirmed, paid seats stay on the plan when renewal day arrives."</em> Because the rule is neutral and automated, nobody takes it personally. If someone does step away, here is <a href="/blog/when-someone-drops-out-shared-subscription">what to do when a member opts out</a>.
+      </p>
+    `,
+    faqs: [
+      {
+        q: "How early should reminders go out before a shared subscription renews?",
+        a: "Seven days before renewal is the sweet spot for monthly plans (and 14 days for annual plans). It gives members enough time to opt out or pay via bank transfer before the organizer's card is charged.",
+      },
+      {
+        q: "Can I still nudge someone on WhatsApp if they miss an email?",
+        a: "Yes. Duepad flags anyone who has not responded or paid on your workspace dashboard and gives you a 1-click pre-filled WhatsApp nudge link, plus instant email payment nudges on Duepad Pro.",
+      },
+      {
+        q: "How fast do collected shares reach the admin's bank account?",
+        a: "Payments collected via Paystack route 100% of the member's share to your connected Nigerian bank account and typically settle on the next working day.",
+      },
+    ],
+  },
+  {
+    slug: "claude-max-sharing-guide",
+    category: "Guides",
+    coverVariant: "claude-guide",
+    coverAlt:
+      "Side-by-side guide showing Claude Max is strictly single-user while Claude Team starts at 2 seats for legitimate group sharing",
+    title: "Can You Share Claude Max? Official Anthropic Rules & How Small Teams Split Claude",
+    seoTitle:
+      "Can You Share Claude Max? Official Rules vs Claude Team (2026 Guide) | Duepad",
+    subtitle:
+      "At $100 to $200/month, developers and agencies often ask if two or three people can split one Claude Max login. Here is Anthropic's official policy and the 2-seat alternative.",
+    metaDescription:
+      "Can you share a Claude Max account? Anthropic's Consumer Terms strictly prohibit sharing Max logins. Learn how 2+ collaborators use Claude Team and split USD billing in Naira.",
+    keywords: [
+      "Claude Max sharing",
+      "can you share Claude Max",
+      "Claude Max vs Claude Team",
+      "split Claude subscription Nigeria",
+      "Anthropic account sharing policy",
+    ],
+    publishedIso: "2026-11-08",
+    updatedIso: "2026-11-08",
+    displayDate: "8 Nov 2026",
+    readTime: "5 min read",
+    quickAnswerHtml:
+      "<strong>No, you cannot share a Claude Max account.</strong> Under Anthropic's official Consumer Terms of Service, Claude Pro and Claude Max ($100 or $200/month) are strictly <strong>single-user plans</strong>, and sharing login credentials risks immediate account suspension without refund. If 2 or more collaborators want to share billing legally, Anthropic's official option is <strong>Claude Team</strong>, which now starts at a <strong>2-seat minimum</strong>.",
+    bodyHtml: `
+      <p>
+        With Claude Max priced at $100/month (5x usage) and $200/month (20x usage), it is one of the most common subscriptions small dev shops, agencies, and founders ask about splitting. Before two or three people pool money toward a single login, you need to know how Anthropic enforces individual accounts versus team workspaces.
+      </p>
+
+      <h2>What Anthropic's official terms say about Claude Max</h2>
+      <p>
+        Claude Pro and Claude Max are governed by Anthropic's Consumer Terms, which prohibit sharing login credentials, pooling a single seat across multiple users, or proxying access. Beyond policy, sharing one Max login creates immediate practical problems:
+      </p>
+      <ul>
+        <li><strong>Automated multi-session &amp; IP flags:</strong> Simultaneous sessions, rapid device/country switches, or multiple Claude Code terminals running against one consumer seat can trigger automatic account bans with no refund on a $100 or $200 charge.</li>
+        <li><strong>Zero privacy on prompts and code:</strong> Every collaborator sees every chat thread, client snippet, and uploaded file in the same history sidebar.</li>
+        <li><strong>Shared rate-limit collisions:</strong> One heavy Claude Code session burns the 5-hour rolling window for everyone else mid-task.</li>
+      </ul>
+
+      <h2>Official comparison: Claude Max vs. Claude Team</h2>
+      <p>
+        Anthropic lowered the barrier for small groups by dropping Claude Team's old 5-seat requirement down to just <strong>2 seats</strong>:
+      </p>
+
+      <div class="article-table-wrap">
+        <table class="article-table">
+          <thead>
+            <tr>
+              <th>Feature / Rule</th>
+              <th>Claude Max (Individual)</th>
+              <th>Claude Team (Shared Workspace)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Official user count</strong></td>
+              <td>Strictly 1 individual user</td>
+              <td>2 to 150 members (2-seat minimum)</td>
+            </tr>
+            <tr>
+              <td><strong>Pricing</strong></td>
+              <td>$100/mo (5x) or $200/mo (20x)</td>
+              <td>$25/seat/mo (annual) or $30/seat/mo (monthly); Premium seats available for heavy/Claude Code users</td>
+            </tr>
+            <tr>
+              <td><strong>Logins &amp; chat privacy</strong></td>
+              <td>Single email; no separation</td>
+              <td>Each member has their own private login + shared team Projects</td>
+            </tr>
+            <tr>
+              <td><strong>Data training policy</strong></td>
+              <td>Consumer privacy settings</td>
+              <td>Never trains models on Team workspace data by default</td>
+            </tr>
+            <tr>
+              <td><strong>Billing structure</strong></td>
+              <td>1 personal card</td>
+              <td>1 central admin invoice covering all active seats</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>How small Nigerian teams split a Claude Team bill in Naira</h2>
+      <p>
+        Even on an official 3-seat or 4-seat Claude Team workspace ($90 to $120/month), Anthropic still bills <strong>one single USD card</strong> on the admin console. That leaves the team lead with the classic co-op problem: fronting $120 on a virtual dollar card and collecting Naira from teammates every month.
+      </p>
+      <p>
+        That is exactly what Duepad is built for:
+      </p>
+      <ol>
+        <li>Create a <strong>Claude Team</strong> workspace in Duepad and enable <strong>USD-to-NGN collection</strong>.</li>
+        <li>Seven days before Anthropic bills your workspace, Duepad checks which teammates still need their seat next month (so you can remove an unused seat before billing day instead of paying $30 for an idle login).</li>
+        <li>Duepad locks the cycle USD-to-NGN exchange rate (including your dollar card FX buffer) and collects each confirmed teammate's Naira share via Paystack straight to your Nigerian bank account. Read our <a href="/blog/split-usd-subscriptions-in-naira">USD-to-NGN split guide</a> for a full walkthrough.</li>
+      </ol>
+    `,
+    faqs: [
+      {
+        q: "Can two people legally share one Claude Max $100 or $200 account?",
+        a: "No. Anthropic's Consumer Terms restrict Claude Pro and Claude Max to a single individual user. Sharing credentials across multiple people violates Anthropic's terms and can result in account suspension without a refund.",
+      },
+      {
+        q: "What is the minimum number of people required for Claude Team?",
+        a: "Claude Team requires a minimum of 2 seats (up to 150 seats), giving each collaborator their own private login, higher usage limits than Pro, shared Projects, and centralized billing on one card.",
+      },
+      {
+        q: "How can co-founders or teammates split a USD Claude Team invoice in Nigeria?",
+        a: "One admin puts their USD card on the Claude Team billing console and uses Duepad's USD-to-NGN cycle collection so each teammate confirms their seat before renewal and pays their exact Naira share via Paystack.",
+      },
+    ],
+  },
+  {
+    slug: "when-someone-drops-out-shared-subscription",
+    category: "Playbooks",
+    coverVariant: "dropout-handling",
+    coverAlt:
+      "Workspace card showing one member opted out, automatic split recalculation from 4 seats to 3, and an access update prompt",
+    title: "What to Do When Someone Drops Out of a Shared Subscription Before Renewal",
+    seoTitle:
+      "When Someone Drops Out of a Shared Subscription: Fair Split & Access Guide | Duepad",
+    subtitle:
+      "People's budgets and tool needs change. Here is how to recalculate shares fairly, fill or downsize seats, and keep workspace access tidy without awkwardness.",
+    metaDescription:
+      "Learn how to handle drop-outs on a shared family or team subscription: pre-renewal opt-out windows, fair split recalculation, and access rotation.",
+    keywords: [
+      "someone stopped paying shared subscription",
+      "recalculate subscription split",
+      "manage shared family plan members",
+      "remove member from shared subscription",
+      "shared subscription etiquette",
+    ],
+    publishedIso: "2026-11-04",
+    updatedIso: "2026-11-04",
+    displayDate: "4 Nov 2026",
+    readTime: "5 min read",
+    quickAnswerHtml:
+      "Handle drop-outs <strong>before</strong> the billing date: require opt-outs during a 7-day pre-renewal check-in window, let remaining members see the recalculated per-person cost before paying, decide whether to fill the open seat or downgrade tiers, and promptly update workspace access or remove the departing seat.",
+    bodyHtml: `
+      <p>
+        Every shared group eventually changes shape. Somebody finishes a design contract and no longer needs Canva Teams, switches from Spotify to Apple Music, or tightens monthly spending. Drop-outs only turn messy when they happen silently <em>after</em> you already paid for the next cycle.
+      </p>
+
+      <h2>Scenario 1: Someone opts out during the pre-renewal check-in</h2>
+      <p>
+        This is the healthy path. When a member clicks "Opting out" five or seven days before renewal, three things should happen in order:
+      </p>
+      <ol>
+        <li>
+          <strong>Recalculate the per-person share transparently:</strong> On a fixed-price family plan (for example, a ₦5,700/month plan dropping from 5 people to 4), each remaining member's share moves from ₦1,140 to ₦1,425. Everyone should see the updated figure before confirming payment. On per-seat team plans (like ChatGPT Team), you simply reduce the seat count by one so remaining members pay the exact same amount as before.
+        </li>
+        <li>
+          <strong>Decide whether to invite a replacement or keep the smaller group:</strong> With a 7-day buffer, you still have time to invite another eligible household member or teammate if the group wants to keep the lowest per-seat price.
+        </li>
+        <li>
+          <strong>Remove their seat and rotate shared access notes at renewal:</strong> Let them finish the cycle they already paid for, then remove their seat in the provider dashboard and update any stored workspace access notes on renewal day.
+        </li>
+      </ol>
+
+      <h2>Scenario 2: Someone ghosts when payment is due</h2>
+      <p>
+        Ghosting is much more frustrating than a clear "I'm out." If a member has not responded or paid 24 hours before renewal, avoid fronting their share out of pocket "just this once." Fronting teaches the group that deadlines are optional.
+      </p>
+
+      <div class="article-table-wrap">
+        <table class="article-table">
+          <thead>
+            <tr>
+              <th>Situation</th>
+              <th>Recommended Action</th>
+              <th>What to Avoid</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Opts out 5–7 days early</strong></td>
+              <td>Keep access until cycle ends, recalculate next split or fill seat</td>
+              <td>Making them feel guilty for leaving a recurring plan</td>
+            </tr>
+            <tr>
+              <td><strong>Opts out mid-cycle (already paid)</strong></td>
+              <td>Remove from <em>future</em> renewals; keep current-cycle record intact</td>
+              <td>Complex partial-month refunds unless a replacement takes over immediately</td>
+            </tr>
+            <tr>
+              <td><strong>Unpaid 24h before billing</strong></td>
+              <td>Send one final nudge; if unpaid by cutoff, pause/remove seat before renewing</td>
+              <td>Paying out of pocket and chasing them for three weeks</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Why automatic access reminders matter</h2>
+      <p>
+        The most awkward task for any organizer is revoking access after someone leaves. Nobody remembers two weeks later who opted out in April, which is how groups end up with six people using a plan paid for by four.
+      </p>
+      <p>
+        In Duepad, when a participant opts out, they are automatically removed from the workspace's encrypted access notes so they cannot view updated details, and your dashboard flags a reminder to update your provider seat list or access settings when you renew.
+      </p>
+
+      <div class="article-callout">
+        <strong>Tip for USD-billed workspaces:</strong> If someone leaves a dollar-billed plan, recalculating both the seat count and the current exchange rate by hand is error-prone. See <a href="/blog/split-usd-subscriptions-in-naira">how to lock USD-to-NGN splits per cycle</a> so Duepad handles both automatically.
+      </div>
+    `,
+    faqs: [
+      {
+        q: "Should someone get a refund if they leave a monthly shared plan mid-month?",
+        a: "For monthly subscriptions, standard group etiquette is no mid-month refund: the departing member keeps access through the end of the cycle they paid for and is simply excluded from the next renewal.",
+      },
+      {
+        q: "What happens in Duepad when a member clicks opt out?",
+        a: "Duepad removes them from future splits and reminders, revokes their visibility into stored workspace access notes, keeps their historical record for the current cycle summary, and nudges the admin to update provider access.",
+      },
+      {
+        q: "What if the new split after a drop-out is too expensive for the remaining group?",
+        a: "Because check-ins open 7 days before renewal, the group sees the higher per-person share before paying and can either invite an eligible replacement member or pause the plan before the admin's card is charged.",
+      },
+    ],
+  },
+];
