@@ -102,13 +102,13 @@ nav.scrolled {
 }
 
 .hero {
-  min-height: 93vh;
+  min-height: 0;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 9rem 2rem 5rem;
+  padding: 7.25rem 2rem 2.75rem;
   position: relative
 }
 
@@ -125,7 +125,7 @@ nav.scrolled {
   border: 1px solid rgba(45, 106, 79, 0.2);
   padding: 6px 14px;
   border-radius: 100px;
-  margin-bottom: 2.25rem;
+  margin-bottom: 1.5rem;
   animation: slideIn 0.3s ease forwards;
 }
 
