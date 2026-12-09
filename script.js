@@ -74,7 +74,7 @@ if (heroPreview) {
     },
     {
       bold: '1 response pending:',
-      rest: ' Tunde hasn’t confirmed for Netflix Household yet. Nudge on WhatsApp in 1 click.',
+      rest: ' Tunde hasn’t confirmed for Netflix Household yet. Nudge them on WhatsApp.',
     },
   ];
 
@@ -766,14 +766,14 @@ if (calcMembersInput) {
           referrerHost = incHost.slice(0, 120);
           referrerPath = refUrl.pathname.slice(0, 160);
         }
-      } catch (_) {}
+      } catch (_) { }
     }
 
     let existing = null;
     try {
       const saved = window.localStorage.getItem(STORAGE_KEY);
       if (saved) existing = JSON.parse(saved);
-    } catch (_) {}
+    } catch (_) { }
 
     const hasSignal = (d) =>
       Boolean(d && (d.utm_source || d.utm_medium || d.utm_campaign || d.ref || d.referrer_host));
@@ -797,7 +797,7 @@ if (calcMembersInput) {
 
     try {
       window.localStorage.setItem(STORAGE_KEY, JSON.stringify(acq));
-    } catch (_) {}
+    } catch (_) { }
 
     // Share first-touch cookie across *.duepad.com subdomains in production
     const host = window.location.hostname.toLowerCase();
@@ -839,7 +839,7 @@ if (calcMembersInput) {
         anchor.href = url.origin === window.location.origin
           ? `${url.pathname}${url.search}${url.hash}`
           : url.toString();
-      } catch (_) {}
+      } catch (_) { }
     });
-  } catch (_) {}
+  } catch (_) { }
 })();
