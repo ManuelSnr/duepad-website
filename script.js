@@ -726,7 +726,6 @@ if (calcMembersInput) {
   const buttons = document.querySelectorAll('[data-plan-interval]');
   const priceEl = document.getElementById('proPlanPrice');
   const cadenceEl = document.getElementById('proPlanCadence');
-  const strikeEl = document.getElementById('proPlanStrike');
   const ctaEl = document.getElementById('proPlanCta');
   if (!buttons.length || !priceEl || !cadenceEl) return;
 
@@ -741,7 +740,6 @@ if (calcMembersInput) {
       });
       priceEl.textContent = isYearly ? '₦25,000' : '₦2,500';
       cadenceEl.textContent = isYearly ? '/ year' : '/ month';
-      if (strikeEl) strikeEl.style.display = isYearly ? 'inline' : 'none';
     });
   });
 })();
