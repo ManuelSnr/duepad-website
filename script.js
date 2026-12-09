@@ -743,3 +743,103 @@ if (calcMembersInput) {
     });
   });
 })();
+
+// First-touch traffic source capture & forwarding to app.duepad.com
+(function initTrafficAttribution() {
+  try {
+    const STORAGE_KEY = 'duepad_acq_v1';
+    const COOKIE_NAME = 'duepad_acq';
+    const params = new URLSearchParams(window.location.search);
+    const utmSource = (params.get('utm_source') || '').trim().toLowerCase().slice(0, 80);
+    const utmMedium = (params.get('utm_medium') || '').trim().toLowerCase().slice(0, 80);
+    const utmCampaign = (params.get('utm_campaign') || '').trim().toLowerCase().slice(0, 120);
+    const refCode = (params.get('ref') || '').trim().toLowerCase().slice(0, 40);
+
+    let referrerHost = '';
+    let referrerPath = '';
+    if (document.referrer) {
+      try {
+        const refUrl = new URL(document.referrer);
+        const curHost = window.location.hostname.toLowerCase();
+        const incHost = refUrl.hostname.toLowerCase();
+        if (incHost && incHost !== curHost && !incHost.endsWith('.' + curHost)) {
+          referrerHost = incHost.slice(0, 120);
+          referrerPath = refUrl.pathname.slice(0, 160);
+        }
+      } catch (_) {}
+    }
+
+    let existing = null;
+    try {
+      const saved = window.localStorage.getItem(STORAGE_KEY);
+      if (saved) existing = JSON.parse(saved);
+    } catch (_) {}
+
+    const hasSignal = (d) =>
+      Boolean(d && (d.utm_source || d.utm_medium || d.utm_campaign || d.ref || d.referrer_host));
+
+    const landingPath = window.location.pathname.slice(0, 160);
+    const candidate = {
+      ...(utmSource ? { utm_source: utmSource } : {}),
+      ...(utmMedium ? { utm_medium: utmMedium } : {}),
+      ...(utmCampaign ? { utm_campaign: utmCampaign } : {}),
+      ...(referrerHost ? { referrer_host: referrerHost } : {}),
+      ...(referrerPath ? { referrer_path: referrerPath } : {}),
+      ...(refCode ? { ref: refCode } : {}),
+      landing_path: landingPath,
+      captured_at: new Date().toISOString(),
+    };
+
+    const acq =
+      !existing || (!hasSignal(existing) && hasSignal(candidate))
+        ? candidate
+        : existing;
+
+    try {
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(acq));
+    } catch (_) {}
+
+    // Share first-touch cookie across *.duepad.com subdomains in production
+    const host = window.location.hostname.toLowerCase();
+    if (host === 'duepad.com' || host.endsWith('.duepad.com')) {
+      document.cookie = `${COOKIE_NAME}=${encodeURIComponent(
+        JSON.stringify(acq),
+      )}; domain=.duepad.com; path=/; max-age=${60 * 60 * 24 * 30}; SameSite=Lax; Secure`;
+    }
+
+    // Forward attribution params onto auth CTA links (/login, /signup, or app.duepad.com)
+    const pathParts = landingPath.split('/').filter(Boolean);
+    const fallbackSource =
+      pathParts[0] === 'blog'
+        ? 'blog'
+        : pathParts[0] === 'compare'
+          ? 'compare'
+          : 'website';
+    const fallbackCampaign =
+      (pathParts[0] === 'blog' || pathParts[0] === 'compare') && pathParts[1]
+        ? pathParts[1]
+        : '';
+
+    document.querySelectorAll('a[href*="/login"], a[href*="/signup"], a[href*="app.duepad.com"]').forEach((anchor) => {
+      try {
+        const url = new URL(anchor.href, window.location.origin);
+        if (!url.searchParams.has('utm_source')) {
+          url.searchParams.set('utm_source', acq.utm_source || fallbackSource);
+        }
+        if (acq.utm_medium && !url.searchParams.has('utm_medium')) {
+          url.searchParams.set('utm_medium', acq.utm_medium);
+        }
+        const campaignVal = acq.utm_campaign || fallbackCampaign;
+        if (campaignVal && !url.searchParams.has('utm_campaign')) {
+          url.searchParams.set('utm_campaign', campaignVal);
+        }
+        if (acq.ref && !url.searchParams.has('ref')) {
+          url.searchParams.set('ref', acq.ref);
+        }
+        anchor.href = url.origin === window.location.origin
+          ? `${url.pathname}${url.search}${url.hash}`
+          : url.toString();
+      } catch (_) {}
+    });
+  } catch (_) {}
+})();
