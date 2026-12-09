@@ -599,7 +599,7 @@ function buildArticleHtml(post, allPosts) {
   const { nav, footerAndModals } = navAndModalsHtml();
   const canonical = `${SITE_URL}/blog/${post.slug}`;
   const ogPng = `${SITE_URL}/Assets/blog/${post.slug}.png`;
-  const coverSvgPath = `/Assets/blog/${post.slug}.svg`;
+  const coverSvgPath = `/Assets/blog/${post.slug}.webp`;
 
   const related = [
     ...allPosts.filter((p) => p.slug !== post.slug && p.category === post.category),
@@ -691,7 +691,7 @@ function buildArticleHtml(post, allPosts) {
             .map(
               (r) => `<a href="/blog/${r.slug}" class="blog-card">
             <div class="blog-cover-frame">
-              <img src="/Assets/blog/${r.slug}.svg" alt="${esc(r.coverAlt)}" loading="lazy" />
+              <img src="/Assets/blog/${r.slug}.webp" alt="${esc(r.coverAlt)}" loading="lazy" />
             </div>
             <div class="blog-card-body">
               <div class="blog-meta-row">
@@ -916,7 +916,7 @@ ${nav}
 
     <a href="/blog/${featured.slug}" class="blog-featured" data-post-cat="${esc(featured.category)}">
       <div class="blog-cover-frame">
-        <img src="/Assets/blog/${featured.slug}.svg" alt="${esc(featured.coverAlt)}" width="1200" height="630" />
+        <img src="/Assets/blog/${featured.slug}.webp" alt="${esc(featured.coverAlt)}" width="1200" height="630" />
       </div>
       <div class="blog-featured-body">
         <div class="blog-meta-row">
@@ -936,7 +936,7 @@ ${nav}
         .map(
           (p) => `<a href="/blog/${p.slug}" class="blog-card" data-post-cat="${esc(p.category)}">
         <div class="blog-cover-frame">
-          <img src="/Assets/blog/${p.slug}.svg" alt="${esc(p.coverAlt)}" width="1200" height="630" loading="lazy" />
+          <img src="/Assets/blog/${p.slug}.webp" alt="${esc(p.coverAlt)}" width="1200" height="630" loading="lazy" />
         </div>
         <div class="blog-card-body">
           <div class="blog-meta-row">
@@ -1034,7 +1034,7 @@ function buildComparePageHtml(comp, allComparisons) {
   const { nav, footerAndModals } = navAndModalsHtml("compare");
   const canonical = `${SITE_URL}/compare/${comp.slug}`;
   const ogPng = `${SITE_URL}/Assets/compare/${comp.slug}.png`;
-  const coverSvgPath = `/Assets/compare/${comp.slug}.svg`;
+  const coverSvgPath = `/Assets/compare/${comp.slug}.webp`;
   const otherComparisons = allComparisons.filter((c) => c.slug !== comp.slug);
 
   const jsonLd = {
@@ -1226,7 +1226,7 @@ ${comp.bodyHtml}
           .map(
             (c) => `<a href="/compare/${c.slug}" class="blog-card">
           <div class="blog-cover-frame">
-            <img src="/Assets/compare/${c.slug}.svg" alt="${esc(c.coverAlt)}" loading="lazy" />
+            <img src="/Assets/compare/${c.slug}.webp" alt="${esc(c.coverAlt)}" loading="lazy" />
           </div>
           <div class="blog-card-body">
             <div class="blog-meta-row">
@@ -1334,7 +1334,7 @@ ${nav}
         .map(
           (c) => `<a href="/compare/${c.slug}" class="blog-card">
         <div class="blog-cover-frame">
-          <img src="/Assets/compare/${c.slug}.svg" alt="${esc(c.coverAlt)}" width="1200" height="630" />
+          <img src="/Assets/compare/${c.slug}.webp" alt="${esc(c.coverAlt)}" width="1200" height="630" />
         </div>
         <div class="blog-card-body">
           <div class="blog-meta-row">
@@ -1358,7 +1358,7 @@ ${nav}
         .map(
           (p) => `<a href="/blog/${p.slug}" class="blog-card">
         <div class="blog-cover-frame">
-          <img src="/Assets/blog/${p.slug}.svg" alt="${esc(p.coverAlt)}" width="1200" height="630" loading="lazy" />
+          <img src="/Assets/blog/${p.slug}.webp" alt="${esc(p.coverAlt)}" width="1200" height="630" loading="lazy" />
         </div>
         <div class="blog-card-body">
           <div class="blog-meta-row">
