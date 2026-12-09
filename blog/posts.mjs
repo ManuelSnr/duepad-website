@@ -199,6 +199,7 @@ export const POSTS = [
   {
     slug: "netflix-sharing-guide",
     category: "Guides",
+    customCover: true,
     coverVariant: "netflix-guide",
     coverAlt:
       "Comparison of Netflix Household sharing on the same home Wi-Fi versus adding an official Extra Member slot outside the home",
@@ -586,6 +587,7 @@ export const POSTS = [
   {
     slug: "shared-subscription-prices-nigeria",
     category: "Guides",
+    customCover: true,
     coverVariant: "nigeria-prices",
     coverAlt:
       "Comparison table of Spotify Family, YouTube Family, and Apple One Family prices in Nigeria split per member",
@@ -1558,6 +1560,7 @@ export const POSTS = [
   {
     slug: "claude-max-sharing-guide",
     category: "Guides",
+    customCover: true,
     coverVariant: "claude-guide",
     coverAlt:
       "Side-by-side guide showing Claude Max is strictly single-user while Claude Team starts at 2 seats for legitimate group sharing",
@@ -1671,6 +1674,7 @@ export const POSTS = [
   {
     slug: "when-someone-drops-out-shared-subscription",
     category: "Playbooks",
+    customCover: true,
     coverVariant: "dropout-handling",
     coverAlt:
       "Workspace card showing one member opted out, automatic split recalculation from 4 seats to 3, and an access update prompt",
