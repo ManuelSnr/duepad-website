@@ -31,9 +31,9 @@
         <text x="298" y="258" font-family="-apple-system, sans-serif" font-size="14.5" fill="#1A1916">Did anyone see that match last night?</text>
         <text x="580" y="258" font-family="-apple-system, sans-serif" font-size="12" fill="#9A968E">10:12 AM</text>
 
-        <rect x="276" y="286" width="245" height="42" rx="16" fill="#F4F1EA"/>
+        <rect x="276" y="286" width="276" height="42" rx="16" fill="#F4F1EA"/>
         <text x="298" y="312" font-family="-apple-system, sans-serif" font-size="14.5" fill="#1A1916">Drop the link! Sending memes now</text>
-        <text x="535" y="312" font-family="-apple-system, sans-serif" font-size="12" fill="#9A968E">10:13 AM</text>
+        <text x="566" y="312" font-family="-apple-system, sans-serif" font-size="12" fill="#9A968E">10:13 AM</text>
 
         <rect x="445" y="346" width="480" height="48" rx="16" fill="#163826"/>
         <text x="470" y="375" font-family="-apple-system, sans-serif" font-size="14.5" font-weight="500" fill="#FFFFFF">Hey guys, renewal is Friday. Everyone sending ₦1,500?</text>
