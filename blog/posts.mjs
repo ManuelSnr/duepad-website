@@ -306,6 +306,10 @@ export const POSTS = [
         q: "Can flatmates in the same apartment share Netflix Standard or Premium?",
         a: "Yes. Flatmates living at the same primary residence and connected to the same home internet network count as one Netflix Household.",
       },
+      {
+        q: "What happens if Netflix changes its Nigeria plan price?",
+        a: "Duepad does not connect to your Netflix account, so it won't detect Netflix price changes automatically. When Netflix updates its price, edit the plan cost once in Duepad and we'll automatically recalculate each member's share and email the group before the next renewal.",
+      },
     ],
   },
   {
@@ -428,6 +432,10 @@ export const POSTS = [
       {
         q: "Does the Naira share change if the exchange rate moves mid-week?",
         a: "No. Once a renewal cycle opens in Duepad, the Naira amount is locked for that entire billing cycle so every member pays the exact same share.",
+      },
+      {
+        q: "What if the provider changes the USD plan price?",
+        a: "Duepad does not connect directly to your provider account, so it won't detect provider price hikes automatically. Update the new USD total once in Duepad and we'll automatically recalculate everyone's split, notify active members by email, and apply the current NGN FX rate when the next cycle opens.",
       },
     ],
   },
@@ -563,6 +571,10 @@ export const POSTS = [
         q: "What happens to the per-person price if only 4 out of 6 seats are filled?",
         a: "The total plan cost is divided among the active confirmed members. For example, a ₦2,800/month family plan split across 4 confirmed members comes out to ₦700 each before any payment processing fee.",
       },
+      {
+        q: "What happens if a provider increases its subscription price?",
+        a: "Duepad does not connect to your provider account, so it won't detect provider price hikes automatically. When a provider changes its price, update the plan cost once in Duepad and we'll automatically recalculate every member's share and email the group with the new amount before the next renewal.",
+      },
     ],
   },
   {
@@ -666,6 +678,10 @@ export const POSTS = [
       {
         q: "How often can someone switch Spotify Family groups?",
         a: "Under Spotify's official terms, members can only switch between different Family or Duo plans once every 12 months.",
+      },
+      {
+        q: "What happens if Spotify changes its Family plan price?",
+        a: "Duepad does not connect to your Spotify account, so it won't detect provider price changes automatically. If Spotify updates its Nigeria Family price, change the total once in Duepad and we'll recalculate everyone's split and notify the group by email before the next renewal.",
       },
     ],
   },
@@ -1198,6 +1214,10 @@ export const POSTS = [
       {
         q: "Why is YouTube Premium Family more expensive on my iPhone?",
         a: "Billed inside the iOS app, Apple adds its App Store commission. Subscribing directly on youtube.com/premium in a browser gives you the standard ₦2,800/month Nigeria rate while working across all your iOS devices.",
+      },
+      {
+        q: "What happens if YouTube Premium Family changes its price?",
+        a: "Duepad does not connect to your Google account, so it won't detect provider price changes automatically. When YouTube updates its Family price, edit the plan cost once in Duepad and we'll automatically recalculate every member's share and email the group before the next renewal.",
       },
     ],
   },

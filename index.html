@@ -119,6 +119,14 @@
           },
           {
             "@type": "Question",
+            "name": "What happens if a subscription's price changes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Duepad doesn't connect to your provider account, so it won't detect provider price hikes automatically. When a provider changes their price, the Admin updates the plan cost once in Duepad, and we automatically recalculate everyone's share and email the group with the new amount before the next renewal. For USD plans collected in Naira, Duepad also updates the NGN rate automatically at the start of each cycle."
+            }
+          },
+          {
+            "@type": "Question",
             "name": "Do all my participants need a Duepad account?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -1102,6 +1110,24 @@
             <div class="faq-a-inner">
               They're removed from future splits and future reminders, but they stay visible in the current cycle's
               summary so the group has context on what changed.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            <span>What happens if a subscription's price changes?</span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="faq-a">
+            <div class="faq-a-inner">
+              Duepad doesn't connect to your provider account, so it won't detect provider price hikes automatically.
+              When a provider changes their price, the Admin updates the plan cost once in Duepad, and we automatically
+              recalculate everyone's share and email the group with the new amount before the next renewal. For USD
+              plans collected in Naira, Duepad also updates the NGN rate automatically at the start of each cycle.
             </div>
           </div>
         </div>
