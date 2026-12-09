@@ -738,7 +738,7 @@ function buildArticleHtml(post, allPosts) {
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css?v=31" />
-  <link rel="stylesheet" href="/blog/blog.css?v=7" />
+  <link rel="stylesheet" href="/blog/blog.css?v=8" />
   <link rel="icon" href="/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
 </head>
@@ -887,7 +887,7 @@ function buildBlogIndexHtml(posts) {
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css?v=31" />
-  <link rel="stylesheet" href="/blog/blog.css?v=7" />
+  <link rel="stylesheet" href="/blog/blog.css?v=8" />
   <link rel="icon" href="/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
 </head>
@@ -1102,7 +1102,7 @@ function buildComparePageHtml(comp, allComparisons) {
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css?v=31" />
-  <link rel="stylesheet" href="/blog/blog.css?v=7" />
+  <link rel="stylesheet" href="/blog/blog.css?v=8" />
   <link rel="icon" href="/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
 </head>
@@ -1309,7 +1309,7 @@ function buildCompareHubHtml(comparisons, posts) {
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css?v=31" />
-  <link rel="stylesheet" href="/blog/blog.css?v=7" />
+  <link rel="stylesheet" href="/blog/blog.css?v=8" />
   <link rel="icon" href="/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
 </head>
@@ -1420,8 +1420,10 @@ ${staticPages
 }
 
 for (const post of POSTS) {
-  const svg = buildCoverSvg(post);
-  fs.writeFileSync(path.join(ASSETS_BLOG_DIR, `${post.slug}.svg`), svg, "utf8");
+  if (!post.customCover) {
+    const svg = buildCoverSvg(post);
+    fs.writeFileSync(path.join(ASSETS_BLOG_DIR, `${post.slug}.svg`), svg, "utf8");
+  }
   const html = buildArticleHtml(post, POSTS);
   const postDir = path.join(BLOG_DIR, post.slug);
   fs.mkdirSync(postDir, { recursive: true });

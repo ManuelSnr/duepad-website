@@ -2,6 +2,7 @@ export const POSTS = [
   {
     slug: "group-chat-active-until-you-asked-for-money",
     category: "Perspectives",
+    customCover: true,
     coverVariant: "essay-group-chat",
     coverAlt:
       "Group chat illustration showing active banter stopping immediately after someone asks for ₦1,500 subscription renewal money",
@@ -81,6 +82,7 @@ export const POSTS = [
   {
     slug: "the-unpaid-admin-problem",
     category: "Playbooks",
+    customCover: true,
     coverVariant: "unpaid-admin",
     coverAlt:
       "Comparison card showing what members see (a simple monthly share) versus the unpaid admin tax of fronting bills, chasing transfers, and eating FX spreads",
@@ -280,7 +282,7 @@ export const POSTS = [
 
       <h2>3. Sharing outside your home: Extra Member slots</h2>
       <p>
-        If a sibling at university or a parent in another city wants to stay on your plan without triggering TV blocks, Netflix's official path is an <strong>Extra Member</strong> add-on (available on Standard and Premium accounts that are not billed through third-party telecom bundles):
+        If a sibling at university or a parent in another city wants to stay on your plan without triggering TV blocks, Netflix's official path is an <strong>Extra Member</strong> add-on (priced at <strong>₦2,500/month</strong> on eligible Nigerian accounts that are not billed through third-party telecom bundles). See our full <a href="/blog/netflix-extra-member-nigeria">Netflix Extra Member in Nigeria breakdown</a> for exact billing totals and how to manage recurring payments:
       </p>
       <ul>
         <li><strong>Own email and password:</strong> The Extra Member receives an invite and sets up their own login credentials, while the monthly add-on charge stays on the primary account holder's bill.</li>
@@ -313,8 +315,150 @@ export const POSTS = [
     ],
   },
   {
+    slug: "netflix-extra-member-nigeria",
+    category: "Guides",
+    customCover: true,
+    coverVariant: "netflix-guide",
+    coverAlt:
+      "Netflix Extra Member in Nigeria graphic showing the Add an extra member option at ₦2,500 per month",
+    title: "Netflix Extra Members in Nigeria: What It Costs and How to Manage Shared Payments",
+    seoTitle:
+      "Netflix Extra Member in Nigeria: Cost & How It Works | Duepad",
+    subtitle:
+      "Netflix is monetising sharing outside your household with a ₦2,500/month Extra Member add-on. Here is what it costs, how it works, and how to stop paying out of pocket when someone forgets.",
+    metaDescription:
+      "Netflix extra members cost ₦2,500 monthly on eligible Nigerian accounts. Learn how sharing works and how to manage recurring payments.",
+    keywords: [
+      "Netflix extra member Nigeria",
+      "Netflix extra member price Nigeria",
+      "Netflix account sharing Nigeria",
+      "Netflix 2500 extra member",
+      "split Netflix Extra Member payment Nigeria",
+    ],
+    publishedIso: "2026-12-09",
+    updatedIso: "2026-12-09",
+    displayDate: "9 Dec 2026",
+    readTime: "5 min read",
+    quickAnswerHtml:
+      "On eligible Nigerian Netflix accounts, adding an official <strong>Extra Member</strong> outside your household costs <strong>₦2,500/month</strong> on top of your existing plan (taking a ₦8,500 Premium plan to <strong>₦11,000/month</strong>, a 29.4% increase). The extra member gets their own login and 1 stream at a time, while the primary account holder remains responsible for paying Netflix every month.",
+    bodyHtml: `
+      <p>
+        Netflix did not eliminate subscription sharing altogether. Instead, it turned out-of-household sharing into a paid add-on called an <strong>Extra Member</strong> slot. For Nigerian account holders already carrying a family or household plan, that turns a casual favour into a separate recurring charge on your card every month.
+      </p>
+
+      <h2>1. Can you still share Netflix in Nigeria?</h2>
+      <p>
+        Yes, as long as you stay within Netflix's official sharing options. People living in the same home and connected to the same primary Wi-Fi are covered under one <strong>Netflix Household</strong> (see our <a href="/blog/netflix-sharing-guide">full Nigeria Netflix Household guide</a> for plan tiers and screen limits).
+      </p>
+      <p>
+        For someone who lives at a different address, such as a sibling at university or a parent in another city, Netflix's official option on eligible Standard and Premium plans is adding them as a paid <strong>Extra Member</strong>.
+      </p>
+
+      <h2>2. How much does a Netflix Extra Member cost in Nigeria?</h2>
+      <p>
+        On an eligible Nigerian Premium account, Netflix prices an Extra Member slot at <strong>₦2,500 per month</strong>, billed directly on top of the primary plan. Here is what that does to a Premium monthly bill:
+      </p>
+
+      <div class="article-table-wrap">
+        <table class="article-table">
+          <thead>
+            <tr>
+              <th>Line Item</th>
+              <th>Monthly Cost (NGN)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Existing Netflix Premium subscription</td>
+              <td>₦8,500</td>
+            </tr>
+            <tr>
+              <td>Extra Member add-on</td>
+              <td>+ ₦2,500</td>
+            </tr>
+            <tr>
+              <td><strong>New monthly total</strong></td>
+              <td><strong>₦11,000</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Bill increase</strong></td>
+              <td><strong>+29.4%</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <figure class="article-figure">
+        <img src="/Assets/blog/netflix-extra-member-plan.webp" alt="Netflix Add an extra member prompt showing ₦2,500 per month additional charge and new monthly total of ₦11,000" width="1400" height="788" loading="lazy" />
+        <figcaption>Netflix's Extra Member confirmation screen on an eligible Nigerian Premium plan showing the ₦2,500/month add-on and prorated first-cycle charge.</figcaption>
+      </figure>
+
+      <p>
+        When you add an Extra Member mid-cycle, Netflix charges a prorated amount immediately (for example, ₦750 for the remaining days before your next billing date) and then bills the full combined ₦11,000 starting on your next renewal date. Availability and pricing apply to eligible Nigerian accounts billed directly by Netflix (not third-party telecom bundles), and can vary by plan.
+      </p>
+
+      <h2>3. How does Netflix Extra Member work?</h2>
+      <p>
+        Netflix designs Extra Member slots so you do not have to hand out your main account password:
+      </p>
+      <ul>
+        <li><strong>Own email and password:</strong> The Extra Member creates their own separate Netflix sign-in credentials.</li>
+        <li><strong>Profile Transfer or fresh profile:</strong> They can transfer an existing profile (keeping their watch history, My List, and recommendations) or start a brand-new profile.</li>
+        <li><strong>One device at a time:</strong> An Extra Member can watch and download on 1 device at a time, and must be activated in the same country (Nigeria) as the primary account owner.</li>
+      </ul>
+
+      <h2>4. Who pays for the Extra Member?</h2>
+      <p>
+        Netflix does not bill the Extra Member separately. As Netflix's checkout notice states clearly, the <strong>primary account holder's payment method</strong> is charged the updated total every month until you cancel the subscription or manually remove the Extra Member slot.
+      </p>
+      <p>
+        If you add two Extra Members on a Premium plan, your monthly Netflix bill rises from ₦8,500 to ₦13,500, and every naira comes off your card automatically on renewal day whether anyone has sent their transfer or not.
+      </p>
+
+      <h2>5. What happens when an Extra Member stops paying?</h2>
+      <p>
+        This is where most legitimate shared setups quietly break down. Month one goes smoothly because everyone is excited to activate their slot. By month three, people forget the renewal date, assume you will remind them, or go quiet in the group chat while Netflix still debits ₦11,000 from your account.
+      </p>
+      <p>
+        Because removing an Extra Member takes manual action before your billing date, not knowing whether someone is still in leaves you either eating the ₦2,500 charge yourself or sending awkward follow-up messages after the money has already left your card.
+      </p>
+
+      <h2>6. How to manage shared Netflix payments with Duepad</h2>
+      <p>
+        Duepad is built specifically for managing legitimate shared subscription payments (never bypassing provider rules). Once you have your household or Extra Member setup in place, Duepad keeps the recurring money side clean:
+      </p>
+      <ul>
+        <li><strong>Pre-renewal check-ins:</strong> Before Netflix bills your card, Duepad asks every member to confirm whether they are still in or opting out for the next cycle.</li>
+        <li><strong>Early opt-out warning:</strong> If an Extra Member opts out, you know days before renewal so you can remove the slot in Netflix before the next ₦2,500 charge hits.</li>
+        <li><strong>Automated Naira collection:</strong> Members pay their share via Paystack bank transfer or card straight to your Nigerian bank account, with receipts and full cycle history for everyone.</li>
+      </ul>
+      <p>
+        Comparing other shared plans in Nigeria? See our <a href="/blog/shared-subscription-prices-nigeria">2026 Nigeria shared subscription price breakdown</a> or test your exact split with our <a href="/#calculator">free Split Calculator</a>.
+      </p>
+    `,
+    faqs: [
+      {
+        q: "How much is a Netflix Extra Member in Nigeria?",
+        a: "On eligible Nigerian accounts, Netflix charges ₦2,500 per month for an Extra Member slot on top of your base plan. Adding one Extra Member to a ₦8,500 Premium plan brings the total monthly bill to ₦11,000.",
+      },
+      {
+        q: "Does the Extra Member pay Netflix directly?",
+        a: "No. Netflix bills the entire combined amount (your base plan plus any Extra Member slots) to the primary account holder's payment method every month until the Extra Member is removed.",
+      },
+      {
+        q: "Can an Extra Member use their existing Netflix profile?",
+        a: "Yes. When activating an Extra Member slot, they can transfer an existing eligible profile (including watch history and My List) or create a new profile with their own email and password.",
+      },
+      {
+        q: "How many Extra Members can I add to Netflix in Nigeria?",
+        a: "Eligible Standard plans (₦6,500/month) allow up to 1 Extra Member, and eligible Premium plans (₦8,500/month) allow up to 2 Extra Members. Mobile and Basic plans do not support Extra Member slots.",
+      },
+    ],
+  },
+  {
     slug: "split-usd-subscriptions-in-naira",
     category: "Guides",
+    customCover: true,
     coverVariant: "usd-ngn",
     coverAlt:
       "Diagram showing a $20 USD subscription converted with a locked cycle FX rate into Naira shares paid via Paystack",
@@ -580,6 +724,7 @@ export const POSTS = [
   {
     slug: "spotify-family-plan-guide",
     category: "Guides",
+    customCover: true,
     coverVariant: "spotify-guide",
     coverAlt:
       "Spotify Premium Family card showing ₦2,500 per month in Nigeria, up to 6 separate accounts, and ~₦417 per person",
@@ -688,6 +833,7 @@ export const POSTS = [
   {
     slug: "not-about-one-thousand-naira-asking-again",
     category: "Perspectives",
+    customCover: true,
     coverVariant: "essay-one-thousand-naira",
     coverAlt:
       "Card showing a ₦1,000 subscription share across three follow-ups, turning from casual into nagging until the admin quietly absorbs the cost",
@@ -764,6 +910,7 @@ export const POSTS = [
   {
     slug: "best-apps-for-shared-subscriptions",
     category: "Comparisons",
+    customCover: true,
     coverVariant: "roundup-shared-apps",
     coverAlt:
       "Comparison matrix of the 7 best apps for managing shared subscriptions, matching each tool to the exact group use case it is built for",
@@ -902,6 +1049,7 @@ export const POSTS = [
   {
     slug: "splitwise-alternatives-recurring-expenses",
     category: "Comparisons",
+    customCover: true,
     coverVariant: "roundup-splitwise-alt",
     coverAlt:
       "Comparison of the 5 best Splitwise alternatives for recurring group expenses, matching tools to subscriptions, trips, open-source privacy, and spreadsheets",
@@ -1015,6 +1163,7 @@ export const POSTS = [
   {
     slug: "apps-for-collecting-money-from-friends-nigeria",
     category: "Comparisons",
+    customCover: true,
     coverVariant: "roundup-nigeria-collect",
     coverAlt:
       "Guide comparing the best ways to collect money from friends in Nigeria across one-off events, group savings targets, casual transfers, and recurring subscriptions",
@@ -1121,6 +1270,7 @@ export const POSTS = [
   {
     slug: "youtube-premium-family-guide",
     category: "Guides",
+    customCover: true,
     coverVariant: "youtube-guide",
     coverAlt:
       "YouTube Premium Family Nigeria breakdown showing ₦2,800 monthly web price, Manager + 5 household seats, and Google's 12-month group switch limit",
@@ -1224,6 +1374,7 @@ export const POSTS = [
   {
     slug: "you-can-opt-out-just-dont-ghost",
     category: "Perspectives",
+    customCover: true,
     coverVariant: "essay-dont-ghost",
     coverAlt:
       "Pre-renewal check-in card showing two clean one-tap options: Yes I'm still in, or Sitting next month out",
@@ -1301,6 +1452,7 @@ export const POSTS = [
   {
     slug: "collect-group-subscription-payments-without-chasing",
     category: "Playbooks",
+    customCover: true,
     coverVariant: "no-chasing",
     coverAlt:
       "Four-step timeline showing automated check-in 7 days before renewal, locked split, Paystack payment, and ready-to-renew status",
@@ -1627,6 +1779,7 @@ export const POSTS = [
   {
     slug: "who-reminds-the-person-who-reminds-everyone",
     category: "Perspectives",
+    customCover: true,
     coverVariant: "essay-who-reminds",
     coverAlt:
       "Four shared subscriptions across different dates of the month managed automatically on Duepad instead of inside one person's head",

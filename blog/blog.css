@@ -616,6 +616,27 @@
   background: rgba(255, 255, 255, 0.08);
 }
 
+.article-figure {
+  margin: 1.75rem 0 2rem;
+}
+
+.article-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  box-shadow: 0 12px 32px rgba(26, 25, 22, 0.08);
+}
+
+.article-figure figcaption {
+  margin-top: 0.65rem;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+  text-align: center;
+}
+
 /* Article FAQs */
 .article-faq {
   margin-top: 3rem;
