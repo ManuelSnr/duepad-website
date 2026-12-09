@@ -439,21 +439,21 @@ function buildCoverSvg(post) {
     const rows =
       post.coverVariant === "roundup-shared-apps"
         ? [
-            ["Trips & uneven IOUs", "Splitwise / Tricount", "#EAF0FB", "#2B4C8C"],
-            ["Solo subscription audit", "Rocket Money", "#F4F1EA", "#6B6860"],
-            ["Recurring group plans", "Duepad (Pre-renewal)", "#E8F5EF", "#2D6A4F"],
-          ]
+          ["Trips & uneven IOUs", "Splitwise / Tricount", "#EAF0FB", "#2B4C8C"],
+          ["Solo subscription audit", "Rocket Money", "#F4F1EA", "#6B6860"],
+          ["Recurring group plans", "Duepad (Pre-renewal)", "#E8F5EF", "#2D6A4F"],
+        ]
         : post.coverVariant === "roundup-splitwise-alt"
           ? [
-              ["Group vacations", "Tricount (Free)", "#EAF0FB", "#2B4C8C"],
-              ["Open-source web tab", "Spliit.app", "#F4F1EA", "#6B6860"],
-              ["Monthly shared plans", "Duepad + Paystack", "#E8F5EF", "#2D6A4F"],
-            ]
+            ["Group vacations", "Tricount (Free)", "#EAF0FB", "#2B4C8C"],
+            ["Open-source web tab", "Spliit.app", "#F4F1EA", "#6B6860"],
+            ["Monthly shared plans", "Duepad + Paystack", "#E8F5EF", "#2D6A4F"],
+          ]
           : [
-              ["One-off event / aso-ebi", "Paystack Pages", "#EAF0FB", "#2B4C8C"],
-              ["Long-term group savings", "PiggyVest Targets", "#FDF3DF", "#8A5600"],
-              ["Monthly subscriptions", "Duepad (Auto-cycle)", "#E8F5EF", "#2D6A4F"],
-            ];
+            ["One-off event / aso-ebi", "Paystack Pages", "#EAF0FB", "#2B4C8C"],
+            ["Long-term group savings", "PiggyVest Targets", "#FDF3DF", "#8A5600"],
+            ["Monthly subscriptions", "Duepad (Auto-cycle)", "#E8F5EF", "#2D6A4F"],
+          ];
     diagram = `
       <g filter="url(#cardShadow)">
         <rect x="195" y="155" width="810" height="335" rx="22" fill="#FFFFFF" stroke="#E0DDD6"/>
@@ -461,15 +461,15 @@ function buildCoverSvg(post) {
         <line x1="245" y1="230" x2="955" y2="230" stroke="#ECE9E2"/>
 
         ${rows
-          .map(
-            ([scenario, winner, bg, fg], idx) => `
+        .map(
+          ([scenario, winner, bg, fg], idx) => `
           <text x="245" y="${280 + idx * 72}" font-family="-apple-system, sans-serif" font-size="17" font-weight="500" fill="#1A1916">${esc(scenario)}</text>
           <rect x="695" y="${254 + idx * 72}" width="260" height="38" rx="19" fill="${bg}"/>
           <text x="825" y="${279 + idx * 72}" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="14.5" font-weight="600" fill="${fg}">${esc(winner)}</text>
           ${idx < 2 ? `<line x1="245" y1="${308 + idx * 72}" x2="955" y2="${308 + idx * 72}" stroke="#F2EFE8"/>` : ""}
         `,
-          )
-          .join("")}
+        )
+        .join("")}
       </g>
     `;
   } else {
@@ -644,18 +644,18 @@ function buildArticleHtml(post, allPosts) {
       },
       ...(post.faqs?.length
         ? [
-            {
-              "@type": "FAQPage",
-              mainEntity: post.faqs.map((f) => ({
-                "@type": "Question",
-                name: f.q,
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: f.a,
-                },
-              })),
-            },
-          ]
+          {
+            "@type": "FAQPage",
+            mainEntity: post.faqs.map((f) => ({
+              "@type": "Question",
+              name: f.q,
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: f.a,
+              },
+            })),
+          },
+        ]
         : []),
     ],
   };
@@ -665,8 +665,8 @@ function buildArticleHtml(post, allPosts) {
         <h2 class="article-faq-heading">Frequently asked questions</h2>
         <div class="faq-list">
           ${post.faqs
-            .map(
-              (f, idx) => `<div class="faq-item${idx === 0 ? " active" : ""}">
+      .map(
+        (f, idx) => `<div class="faq-item${idx === 0 ? " active" : ""}">
             <button class="faq-q">
               <span>${esc(f.q)}</span>
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
@@ -677,8 +677,8 @@ function buildArticleHtml(post, allPosts) {
               <div class="faq-a-inner">${esc(f.a)}</div>
             </div>
           </div>`,
-            )
-            .join("\n")}
+      )
+      .join("\n")}
         </div>
       </section>`
     : "";
@@ -688,8 +688,8 @@ function buildArticleHtml(post, allPosts) {
         <h2 class="article-related-heading">Keep reading</h2>
         <div class="blog-grid">
           ${related
-            .map(
-              (r) => `<a href="/blog/${r.slug}" class="blog-card">
+      .map(
+        (r) => `<a href="/blog/${r.slug}" class="blog-card">
             <div class="blog-cover-frame">
               <img src="/Assets/blog/${r.slug}.webp" alt="${esc(r.coverAlt)}" loading="lazy" />
             </div>
@@ -702,8 +702,8 @@ function buildArticleHtml(post, allPosts) {
               <span class="blog-read-more">Read guide →</span>
             </div>
           </a>`,
-            )
-            .join("\n")}
+      )
+      .join("\n")}
         </div>
       </section>`
     : "";
@@ -772,13 +772,12 @@ ${nav}
       <img src="${coverSvgPath}" alt="${esc(post.coverAlt)}" width="1200" height="630" />
     </div>
 
-    ${
-      post.quickAnswerHtml
-        ? `<div class="article-tldr">
+    ${post.quickAnswerHtml
+      ? `<div class="article-tldr">
       <div class="article-tldr-label">Quick answer</div>
       <p>${post.quickAnswerHtml}</p>
     </div>`
-        : ""
+      : ""
     }
 
     <div class="article-prose">
@@ -835,10 +834,41 @@ ${footerAndModals}
 `;
 }
 
-function buildBlogIndexHtml(posts) {
+function buildBlogIndexHtml(posts, comparisons = []) {
   const { nav, footerAndModals } = navAndModalsHtml();
   const [featured, ...rest] = posts;
   const canonical = `${SITE_URL}/blog`;
+
+  const comparisonItems = comparisons.map((c) => ({
+    href: `/compare/${c.slug}`,
+    coverSrc: `/Assets/compare/${c.slug}.webp`,
+    coverAlt: c.coverAlt,
+    category: "Comparisons",
+    displayDate: c.displayDate,
+    publishedIso: c.publishedIso,
+    readTime: c.readTime,
+    title: c.title,
+    subtitle: c.subtitle,
+    ctaLabel: "Read comparison →",
+  }));
+
+  const postItems = rest.map((p) => ({
+    href: `/blog/${p.slug}`,
+    coverSrc: `/Assets/blog/${p.slug}.webp`,
+    coverAlt: p.coverAlt,
+    category: p.category,
+    displayDate: p.displayDate,
+    publishedIso: p.publishedIso,
+    readTime: p.readTime,
+    title: p.title,
+    subtitle: p.subtitle,
+    ctaLabel: "Read guide →",
+  }));
+
+  const gridItems = [...postItems, ...comparisonItems].sort((a, b) =>
+    (b.publishedIso || "").localeCompare(a.publishedIso || ""),
+  );
+  const totalCount = posts.length + comparisons.length;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -905,13 +935,15 @@ ${nav}
 
   <main class="blog-index-wrap">
     <div class="blog-filter-bar" role="tablist" aria-label="Filter articles by category">
-      <button type="button" class="blog-filter-btn active" data-blog-filter="all">All (${posts.length})</button>
+      <button type="button" class="blog-filter-btn active" data-blog-filter="all">All (${totalCount})</button>
       ${["Guides", "Perspectives", "Playbooks", "Comparisons"]
-        .map((cat) => {
-          const count = posts.filter((p) => p.category === cat).length;
-          return `<button type="button" class="blog-filter-btn" data-blog-filter="${esc(cat)}">${esc(cat)} (${count})</button>`;
-        })
-        .join("\n      ")}
+      .map((cat) => {
+        const count =
+          posts.filter((p) => p.category === cat).length +
+          (cat === "Comparisons" ? comparisons.length : 0);
+        return `<button type="button" class="blog-filter-btn" data-blog-filter="${esc(cat)}">${esc(cat)} (${count})</button>`;
+      })
+      .join("\n      ")}
     </div>
 
     <a href="/blog/${featured.slug}" class="blog-featured" data-post-cat="${esc(featured.category)}">
@@ -932,26 +964,26 @@ ${nav}
     </a>
 
     <div class="blog-grid">
-      ${rest
-        .map(
-          (p) => `<a href="/blog/${p.slug}" class="blog-card" data-post-cat="${esc(p.category)}">
+      ${gridItems
+      .map(
+        (item) => `<a href="${item.href}" class="blog-card" data-post-cat="${esc(item.category)}">
         <div class="blog-cover-frame">
-          <img src="/Assets/blog/${p.slug}.webp" alt="${esc(p.coverAlt)}" width="1200" height="630" loading="lazy" />
+          <img src="${item.coverSrc}" alt="${esc(item.coverAlt)}" width="1200" height="630" loading="lazy" />
         </div>
         <div class="blog-card-body">
           <div class="blog-meta-row">
-            <span class="blog-cat-pill ${getCategoryTheme(p.category).cls}">${esc(p.category)}</span>
-            <span>${esc(p.displayDate)}</span>
+            <span class="blog-cat-pill ${getCategoryTheme(item.category).cls}">${esc(item.category)}</span>
+            <span>${esc(item.displayDate)}</span>
             <span>·</span>
-            <span>${esc(p.readTime)}</span>
+            <span>${esc(item.readTime)}</span>
           </div>
-          <h2 class="blog-card-title">${esc(p.title)}</h2>
-          <p class="blog-card-excerpt">${esc(p.subtitle)}</p>
-          <span class="blog-read-more">Read guide →</span>
+          <h2 class="blog-card-title">${esc(item.title)}</h2>
+          <p class="blog-card-excerpt">${esc(item.subtitle)}</p>
+          <span class="blog-read-more">${item.ctaLabel}</span>
         </div>
       </a>`,
-        )
-        .join("\n")}
+      )
+      .join("\n")}
     </div>
   </main>
 
@@ -1164,14 +1196,14 @@ ${nav}
           </thead>
           <tbody>
             ${comp.tableRows
-              .map(
-                (r) => `<tr>
+      .map(
+        (r) => `<tr>
               <td><strong>${esc(r.feature)}</strong></td>
               <td>${esc(r.duepad)}</td>
               <td>${esc(r.other)}</td>
             </tr>`,
-              )
-              .join("\n            ")}
+      )
+      .join("\n            ")}
           </tbody>
         </table>
       </div>
@@ -1202,8 +1234,8 @@ ${comp.bodyHtml}
       <h2 class="article-faq-heading">Frequently asked questions</h2>
       <div class="faq-list">
         ${comp.faqs
-          .map(
-            (f, idx) => `<div class="faq-item${idx === 0 ? " active" : ""}">
+      .map(
+        (f, idx) => `<div class="faq-item${idx === 0 ? " active" : ""}">
           <button class="faq-q">
             <span>${esc(f.q)}</span>
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
@@ -1214,8 +1246,8 @@ ${comp.bodyHtml}
             <div class="faq-a-inner">${esc(f.a)}</div>
           </div>
         </div>`,
-          )
-          .join("\n")}
+      )
+      .join("\n")}
       </div>
     </section>
 
@@ -1223,8 +1255,8 @@ ${comp.bodyHtml}
       <h2 class="article-related-heading">More honest comparisons</h2>
       <div class="blog-grid">
         ${otherComparisons
-          .map(
-            (c) => `<a href="/compare/${c.slug}" class="blog-card">
+      .map(
+        (c) => `<a href="/compare/${c.slug}" class="blog-card">
           <div class="blog-cover-frame">
             <img src="/Assets/compare/${c.slug}.webp" alt="${esc(c.coverAlt)}" loading="lazy" />
           </div>
@@ -1237,8 +1269,8 @@ ${comp.bodyHtml}
             <span class="blog-read-more">Compare side by side →</span>
           </div>
         </a>`,
-          )
-          .join("\n")}
+      )
+      .join("\n")}
       </div>
     </section>
   </article>
@@ -1331,8 +1363,8 @@ ${nav}
   <main class="blog-index-wrap">
     <div class="blog-grid">
       ${comparisons
-        .map(
-          (c) => `<a href="/compare/${c.slug}" class="blog-card">
+      .map(
+        (c) => `<a href="/compare/${c.slug}" class="blog-card">
         <div class="blog-cover-frame">
           <img src="/Assets/compare/${c.slug}.webp" alt="${esc(c.coverAlt)}" width="1200" height="630" />
         </div>
@@ -1343,16 +1375,15 @@ ${nav}
           </div>
           <h2 class="blog-card-title">${esc(c.title)}</h2>
           <p class="blog-card-excerpt">${esc(c.subtitle)}</p>
-          <span class="blog-read-more">Read honest comparison →</span>
+          <span class="blog-read-more">Read comparison →</span>
         </div>
       </a>`,
-        )
-        .join("\n")}
+      )
+      .join("\n")}
     </div>
 
-    ${
-      roundups.length
-        ? `<h2 class="compare-hub-section-title">Multi-app roundups &amp; alternatives</h2>
+    ${roundups.length
+      ? `<h2 class="compare-hub-section-title">Multi-app roundups &amp; alternatives</h2>
     <div class="blog-grid">
       ${roundups
         .map(
@@ -1373,7 +1404,7 @@ ${nav}
         )
         .join("\n")}
     </div>`
-        : ""
+      : ""
     }
   </main>
 
@@ -1407,14 +1438,14 @@ function buildSitemapXml(posts, comparisons) {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${staticPages
-  .map(
-    (u) => `  <url>
+      .map(
+        (u) => `  <url>
     <loc>${u.loc}</loc>
     <lastmod>${u.lastmod}</lastmod>
     <priority>${u.priority}</priority>
   </url>`,
-  )
-  .join("\n")}
+      )
+      .join("\n")}
 </urlset>
 `;
 }
@@ -1434,11 +1465,13 @@ for (const post of POSTS) {
   }
 }
 
-fs.writeFileSync(path.join(BLOG_DIR, "index.html"), buildBlogIndexHtml(POSTS), "utf8");
+fs.writeFileSync(path.join(BLOG_DIR, "index.html"), buildBlogIndexHtml(POSTS, COMPARISONS), "utf8");
 
 for (const comp of COMPARISONS) {
-  const svg = buildCompareCoverSvg(comp);
-  fs.writeFileSync(path.join(ASSETS_COMPARE_DIR, `${comp.slug}.svg`), svg, "utf8");
+  if (!comp.customCover) {
+    const svg = buildCompareCoverSvg(comp);
+    fs.writeFileSync(path.join(ASSETS_COMPARE_DIR, `${comp.slug}.svg`), svg, "utf8");
+  }
   const html = buildComparePageHtml(comp, COMPARISONS);
   const compDir = path.join(COMPARE_DIR, comp.slug);
   fs.mkdirSync(compDir, { recursive: true });

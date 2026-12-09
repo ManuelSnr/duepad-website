@@ -4,6 +4,7 @@ export const COMPARE_TAGLINE =
 export const COMPARISONS = [
   {
     slug: "splitwise",
+    customCover: true,
     competitor: "Splitwise",
     title: "Duepad vs. Splitwise",
     seoTitle: "Duepad vs Splitwise (2026): Honest Comparison for Recurring Bills & Trips | Duepad",
@@ -125,6 +126,7 @@ export const COMPARISONS = [
   },
   {
     slug: "whatsapp",
+    customCover: true,
     competitor: "WhatsApp Groups",
     title: "Duepad vs. WhatsApp Group Chats",
     seoTitle: "Duepad vs WhatsApp Groups for Shared Subscriptions (Honest Comparison) | Duepad",
@@ -238,6 +240,7 @@ export const COMPARISONS = [
   },
   {
     slug: "google-sheets",
+    customCover: true,
     competitor: "Google Sheets",
     title: "Duepad vs. Google Sheets",
     seoTitle: "Duepad vs Google Sheets for Tracking Shared Subscriptions | Duepad",
