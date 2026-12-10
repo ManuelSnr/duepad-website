@@ -22,6 +22,7 @@ Duepad automates pre-renewal "Still in?" check-ins, recalculates per-person spli
 
 - [Duepad vs. Splitwise](https://duepad.com/compare/splitwise): Honest breakdown of when Splitwise wins (trips, multi-payer restaurant/roommate IOUs) vs. when Duepad wins (pre-renewal check-ins, Paystack Naira & USD-to-NGN subscription collection).
 - [Duepad vs. Subify](https://duepad.com/compare/subify): Private shared subscription management for existing Nigerian groups (100% of shares to organizer, Paystack, ₦150 Duepad fee cap) vs. Subify's public subscription marketplace (slot discovery & hosting with 20% host commission).
+- [Duepad vs. Subby](https://duepad.com/compare/subby): Private shared subscription management (pre-renewal check-ins, dynamic splits, USD-to-NGN FX lock, Paystack) vs. Subby's broader consumer bill/utility wallet and recurring business billing infrastructure.
 - [Duepad vs. Spliiit](https://duepad.com/compare/spliiit): Private shared subscription manager for real households, friends, and teams vs. public European co-subscription marketplace for strangers.
 - [Duepad vs. SubTracker](https://duepad.com/compare/subtracker): Automated pre-renewal check-ins, split recalculation, and Paystack payment collection vs. privacy-first personal and household subscription tracking.
 - [Duepad vs. WhatsApp Group Chats](https://duepad.com/compare/whatsapp): When a 2-person chat is enough vs. when 4–6 member recurring plans need automated check-ins and encrypted access notes.

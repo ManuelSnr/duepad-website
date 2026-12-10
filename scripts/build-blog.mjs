@@ -64,7 +64,7 @@ function esc(str = "") {
 }
 
 function compareCoverSrc(slug) {
-  for (const ext of ["webp", "jpg", "png"]) {
+  for (const ext of ["webp", "jpg", "png", "svg"]) {
     if (fs.existsSync(path.join(ASSETS_COMPARE_DIR, `${slug}.${ext}`))) {
       return `/Assets/compare/${slug}.${ext}`;
     }
@@ -594,6 +594,7 @@ function navAndModalsHtml(activeSection = "blog") {
           <ul class="footer-links">
             <li><a href="/compare/splitwise">Duepad vs. Splitwise</a></li>
             <li><a href="/compare/subify">Duepad vs. Subify</a></li>
+            <li><a href="/compare/subby">Duepad vs. Subby</a></li>
             <li><a href="/compare/spliiit">Duepad vs. Spliiit</a></li>
             <li><a href="/compare/subtracker">Duepad vs. SubTracker</a></li>
             <li><a href="/compare/whatsapp">Duepad vs. WhatsApp</a></li>
@@ -650,7 +651,7 @@ function navAndModalsHtml(activeSection = "blog") {
 }
 
 function buildShareButtonsHtml(post, canonical, compact = false) {
-  const shareText = `${ post.title } (${ canonical })`;
+  const shareText = `${post.title} (${canonical})`;
   const waHref = `https://wa.me/?text=${encodeURIComponent(shareText)}`;
   const xHref = `https://x.com/intent/tweet?text=${encodeURIComponent(post.title)}&url=${encodeURIComponent(canonical)}`;
 
@@ -1335,7 +1336,7 @@ ${comp.bodyHtml}
     </section>
 
     <section class="article-related">
-      <h2 class="article-related-heading">More honest comparisons</h2>
+      <h2 class="article-related-heading">Compare others</h2>
       <div class="blog-grid">
         ${otherComparisons
       .map(
@@ -1405,7 +1406,7 @@ function buildCompareHubHtml(comparisons, posts) {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Compare Duepad · Expense Splitting vs. Subscription Management</title>
-  <meta name="description" content="Honest comparisons of Duepad vs. Subify, Splitwise, Spliiit, SubTracker, WhatsApp, and Google Sheets for shared subscription management." />
+  <meta name="description" content="Honest comparisons of Duepad vs. Subify, Subby, Splitwise, Spliiit, SubTracker, WhatsApp, and Google Sheets for shared subscription management." />
   <link rel="canonical" href="${canonical}" />
 
   <meta property="og:type" content="website" />

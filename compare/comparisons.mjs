@@ -355,7 +355,7 @@ export const COMPARISONS = [
     title: "Duepad vs. Spliiit",
     seoTitle: "Duepad vs Spliiit (2026): Private Manager vs. Co-Subscription Marketplace | Duepad",
     subtitle:
-      "Spliiit is a popular European marketplace for filling empty family-plan slots with strangers. Duepad is a private shared subscription manager built for real households, friends, and teams—especially in Nigeria.",
+      "Spliiit is a popular European marketplace for filling empty family-plan slots with strangers. Duepad is a private shared subscription manager built for real households, friends, and teams, especially in Nigeria.",
     metaDescription:
       "Compare Duepad vs Spliiit for shared subscriptions. See when Spliiit's public marketplace wins vs. when Duepad's private check-ins and Paystack Naira splits fit better.",
     keywords: [
@@ -431,7 +431,7 @@ export const COMPARISONS = [
         People searching for a <a href="/">shared subscription manager</a> usually land on two very different categories of software: <strong>public co-subscription marketplaces</strong> like Spliiit and Together Price, or <strong>private group managers</strong> like Duepad.
       </p>
       <p>
-        Spliiit is built first and foremost as a matchmaking marketplace in Europe. If you have a French or UK family plan with three empty slots and nobody in your circle wants them, Spliiit lets strangers discover your listing, pay by card in euros, and claim a seat. That is genuinely useful if you are trying to monetize unused seats with people you don't know—and Duepad does not offer a public marketplace at all.
+        Spliiit is built first and foremost as a matchmaking marketplace in Europe. If you have a French or UK family plan with three empty slots and nobody in your circle wants them, Spliiit lets strangers discover your listing, pay by card in euros, and claim a seat. That is genuinely useful if you are trying to monetize unused seats with people you don't know, and Duepad does not offer a public marketplace at all.
       </p>
 
       <h2>Why private groups run into friction on public marketplaces</h2>
@@ -565,7 +565,7 @@ export const COMPARISONS = [
           <strong>Reminders without replies still leave you guessing:</strong> Knowing that Netflix renews in 5 days doesn't tell you whether Tunde and Lara are still in for next month. You still have to ask in WhatsApp.
         </li>
         <li>
-          <strong>A dashboard doesn't move money:</strong> SubTracker is strictly read-only on payments. You still have to paste your account number, chase late transfers, and check bank alerts by hand—which is the exact loop we unpacked in <a href="/blog/the-unpaid-admin-problem">The Unpaid Admin Problem</a>.
+          <strong>A dashboard doesn't move money:</strong> SubTracker is strictly read-only on payments. You still have to paste your account number, chase late transfers, and check bank alerts by hand, which is the exact loop we unpacked in <a href="/blog/the-unpaid-admin-problem">The Unpaid Admin Problem</a>.
         </li>
         <li>
           <strong>Dollar-billed tracker fees add up for small groups:</strong> SubTracker's shared Family tier starts at $9.90/month (~₦15,000+/month), which can cost more than the Naira subscriptions your group is trying to split. Duepad lets admins manage up to 3 active shared subscriptions completely free, with Duepad Pro at ₦2,500/month for unlimited workspaces.
@@ -574,7 +574,7 @@ export const COMPARISONS = [
 
       <h2>Can they complement each other?</h2>
       <p>
-        Yes. Use <strong>SubTracker</strong> if you want a personal, no-bank-login ledger of every solo bill in your life (gym, domain renewals, phone plan, insurance). Use <a href="/">Duepad</a> for the subscriptions you share with other people—so check-ins, dynamic split recalculation, USD-to-NGN FX locking, and Paystack settlement happen automatically before your card gets charged.
+        Yes. Use <strong>SubTracker</strong> if you want a personal, no-bank-login ledger of every solo bill in your life (gym, domain renewals, phone plan, insurance). Use <a href="/">Duepad</a> for the subscriptions you share with other people, so check-ins, dynamic split recalculation, USD-to-NGN FX locking, and Paystack settlement happen automatically before your card gets charged.
       </p>
     `,
     faqs: [
@@ -588,7 +588,7 @@ export const COMPARISONS = [
       },
       {
         q: "Which tool is better if I only want to track my own personal subscriptions?",
-        a: "SubTracker is better for solo subscription tracking—it offers unlimited free personal tracking, 180+ pre-loaded service templates, and calendar sync. Duepad is purpose-built for subscriptions shared across a group.",
+        a: "SubTracker is better for solo subscription tracking. It offers unlimited free personal tracking, 180+ pre-loaded service templates, and calendar sync, while Duepad is purpose-built for subscriptions shared across a group.",
       },
     ],
   },
@@ -623,7 +623,7 @@ export const COMPARISONS = [
     ],
     duepadWinsTitle: "Choose Duepad when...",
     duepadWins: [
-      "You already share subscriptions with friends, family, or teammates and want a private shared subscription manager—not a public marketplace.",
+      "You already share subscriptions with friends, family, or teammates and want a private shared subscription manager, not a public marketplace.",
       "You want to keep 100% of every contribution (no 20% host commission) with Paystack settlement straight to your Nigerian bank account.",
       "You want pre-renewal 'Still in?' check-ins, automatic split recalculation on opt-outs, locked USD-to-NGN FX rates, and encrypted access notes.",
     ],
@@ -677,7 +677,7 @@ export const COMPARISONS = [
     bodyHtml: `
       <h2>The short answer: same goal, different problems</h2>
       <p>
-        <strong>Subify</strong> is a Nigerian subscription-sharing marketplace built to help people discover open groups and help hosts fill unused seats. <strong>Duepad</strong> is a private <a href="/">shared subscription manager</a> built for organizers who already have a group—family, friends, or a small team—and want to confirm who is still in, calculate fair splits, and collect shares via Paystack before renewal day.
+        <strong>Subify</strong> is a Nigerian subscription-sharing marketplace built to help people discover open groups and help hosts fill unused seats. <strong>Duepad</strong> is a private <a href="/">shared subscription manager</a> built for organizers who already have a group (family, friends, or a small team) and want to confirm who is still in, calculate fair splits, and collect shares via Paystack before renewal day.
       </p>
       <p>
         If your biggest problem is <em>finding</em> people to split a plan with, Subify is built for discovery. If you already have a group and are tired of chasing transfers in WhatsApp every month, Duepad is built specifically for that recurring responsibility.
@@ -688,17 +688,17 @@ export const COMPARISONS = [
         Because the two platforms solve different jobs, their fee models work very differently. On Duepad, admins manage up to 3 active shared subscriptions free (or unlimited on <a href="/#pricing">Duepad Pro</a> at ₦2,500/month) and receive <strong>100% of every member's share</strong>. Contributors pay a transparent checkout fee combining Paystack's standard local fee with Duepad's fee <strong>capped at ₦150</strong> (reducible with fee credits).
       </p>
       <p>
-        Subify advertises a <strong>20% platform fee on host earnings</strong>—which makes sense when you are paying a marketplace to find strangers and keep empty seats occupied, but becomes expensive fast if you are only splitting with friends you already know.
+        Subify advertises a <strong>20% platform fee on host earnings</strong>, which makes sense when you are paying a marketplace to find strangers and keep empty seats occupied, but becomes expensive fast if you are only splitting with friends you already know.
       </p>
       <p>
         Take a real example: <strong>three members contributing ₦3,500 each (₦10,500 total)</strong> toward an eligible shared subscription:
       </p>
       <ul>
         <li><strong>On Duepad:</strong> The organizer receives the full <strong>₦10,500</strong> straight to their Nigerian bank account via Paystack (members pay checkout fees separately, with Duepad's cut capped at ₦150).</li>
-        <li><strong>On Subify:</strong> After the advertised 20% marketplace commission, host receipts come to <strong>₦8,400</strong>—a <strong>₦2,100 difference</strong> on every single billing cycle.</li>
+        <li><strong>On Subify:</strong> After the advertised 20% marketplace commission, host receipts come to <strong>₦8,400</strong> (a <strong>₦2,100 difference</strong> on every single billing cycle).</li>
       </ul>
       <p>
-        That gap isn't a flaw in Subify—it's the cost of marketplace discovery. The takeaway is simply about fit: don't pay a 20% discovery commission to collect money from people who are already in your contacts.
+        That gap isn't a flaw in Subify; it's the cost of marketplace discovery. The takeaway is simply about fit: don't pay a 20% discovery commission to collect money from people who are already in your contacts.
       </p>
 
       <h2>How renewals work when someone drops out</h2>
@@ -712,7 +712,7 @@ export const COMPARISONS = [
         <li><strong>Pre-renewal check-in:</strong> Everyone receives a 1-tap "Still in?" email before billing day.</li>
         <li><strong>Automatic recalculation:</strong> Suppose four friends split an eligible ₦12,000 plan (₦3,000 each). If one person opts out before collection opens, Duepad recalculates the remaining three shares to <strong>₦4,000 each</strong> automatically.</li>
         <li><strong>Locked cycle shares:</strong> Once collection opens, confirmed shares and <a href="/blog/split-usd-subscriptions-in-naira">USD-to-NGN cycle FX rates</a> stay locked so late changes don't scramble everyone else's payment.</li>
-        <li><strong>Collect or record manually:</strong> Members pay in seconds via Paystack—or you can log off-platform transfers manually—and then you renew with the provider as usual.</li>
+        <li><strong>Collect or record manually:</strong> Members pay in seconds via Paystack (or you can log off-platform transfers manually), and then you renew with the provider as usual.</li>
       </ol>
 
       <h2>Payments, privacy &amp; provider sharing rules</h2>
@@ -728,7 +728,7 @@ export const COMPARISONS = [
         Duepad and Subify aren't direct one-to-one replacements. Use <strong>Subify</strong> when you want a public marketplace to join an open pool or fill empty seats with new people. Use <a href="/">Duepad</a> when you already have a household, friend circle, or team and want automated check-ins, fair splits, USD-to-NGN FX protection, and 100% of every share settled cleanly before renewal. Want to compare more tools? Read our <a href="/blog/best-apps-for-shared-subscriptions">7 best apps for managing shared subscriptions</a>.
       </p>
       <p style="font-size: 13px; color: var(--muted2); margin-top: 2rem;">
-        <em>Editorial note: Published by Duepad using publicly available product information and FAQs from Duepad and <a href="https://usesubify.com/" target="_blank" rel="noopener noreferrer nofollow">Subify</a> reviewed on December 10, 2026. Pricing and features may change—check each provider's website for current terms.</em>
+        <em>Pricing and features reflect publicly available information as of December 2026 and may change.</em>
       </p>
     `,
     faqs: [
@@ -754,7 +754,210 @@ export const COMPARISONS = [
       },
       {
         q: "Which platform is better for USD-billed subscriptions in Nigeria?",
-        a: "Duepad is built specifically for USD-to-NGN shared subscriptions like ChatGPT Team, Claude Team, and Canva Teams—locking a buffered cycle exchange rate before anyone pays so the organizer doesn't lose money to card FX spreads.",
+        a: "Duepad is built specifically for USD-to-NGN shared subscriptions like ChatGPT Team, Claude Team, and Canva Teams, locking a buffered cycle exchange rate before anyone pays so the organizer doesn't lose money to card FX spreads.",
+      },
+    ],
+  },
+  {
+    slug: "subby",
+    customCover: true,
+    competitor: "Subby",
+    title: "Duepad vs. Subby",
+    seoTitle: "Duepad vs Subby (2026): Shared Subscription Manager vs. Recurring Payments | Duepad",
+    subtitle:
+      "Subby is a broader recurring payments platform for personal bills, utilities, and business customer billing in Nigeria. Duepad is built strictly for the people, check-ins, and fair splits behind shared subscriptions.",
+    metaDescription:
+      "Honest comparison of Duepad vs Subby in Nigeria. Compare private shared subscription management (check-ins, fair splits, Paystack) vs Subby's bills wallet & business billing.",
+    keywords: [
+      "Duepad vs Subby",
+      "Subby alternative Nigeria",
+      "shared subscription management Nigeria",
+      "shared subscription manager",
+      "Subby vs Duepad pricing",
+    ],
+    publishedIso: "2026-12-10",
+    updatedIso: "2026-12-10",
+    displayDate: "10 Dec 2026",
+    readTime: "6 min read",
+    coverAlt:
+      "Side-by-side comparison showing Duepad for private shared subscription management versus Subby for broader recurring bills, utilities, and business billing in Nigeria",
+    competitorWinsTitle: "Choose Subby when...",
+    competitorWins: [
+      "You want an all-in-one consumer mobile app (iOS/Android) with a digital wallet for utilities, airtime, data, and general household bills.",
+      "You want to discover available shared plans inside a consumer app rather than bringing your own group.",
+      "You run a business collecting recurring revenue from customers and need automated mandates, payment retries, and a developer billing API.",
+    ],
+    duepadWinsTitle: "Choose Duepad when...",
+    duepadWins: [
+      "You already share subscriptions with friends, family, or an eligible team and want a dedicated private shared subscription manager.",
+      "You want automated pre-renewal 'Still in?' check-ins that recalculate shares cleanly when someone opts out before billing day.",
+      "You want locked USD-to-NGN cycle FX rates, Paystack settlement (100% of shares to the organizer, Duepad fee capped at ₦150), and encrypted access notes.",
+    ],
+    tableRows: [
+      {
+        feature: "Primary focus",
+        duepad: "Private shared subscription management for existing groups",
+        other: "Broader recurring payments, utility bills & business billing",
+      },
+      {
+        feature: "Pre-renewal 'Still in?' check-ins",
+        duepad: "Automated magic-link check-in before every billing cycle",
+        other: "Bill & payment reminders (consumer & business)",
+      },
+      {
+        feature: "Dynamic fair splits & cycle lock",
+        duepad: "Recalculates shares on opt-out, then locks shares once collection opens",
+        other: "Shared bill splitting for rent, internet & utilities",
+      },
+      {
+        feature: "USD-to-NGN cycle FX pricing",
+        duepad: "Built-in (locks live FX rate + card buffer per renewal cycle)",
+        other: "Naira-focused bill & subscription payments",
+      },
+      {
+        feature: "Encrypted workspace access notes",
+        duepad: "AES-256-GCM encrypted notes for confirmed members only",
+        other: "Focused on payments & billing rather than access notes",
+      },
+      {
+        feature: "Payment collection & manual tracking",
+        duepad: "Paystack bank transfer/card (Duepad fee capped at ₦150) + manual tracking",
+        other: "Consumer wallet, bill payments & business recurring mandates",
+      },
+      {
+        feature: "Utility bills, airtime & digital wallet",
+        duepad: "No (focused strictly on shared subscriptions)",
+        other: "Yes (utilities, airtime, data & consumer wallet)",
+      },
+      {
+        feature: "Subscription discovery",
+        duepad: "No (invite-only for people you already know)",
+        other: "Yes (discover shared plans)",
+      },
+      {
+        feature: "Business billing API & payment retries",
+        duepad: "No (built for groups & teams, not merchant billing)",
+        other: "Yes (Subby Business mandates, retries & developer API)",
+      },
+      {
+        feature: "Platform & pricing",
+        duepad: "Web app: Free (up to 3 managed plans) or Pro ₦2,500/mo",
+        other: "iOS/Android consumer app + Business plans from ₦5,000/mo",
+      },
+    ],
+    bodyHtml: `
+      <h2>The short answer: two platforms, different priorities</h2>
+      <p>
+        <strong>Subby</strong> is a broad recurring payments platform in Nigeria serving both consumers (bill tracking, household expense splits, airtime/data/utilities, and a digital wallet) and businesses (recurring customer mandates, payment retries, and a developer API). <strong>Duepad</strong> is a focused <a href="/">shared subscription manager</a> built strictly around one job: coordinating the people, pre-renewal check-ins, fair splits, and Paystack collections behind shared subscriptions you already run with friends, family, or a small team.
+      </p>
+      <p>
+        If you want a mobile wallet for utilities or recurring billing infrastructure for customers, Subby is worth exploring. If you are the person stuck asking <em>"who's still in?"</em> and chasing monthly shares before Spotify, Netflix, Canva, or ChatGPT hits your card, Duepad is purpose-built for that workflow.
+      </p>
+
+      <h2>Sharing a collective expense vs. collecting recurring revenue</h2>
+      <p>
+        Recurring payments look similar on the surface, but sharing a subscription with friends works very differently from billing customers:
+      </p>
+      <ul>
+        <li><strong>When a business customer cancels (Subby Business):</strong> The business loses one customer's revenue, while every other customer's price stays the same.</li>
+        <li><strong>When a friend drops out of a shared subscription (Duepad):</strong> Everyone else's per-person share changes, and the organizer's card is still about to be charged the full plan price unless the group aligns beforehand.</li>
+      </ul>
+      <p>
+        That collective dependency is why Duepad centers its workflow on pre-renewal participation check-ins, automatic split recalculation, and locked cycle totals before anyone pays.
+      </p>
+
+      <h2>How renewals work when someone opts out</h2>
+      <p>
+        Knowing the next billing date is only half the battle. Here is how Duepad handles a renewal cycle end-to-end:
+      </p>
+      <ol>
+        <li><strong>Create &amp; invite:</strong> Add the plan cost (NGN or USD), renewal date, and invite your real group into a private workspace.</li>
+        <li><strong>Confirm who is still in:</strong> Before renewal, everyone taps <em>Still in</em> or <em>Opt out</em> from a magic link.</li>
+        <li><strong>Recalculate &amp; lock fair shares:</strong> Suppose four friends split an eligible <strong>₦12,000</strong> plan (<strong>₦3,000 each</strong>). If one person opts out before collection opens, Duepad automatically updates the remaining three shares to <strong>₦4,000 each</strong>, then locks the cycle so late joiners or mid-week FX swings don't scramble active payments.</li>
+        <li><strong>Collect via Paystack or log manually:</strong> Confirmed members pay via Paystack (100% of every share settles to the organizer's bank account, with Duepad's checkout fee capped at ₦150), or you can record external transfers manually, then renew with the provider as usual.</li>
+      </ol>
+
+      <h2>Pricing: Duepad vs. Subby</h2>
+      <p>
+        On Duepad, organizers manage up to <strong>3 active shared subscriptions free</strong> (and join unlimited groups) with zero monthly fee, or upgrade to <a href="/#pricing">Duepad Pro</a> at <strong>₦2,500/month</strong> for unlimited workspaces, Early-bird fee credits, custom nudges, PDF summaries, and CSV exports. For dollar-billed tools, Duepad also includes <a href="/blog/split-usd-subscriptions-in-naira">USD-to-NGN cycle FX locking</a> at no extra subscription cost.
+      </p>
+      <p>
+        Subby publishes recurring billing tiers for businesses based on collection volume, communication nudges, and API usage:
+      </p>
+      <div class="article-table-wrap">
+        <table class="article-table">
+          <thead>
+            <tr>
+              <th>Subby Business Plan</th>
+              <th>Monthly Price</th>
+              <th>Included Nudges</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Starter</strong></td>
+              <td>₦5,000 / month</td>
+              <td>50 nudges</td>
+            </tr>
+            <tr>
+              <td><strong>Growth</strong></td>
+              <td>₦50,000 / month</td>
+              <td>300 nudges</td>
+            </tr>
+            <tr>
+              <td><strong>Scale</strong></td>
+              <td>₦200,000 / month</td>
+              <td>500 nudges</td>
+            </tr>
+            <tr>
+              <td><strong>Enterprise</strong></td>
+              <td>Custom</td>
+              <td>Subject to terms</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        <strong>Fair pricing context:</strong> Duepad Pro (₦2,500/mo) and Subby Starter (₦5,000/mo) serve different audiences. Subby's published tiers above are merchant billing plans rather than consumer app pricing, so choose based on whether you are running a private subscription group or billing recurring customers.
+      </p>
+
+      <h2>Compliance &amp; provider sharing rules</h2>
+      <p>
+        Neither Duepad nor Subby overrides any subscription provider's household restrictions, team seat licensing, or account-sharing terms. Always share plans strictly with eligible household or team members under the provider's rules.
+      </p>
+
+      <h2>The honest verdict</h2>
+      <p>
+        Choose <strong>Subby</strong> if you want a broader Nigerian recurring-payments app for utilities, airtime, consumer wallets, or automated customer billing with developer APIs. Choose <a href="/">Duepad</a> if you want a focused, private shared subscription manager that automates pre-renewal check-ins, recalculates opt-outs, locks USD-to-NGN splits, and settles 100% of every share via Paystack without group-chat chasing. Comparing other Nigerian tools too? See <a href="/compare/subify">Duepad vs. Subify</a> or our roundup of the <a href="/blog/best-apps-for-shared-subscriptions">7 best apps for managing shared subscriptions</a>.
+      </p>
+      <p style="font-size: 13px; color: var(--muted2); margin-top: 2rem;">
+        <em>Pricing and features reflect publicly available information as of December 2026 and may change.</em>
+      </p>
+    `,
+    faqs: [
+      {
+        q: "Is Duepad a Subby alternative in Nigeria?",
+        a: "Yes, for organizers managing shared subscriptions with friends, family, or teams. Duepad does not replace Subby's consumer utility/airtime wallet or its business recurring-billing API and mandates.",
+      },
+      {
+        q: "Can Subby split bills between friends?",
+        a: "Yes. Subby supports consumer shared bill management for household expenses like rent, internet, and service charges alongside personal bill tracking and utilities.",
+      },
+      {
+        q: "What makes Duepad different from Subby for shared subscriptions?",
+        a: "Duepad is built strictly around group renewal dynamics: automated pre-renewal 'Still in?' check-ins, automatic split recalculation when someone opts out, locked USD-to-NGN cycle FX rates, AES-256-GCM encrypted access notes, and Paystack collection with Duepad's fee capped at ₦150.",
+      },
+      {
+        q: "Is Duepad cheaper than Subby?",
+        a: "Duepad offers a Free plan (up to 3 active managed subscriptions) and Duepad Pro at ₦2,500/month. Subby's published business billing plans start at ₦5,000/month, though those serve merchant customer billing rather than consumer app pricing.",
+      },
+      {
+        q: "Can I use Duepad without collecting payments online?",
+        a: "Yes. Alongside built-in Paystack checkout, Duepad supports manual tracking so organizers can log external bank transfers while keeping check-ins and cycle records in sync.",
+      },
+      {
+        q: "Can businesses use Duepad or should they use Subby Business?",
+        a: "Small teams splitting internal SaaS tools (like Canva Teams, ChatGPT Team, or Claude Team) fit Duepad well. Businesses that need to bill recurring external customers with automated mandates, payment retries, and a developer API should look at Subby Business.",
       },
     ],
   },
