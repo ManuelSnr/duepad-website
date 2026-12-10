@@ -644,12 +644,12 @@ function navAndModalsHtml(activeSection = "blog") {
     </div>
   </div>
 
-  <script src="/script.js?v=29"></script>`,
+  < script src = "/script.js?v=30" ></script > `,
   };
 }
 
 function buildShareButtonsHtml(post, canonical, compact = false) {
-  const shareText = `${post.title} (${canonical})`;
+  const shareText = `${ post.title } (${ canonical })`;
   const waHref = `https://wa.me/?text=${encodeURIComponent(shareText)}`;
   const xHref = `https://x.com/intent/tweet?text=${encodeURIComponent(post.title)}&url=${encodeURIComponent(canonical)}`;
 

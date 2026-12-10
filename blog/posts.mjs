@@ -696,7 +696,7 @@ export const POSTS = [
           <strong>Individual privacy:</strong> Prefer official multi-seat plans where each person signs in with their own email address rather than sharing one personal login.
         </li>
         <li>
-          <strong>Processing and FX costs:</strong> When collecting contributions online, factor in payment processing fees (for example, 3% under ₦2,500 or ₦100 + 3% from ₦2,500+ on standard checkouts, with lower rates on <a href="/#pricing">Duepad Pro</a>) and USD card FX buffers if the plan bills in dollars.
+          <strong>Processing and FX costs:</strong> When collecting contributions online, factor in payment processing fees (for example, 3% under ₦2,500 or ₦100 + 3% from ₦2,500+ on standard checkouts with Duepad's fee capped at ₦200, and lower rates on <a href="/#pricing">Duepad Pro</a>) and USD card FX buffers if the plan bills in dollars.
         </li>
       </ul>
 

@@ -478,8 +478,13 @@ if (calcMembersInput) {
   const calcCurrBtns = document.querySelectorAll('.calc-curr-btn');
 
   // Matches Duepad's ngn-contribution-v1 quote & default USD/NGN FX settings
+  // Paystack local fee (1.5%, + ₦100 from ₦2,500+, capped at ₦2,000) + Duepad fee (1.5%, capped at ₦200)
   const FLAT_FEE_THRESHOLD_KOBO = 250000; // ₦2,500
   const FLAT_FEE_KOBO = 10000;            // ₦100
+  const PAYSTACK_BPS = 150;               // 1.5%
+  const PAYSTACK_CAP_KOBO = 200000;       // ₦2,000
+  const DUEPAD_BPS = 150;                 // 1.5%
+  const DUEPAD_CAP_KOBO = 20000;          // ₦200 cap on Duepad's fee
   const USD_NGN_BASE = 1400;
   const USD_NGN_MARKUP = 1.15;            // 15% card FX buffer
   const EFFECTIVE_USD_RATE = USD_NGN_BASE * USD_NGN_MARKUP;
@@ -575,9 +580,16 @@ if (calcMembersInput) {
 
   function quoteShareKobo(shareKobo) {
     const micro = shareKobo < FLAT_FEE_THRESHOLD_KOBO;
-    const bps = 300;
-    const pctFee = Math.floor((shareKobo * bps + 5000) / 10000);
-    const feeKobo = pctFee + (micro ? 0 : FLAT_FEE_KOBO);
+    const paystackPct = Math.floor((shareKobo * PAYSTACK_BPS + 5000) / 10000);
+    const paystackFee = Math.min(
+      PAYSTACK_CAP_KOBO,
+      paystackPct + (micro ? 0 : FLAT_FEE_KOBO)
+    );
+    const duepadFee = Math.min(
+      DUEPAD_CAP_KOBO,
+      Math.floor((shareKobo * DUEPAD_BPS + 5000) / 10000)
+    );
+    const feeKobo = paystackFee + duepadFee;
     return {
       shareKobo,
       feeKobo,
@@ -682,7 +694,7 @@ if (calcMembersInput) {
     calcSubSummary.innerHTML =
       `That’s <strong>${formatShortNgn(yearlyCollectedNaira)}</strong> saved per year vs paying alone.`;
     calcFootnote.innerHTML =
-      'Est. based on a 3% processing fee under ₦2,500 · ₦100 + 3% from ₦2,500+';
+    'Est. based on 3% under ₦2,500 · ₦100 + 3% from ₦2,500+ (Duepad fee capped at ₦200)';
   }
 
   calcMembersInput.addEventListener('input', () => {
