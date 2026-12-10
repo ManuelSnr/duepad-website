@@ -206,6 +206,10 @@ export const COMPARISONS = [
       </p>
 
       <h2>Where chat threads quietly fail recurring groups</h2>
+      <figure class="article-figure">
+        <img src="/Assets/compare/whatsapp-diagram.jpg" alt="Visual comparison showing Duepad's live member check-in checklist on the left versus repeated manual payment follow-up bubbles in a WhatsApp group chat on the right" width="1200" height="675" loading="lazy" />
+        <figcaption>Duepad tracks confirmed shares and payments automatically in one view instead of burying monthly follow-ups inside a noisy group chat.</figcaption>
+      </figure>
       <ul>
         <li>
           <strong>Account numbers scroll out of sight:</strong> Twenty messages about football bury your bank details before half the group opens the app.
@@ -312,6 +316,10 @@ export const COMPARISONS = [
     ],
     bodyHtml: `
       <h2>A spreadsheet knows the math. It just can't do the follow-up.</h2>
+      <figure class="article-figure">
+        <img src="/Assets/compare/google-sheets-diagram.jpg" alt="Visual comparison showing Duepad's automated renewal reminders, payment collection, and renewal management on the left versus a manual Google Sheets spreadsheet grid on the right" width="1200" height="675" loading="lazy" />
+        <figcaption>Duepad runs the active renewal loop (reminders, Paystack collection, and cycle updates), while spreadsheets stay passive until you update them manually.</figcaption>
+      </figure>
       <p>
         Almost every organized subscription admin starts with a Google Sheet or Notion table: members down Column A, months across Row 1, green cells for paid, yellow cells for pending. If you love spreadsheets for full-picture personal finance, nothing beats them.
       </p>
