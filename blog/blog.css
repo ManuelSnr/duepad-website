@@ -665,7 +665,6 @@
   height: auto;
   border-radius: 14px;
   border: 1px solid var(--border);
-  box-shadow: 0 12px 32px rgba(26, 25, 22, 0.08);
 }
 
 .article-figure figcaption {

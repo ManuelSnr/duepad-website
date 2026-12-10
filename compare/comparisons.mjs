@@ -867,6 +867,10 @@ export const COMPARISONS = [
       </p>
 
       <h2>Sharing a collective expense vs. collecting recurring revenue</h2>
+      <figure class="article-figure">
+        <img src="/Assets/compare/subby-diagram.jpg" alt="Visual comparison showing Duepad's automatic group split recalculation (4 members at ₦3,000 adjusting to 3 members at ₦4,000 when someone opts out) versus Subby's broader utilities, digital wallet, and business billing API stack" width="1200" height="675" loading="lazy" />
+        <figcaption>Duepad is built around collective group splits that adjust when members opt out, while Subby covers utilities, wallets, and merchant billing APIs.</figcaption>
+      </figure>
       <p>
         Recurring payments look similar on the surface, but sharing a subscription with friends works very differently from billing customers:
       </p>
