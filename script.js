@@ -192,6 +192,111 @@ if (heroPreview) {
   previewObserver.observe(heroPreview);
 }
 
+// Problem section chat conversation animation (play once on scroll)
+const chatMock = document.querySelector('#problem .chat-mock');
+if (chatMock) {
+  const reduceMotion = window.matchMedia &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const bubbles = Array.from(chatMock.querySelectorAll('.bubble'));
+  const chatLabel = chatMock.querySelector('.chat-label');
+
+  if (!reduceMotion && bubbles.length > 0) {
+    const labelText = chatLabel ? chatLabel.textContent.trim() : '';
+    if (chatLabel && labelText) {
+      chatLabel.style.minHeight = `${chatLabel.offsetHeight}px`;
+      chatLabel.setAttribute('aria-label', labelText);
+      chatLabel.textContent = '';
+    }
+
+    chatMock.classList.add('is-armed');
+
+    const typingEl = document.createElement('div');
+    typingEl.className = 'chat-typing';
+    typingEl.setAttribute('aria-hidden', 'true');
+    typingEl.innerHTML = '<span></span><span></span><span></span>';
+    chatMock.appendChild(typingEl);
+
+    const pacing = [
+      { pause: 220, typing: 0 },   // you: Netflix renews in 3 days
+      { pause: 320, typing: 420 }, // Mike: Yeah, I'm in
+      { pause: 220, typing: 480 }, // Tunde: Me too. Can someone remind Kemi?
+      { pause: 500, typing: 0 },   // you: Kemi? You still want in?
+      { pause: 720, typing: 0 },   // you: @Kemi?? 👀
+      { pause: 480, typing: 640 }, // Mike: World Cup final derailment
+      { pause: 220, typing: 380 }, // Tunde: 2 in a row 💀
+    ];
+
+    let hasPlayed = false;
+
+    function typeChatLabel() {
+      if (!chatLabel || !labelText) {
+        typingEl.remove();
+        return;
+      }
+      chatLabel.classList.add('is-shown');
+      let count = 0;
+      const cursor = '<span class="chat-cursor"></span>';
+      chatLabel.innerHTML = cursor;
+
+      const timer = setInterval(() => {
+        count += 1;
+        if (count < labelText.length) {
+          chatLabel.innerHTML = labelText.slice(0, count) + cursor;
+        } else {
+          clearInterval(timer);
+          chatLabel.innerHTML = labelText + cursor;
+          setTimeout(() => {
+            chatLabel.textContent = labelText;
+            typingEl.remove();
+          }, 450);
+        }
+      }, 28);
+    }
+
+    function playBubble(i) {
+      if (i >= bubbles.length) {
+        setTimeout(typeChatLabel, 350);
+        return;
+      }
+
+      const bubble = bubbles[i];
+      const step = pacing[i] || { pause: 350, typing: bubble.classList.contains('me') ? 400 : 0 };
+
+      setTimeout(() => {
+        if (step.typing > 0) {
+          typingEl.style.top = `${bubble.offsetTop}px`;
+          typingEl.style.left = `${bubble.offsetLeft}px`;
+          typingEl.classList.add('is-active');
+
+          setTimeout(() => {
+            typingEl.classList.remove('is-active');
+            bubble.classList.add('is-shown');
+            playBubble(i + 1);
+          }, step.typing);
+        } else {
+          bubble.classList.add('is-shown');
+          playBubble(i + 1);
+        }
+      }, step.pause);
+    }
+
+    const chatObserver = new IntersectionObserver(
+      entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting && !hasPlayed) {
+            hasPlayed = true;
+            chatObserver.disconnect();
+            playBubble(0);
+          }
+        });
+      },
+      { threshold: 0.28 }
+    );
+
+    chatObserver.observe(chatMock);
+  }
+}
+
 // Tab logic for features section
 const tabs = document.querySelectorAll('.feature-tab');
 const panels = document.querySelectorAll('.asset-card');
