@@ -889,7 +889,7 @@ ${post.bodyHtml}
     <div class="article-share-bar">
       <div class="article-share-prompt">
         <strong>Know a group chat that needs this?</strong>
-        <span>Send it over to them..</span>
+        <span>Send it over to them.</span>
       </div>
       ${buildShareButtonsHtml(post, canonical, false)}
     </div>
