@@ -569,6 +569,10 @@ export const COMPARISONS = [
       </p>
 
       <h2>Where a tracker stops short for group organizers</h2>
+      <figure class="article-figure">
+        <img src="/Assets/compare/subtracker-diagram.jpg" alt="Visual comparison showing Duepad's group check-ins and Paystack payment collection on the left versus SubTracker's read-only renewal alert and $9.90/month Family tracking plan on the right" width="1200" height="675" loading="lazy" />
+        <figcaption>SubTracker alerts you when a renewal is coming, while Duepad handles the member check-ins and collects confirmed shares via Paystack.</figcaption>
+      </figure>
       <p>
         The moment you are the unpaid admin fronting a Spotify Family, Netflix Extra Member, Canva Teams, or Claude Team plan for friends or teammates who each have their own bank accounts, a tracker only solves half the problem:
       </p>
