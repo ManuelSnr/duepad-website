@@ -89,6 +89,10 @@ export const COMPARISONS = [
       </p>
 
       <h2>Why recurring subscriptions break inside an IOU ledger</h2>
+      <figure class="article-figure">
+        <img src="/Assets/compare/splitwise-diagram.jpg" alt="Visual comparison showing Duepad's 7-day pre-renewal check-in and upfront Paystack collection on the left versus Splitwise logging IOUs after your card is already charged on the right" width="1200" height="675" loading="lazy" />
+        <figcaption>Duepad confirms participation and collects shares before renewal day, while Splitwise logs IOUs after your card has already been charged.</figcaption>
+      </figure>
       <p>
         Subscriptions work the opposite way from a group trip. One person holds the billing card on Spotify Family, YouTube Family, Apple One, or Claude Team, and the exact same bill comes back every 30 days. Running that inside an IOU tracker creates three recurring headaches:
       </p>
