@@ -484,7 +484,7 @@ if (calcMembersInput) {
   const PAYSTACK_BPS = 150;               // 1.5%
   const PAYSTACK_CAP_KOBO = 200000;       // ₦2,000
   const DUEPAD_BPS = 150;                 // 1.5%
-  const DUEPAD_CAP_KOBO = 15000;          // ₦150 cap on Free (₦50 on Pro)
+  const DUEPAD_CAP_KOBO = 15000;          // ₦150 cap on Duepad's fee
   const USD_NGN_BASE = 1400;
   const USD_NGN_MARKUP = 1.15;            // 15% card FX buffer
   const EFFECTIVE_USD_RATE = USD_NGN_BASE * USD_NGN_MARKUP;
@@ -694,7 +694,7 @@ if (calcMembersInput) {
     calcSubSummary.innerHTML =
       `That’s <strong>${formatShortNgn(yearlyCollectedNaira)}</strong> saved per year vs paying alone.`;
     calcFootnote.innerHTML =
-      'Includes Paystack fee + Duepad fee capped at ₦150 (₦50 on Pro)';
+      'Includes Paystack fee + Duepad fee capped at ₦150';
   }
 
   calcMembersInput.addEventListener('input', () => {

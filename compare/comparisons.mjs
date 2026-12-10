@@ -421,7 +421,7 @@ export const COMPARISONS = [
       },
       {
         feature: "Platform fees",
-        duepad: "Free up to 3 workspaces for admins; Duepad checkout fee capped at ₦150 (₦50 on Pro) + Paystack fee",
+        duepad: "Free up to 3 workspaces for admins; Duepad checkout fee capped at ₦150 + Paystack fee (reducible via credits)",
         other: "Co-subscribers pay 5% + €0.99/mo; public owners pay 25% (max €1) first-month fee",
       },
     ],
@@ -466,7 +466,7 @@ export const COMPARISONS = [
       },
       {
         q: "How do Spliiit's fees compare to Duepad?",
-        a: "On Spliiit, co-subscribers pay a 5% + €0.99 monthly commission and public plan owners pay a first-month connection fee (25%, capped at €1). On Duepad, admins manage up to 3 workspaces free and receive 100% of every share, while members pay standard Paystack fees plus Duepad's fee capped at ₦150 (or ₦50 on Pro, reducible with Early-bird credits).",
+        a: "On Spliiit, co-subscribers pay a 5% + €0.99 monthly commission and public plan owners pay a first-month connection fee (25%, capped at €1). On Duepad, admins manage up to 3 workspaces free and receive 100% of every share, while members pay standard Paystack fees plus Duepad's fee capped at ₦150 (reducible with Early-bird credits on Pro).",
       },
     ],
   },

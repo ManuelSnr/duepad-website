@@ -178,7 +178,7 @@ export const POSTS = [
       </ol>
 
       <div class="article-callout">
-        <strong>Built for power organizers:</strong> Managing up to 3 active shared workspaces on Duepad is completely free, and 100% of every share settles straight to your Nigerian bank account via Paystack. If you organize 4 or more groups, <a href="/#pricing">Duepad Pro</a> unlocks unlimited workspaces, lower member processing fees, Early-bird fee credits for your fastest payers, and 1-click payment nudges.
+        <strong>Built for power organizers:</strong> Managing up to 3 active shared workspaces on Duepad is completely free, and 100% of every share settles straight to your Nigerian bank account via Paystack. If you organize 4 or more groups, <a href="/#pricing">Duepad Pro</a> unlocks unlimited workspaces, Early-bird fee credits for your fastest payers, custom reminders, and 1-click payment nudges.
       </div>
     `,
     faqs: [
@@ -696,7 +696,7 @@ export const POSTS = [
           <strong>Individual privacy:</strong> Prefer official multi-seat plans where each person signs in with their own email address rather than sharing one personal login.
         </li>
         <li>
-          <strong>Processing and FX costs:</strong> When collecting contributions online, factor in payment processing fees (standard Paystack fee plus Duepad's fee capped at ₦150, or ₦50 on <a href="/#pricing">Duepad Pro</a>) and USD card FX buffers if the plan bills in dollars.
+          <strong>Processing and FX costs:</strong> When collecting contributions online, factor in payment processing fees (standard Paystack fee plus Duepad's fee capped at ₦150, reducible with fee credits) and USD card FX buffers if the plan bills in dollars.
         </li>
       </ul>
 
