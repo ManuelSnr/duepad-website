@@ -447,6 +447,10 @@ export const COMPARISONS = [
       </p>
 
       <h2>Why private groups run into friction on public marketplaces</h2>
+      <figure class="article-figure">
+        <img src="/Assets/compare/spliiit-diagram.jpg" alt="Visual comparison showing Duepad's invite-only private group model with NGN Paystack payouts on the left versus Spliiit's public European seat marketplace with EUR SEPA payouts and 5% + €0.99 joiner fees on the right" width="1200" height="675" loading="lazy" />
+        <figcaption>Duepad is built for private invite-only groups settling in Naira via Paystack, while Spliiit is built around public European seats in EUR/GBP.</figcaption>
+      </figure>
       <p>
         If you are already splitting Spotify Family, YouTube Family, Apple One, Canva Teams, or ChatGPT Team with your siblings, roommates, or studio teammates, a public marketplace solves the wrong problem and introduces three real headaches:
       </p>
