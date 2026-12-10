@@ -28,7 +28,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/style.css?v=32" />
+  <link rel="stylesheet" href="/style.css?v=33" />
   <link rel="stylesheet" href="/blog/blog.css?v=10" />
   <link rel="icon" href="/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
@@ -38,12 +38,34 @@
   <nav id="nav">
     <a href="/" class="nav-logo"><img src="/Assets/Logo.svg" alt="Duepad logo"></a>
     <div class="nav-links">
-      <a href="/#problem">Problem</a>
       <a href="/#how">How it works</a>
       <a href="/#features">Features</a>
       <a href="/#calculator">Calculator</a>
       <a href="/#pricing">Pricing</a>
       <a href="/blog" style="color: var(--ink); font-weight: 500;">Blog</a>
+      <div class="nav-dropdown">
+        <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+          Compare
+          <svg class="nav-dropdown-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M2.5 4.5L6 8l3.5-3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="/compare/subify" class="nav-compare-item" role="menuitem">
+            <img src="/Assets/compare/subify.jpg" alt="Duepad vs. Subify" class="nav-compare-thumb" width="76" height="40" loading="lazy" />
+            <span class="nav-compare-title">Duepad vs. Subify</span>
+          </a>
+          <a href="/compare/whatsapp" class="nav-compare-item" role="menuitem">
+            <img src="/Assets/compare/whatsapp.jpg" alt="Duepad vs. WhatsApp Group Chats" class="nav-compare-thumb" width="76" height="40" loading="lazy" />
+            <span class="nav-compare-title">Duepad vs. WhatsApp Group Chats</span>
+          </a>
+          <a href="/compare/splitwise" class="nav-compare-item" role="menuitem">
+            <img src="/Assets/compare/splitwise.webp" alt="Duepad vs. Splitwise" class="nav-compare-thumb" width="76" height="40" loading="lazy" />
+            <span class="nav-compare-title">Duepad vs. Splitwise</span>
+          </a>
+          <a href="/compare" class="nav-compare-all" role="menuitem">All comparisons →</a>
+        </div>
+      </div>
     </div>
     <div class="nav-actions">
       <a href="/#waitlist" class="nav-cta" data-open-waitlist>Get early access</a>
@@ -384,7 +406,7 @@
     </div>
   </div>
 
-  <script src="/script.js?v=31"></script>
+  <script src="/script.js?v=32"></script>
 </body>
 
 </html>

@@ -4,11 +4,40 @@ const navBurger = nav ? nav.querySelector('.nav-burger') : null;
 const syncNavScroll = () => {
   if (nav) nav.classList.toggle('scrolled', window.scrollY > 40);
 };
+const closeNavDropdowns = () => {
+  if (!nav) return;
+  nav.querySelectorAll('.nav-dropdown.is-open').forEach((dd) => {
+    dd.classList.remove('is-open');
+    const trigger = dd.querySelector('.nav-dropdown-trigger');
+    if (trigger) trigger.setAttribute('aria-expanded', 'false');
+  });
+};
 const closeMobileMenu = () => {
   if (!nav) return;
   nav.classList.remove('menu-open');
   if (navBurger) navBurger.setAttribute('aria-expanded', 'false');
+  closeNavDropdowns();
 };
+if (nav) {
+  nav.querySelectorAll('.nav-dropdown').forEach((dd) => {
+    const trigger = dd.querySelector('.nav-dropdown-trigger');
+    if (!trigger) return;
+    trigger.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      const nextOpen = !dd.classList.contains('is-open');
+      closeNavDropdowns();
+      dd.classList.toggle('is-open', nextOpen);
+      trigger.setAttribute('aria-expanded', nextOpen ? 'true' : 'false');
+    });
+  });
+  document.addEventListener('click', (e) => {
+    if (!nav.contains(e.target)) closeNavDropdowns();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeNavDropdowns();
+  });
+}
 if (nav && navBurger) {
   navBurger.addEventListener('click', (e) => {
     e.stopPropagation();
