@@ -19,6 +19,36 @@ const COMPARE_DIR = path.join(ROOT, "compare");
 const ASSETS_BLOG_DIR = path.join(ROOT, "Assets", "blog");
 const ASSETS_COMPARE_DIR = path.join(ROOT, "Assets", "compare");
 const SITE_URL = "https://duepad.com";
+const BLOG_AUTHOR = {
+  name: "Emmanuel Odoemelam",
+  role: "Founder",
+  avatarPath: "/Assets/emmanuel-odoemelam.jpg",
+  imageUrl: `${SITE_URL}/Assets/emmanuel-odoemelam.jpg`,
+};
+
+function authorJsonLd() {
+  return {
+    "@type": "Person",
+    name: BLOG_AUTHOR.name,
+    jobTitle: BLOG_AUTHOR.role,
+    image: BLOG_AUTHOR.imageUrl,
+    worksFor: {
+      "@type": "Organization",
+      name: "Duepad",
+      url: SITE_URL,
+    },
+  };
+}
+
+function authorBylineHtml() {
+  return `<div class="article-author">
+          <img src="${BLOG_AUTHOR.avatarPath}" alt="${esc(BLOG_AUTHOR.name)}" class="article-author-avatar" width="38" height="38" />
+          <div class="article-author-info">
+            <span class="article-author-name">${esc(BLOG_AUTHOR.name)}</span>
+            <span class="article-author-role">${esc(BLOG_AUTHOR.role)}</span>
+          </div>
+        </div>`;
+}
 
 fs.mkdirSync(BLOG_DIR, { recursive: true });
 fs.mkdirSync(COMPARE_DIR, { recursive: true });
@@ -31,6 +61,15 @@ function esc(str = "") {
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
+}
+
+function compareCoverSrc(slug) {
+  for (const ext of ["webp", "jpg", "png"]) {
+    if (fs.existsSync(path.join(ASSETS_COMPARE_DIR, `${slug}.${ext}`))) {
+      return `/Assets/compare/${slug}.${ext}`;
+    }
+  }
+  return `/Assets/compare/${slug}.webp`;
 }
 
 const CATEGORY_THEMES = {
@@ -554,6 +593,8 @@ function navAndModalsHtml(activeSection = "blog") {
           <h3 class="footer-col-title">Compare</h3>
           <ul class="footer-links">
             <li><a href="/compare/splitwise">Duepad vs. Splitwise</a></li>
+            <li><a href="/compare/spliiit">Duepad vs. Spliiit</a></li>
+            <li><a href="/compare/subtracker">Duepad vs. SubTracker</a></li>
             <li><a href="/compare/whatsapp">Duepad vs. WhatsApp</a></li>
             <li><a href="/compare/google-sheets">Duepad vs. Google Sheets</a></li>
             <li><a href="/compare">All comparisons</a></li>
@@ -653,11 +694,7 @@ function buildArticleHtml(post, allPosts) {
         image: [ogPng],
         datePublished: post.publishedIso,
         dateModified: post.updatedIso,
-        author: {
-          "@type": "Organization",
-          name: "Duepad",
-          url: SITE_URL,
-        },
+        author: authorJsonLd(),
         publisher: {
           "@type": "Organization",
           name: "Duepad",
@@ -754,6 +791,7 @@ function buildArticleHtml(post, allPosts) {
   <title>${esc(post.seoTitle || `${post.title} · Duepad`)}</title>
   <meta name="description" content="${esc(post.metaDescription)}" />
   <meta name="keywords" content="${esc(post.keywords.join(", "))}" />
+  <meta name="author" content="${esc(BLOG_AUTHOR.name)}" />
   <link rel="canonical" href="${canonical}" />
 
   <!-- Open Graph -->
@@ -775,7 +813,7 @@ function buildArticleHtml(post, allPosts) {
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css?v=32" />
-  <link rel="stylesheet" href="/blog/blog.css?v=8" />
+  <link rel="stylesheet" href="/blog/blog.css?v=9" />
   <link rel="icon" href="/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
 </head>
@@ -796,11 +834,14 @@ ${nav}
     <p class="article-subtitle">${esc(post.subtitle)}</p>
 
     <div class="article-byline">
-      <div class="article-byline-meta">
-        <span class="blog-cat-pill ${getCategoryTheme(post.category).cls}">${esc(post.category)}</span>
-        <span>Updated ${esc(post.displayDate)}</span>
-        <span>·</span>
-        <span>${esc(post.readTime)}</span>
+      <div class="article-byline-left">
+        ${authorBylineHtml()}
+        <div class="article-byline-meta">
+          <span class="blog-cat-pill ${getCategoryTheme(post.category).cls}">${esc(post.category)}</span>
+          <span>Updated ${esc(post.displayDate)}</span>
+          <span>·</span>
+          <span>${esc(post.readTime)}</span>
+        </div>
       </div>
       ${buildShareButtonsHtml(post, canonical, true)}
     </div>
@@ -878,7 +919,7 @@ function buildBlogIndexHtml(posts, comparisons = []) {
 
   const comparisonItems = comparisons.map((c) => ({
     href: `/compare/${c.slug}`,
-    coverSrc: `/Assets/compare/${c.slug}.webp`,
+    coverSrc: compareCoverSrc(c.slug),
     coverAlt: c.coverAlt,
     category: "Comparisons",
     displayDate: c.displayDate,
@@ -954,7 +995,7 @@ function buildBlogIndexHtml(posts, comparisons = []) {
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css?v=32" />
-  <link rel="stylesheet" href="/blog/blog.css?v=8" />
+  <link rel="stylesheet" href="/blog/blog.css?v=9" />
   <link rel="icon" href="/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
 </head>
@@ -1103,7 +1144,7 @@ function buildComparePageHtml(comp, allComparisons) {
   const { nav, footerAndModals } = navAndModalsHtml("compare");
   const canonical = `${SITE_URL}/compare/${comp.slug}`;
   const ogPng = `${SITE_URL}/Assets/compare/${comp.slug}.png`;
-  const coverSvgPath = `/Assets/compare/${comp.slug}.webp`;
+  const coverSvgPath = compareCoverSrc(comp.slug);
   const otherComparisons = allComparisons.filter((c) => c.slug !== comp.slug);
 
   const jsonLd = {
@@ -1116,7 +1157,7 @@ function buildComparePageHtml(comp, allComparisons) {
         image: [ogPng],
         datePublished: comp.publishedIso,
         dateModified: comp.updatedIso,
-        author: { "@type": "Organization", name: "Duepad", url: SITE_URL },
+        author: authorJsonLd(),
         publisher: {
           "@type": "Organization",
           name: "Duepad",
@@ -1152,6 +1193,7 @@ function buildComparePageHtml(comp, allComparisons) {
   <title>${esc(comp.seoTitle)}</title>
   <meta name="description" content="${esc(comp.metaDescription)}" />
   <meta name="keywords" content="${esc(comp.keywords.join(", "))}" />
+  <meta name="author" content="${esc(BLOG_AUTHOR.name)}" />
   <link rel="canonical" href="${canonical}" />
 
   <meta property="og:type" content="article" />
@@ -1171,7 +1213,7 @@ function buildComparePageHtml(comp, allComparisons) {
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css?v=32" />
-  <link rel="stylesheet" href="/blog/blog.css?v=8" />
+  <link rel="stylesheet" href="/blog/blog.css?v=9" />
   <link rel="icon" href="/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
 </head>
@@ -1192,11 +1234,14 @@ ${nav}
     <p class="article-subtitle">${esc(comp.subtitle)}</p>
 
     <div class="article-byline">
-      <div class="article-byline-meta">
-        <span class="blog-cat-pill cat-indigo">Comparison</span>
-        <span>Updated ${esc(comp.displayDate)}</span>
-        <span>·</span>
-        <span>${esc(comp.readTime)}</span>
+      <div class="article-byline-left">
+        ${authorBylineHtml()}
+        <div class="article-byline-meta">
+          <span class="blog-cat-pill cat-indigo">Comparison</span>
+          <span>Updated ${esc(comp.displayDate)}</span>
+          <span>·</span>
+          <span>${esc(comp.readTime)}</span>
+        </div>
       </div>
       ${buildShareButtonsHtml(comp, canonical, true)}
     </div>
@@ -1295,7 +1340,7 @@ ${comp.bodyHtml}
       .map(
         (c) => `<a href="/compare/${c.slug}" class="blog-card">
           <div class="blog-cover-frame">
-            <img src="/Assets/compare/${c.slug}.webp" alt="${esc(c.coverAlt)}" loading="lazy" />
+            <img src="${compareCoverSrc(c.slug)}" alt="${esc(c.coverAlt)}" loading="lazy" />
           </div>
           <div class="blog-card-body">
             <div class="blog-meta-row">
@@ -1359,7 +1404,7 @@ function buildCompareHubHtml(comparisons, posts) {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Compare Duepad · Expense Splitting vs. Subscription Management</title>
-  <meta name="description" content="${esc(COMPARE_TAGLINE)} Honest comparisons of Duepad vs Splitwise, WhatsApp groups, and Google Sheets." />
+  <meta name="description" content="Honest comparisons of Duepad vs. Splitwise, Spliiit, SubTracker, WhatsApp, and Google Sheets for managing shared subscriptions." />
   <link rel="canonical" href="${canonical}" />
 
   <meta property="og:type" content="website" />
@@ -1378,7 +1423,7 @@ function buildCompareHubHtml(comparisons, posts) {
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css?v=32" />
-  <link rel="stylesheet" href="/blog/blog.css?v=8" />
+  <link rel="stylesheet" href="/blog/blog.css?v=9" />
   <link rel="icon" href="/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
 </head>
@@ -1403,7 +1448,7 @@ ${nav}
       .map(
         (c) => `<a href="/compare/${c.slug}" class="blog-card">
         <div class="blog-cover-frame">
-          <img src="/Assets/compare/${c.slug}.webp" alt="${esc(c.coverAlt)}" width="1200" height="630" />
+          <img src="${compareCoverSrc(c.slug)}" alt="${esc(c.coverAlt)}" width="1200" height="630" />
         </div>
         <div class="blog-card-body">
           <div class="blog-meta-row">
@@ -1453,7 +1498,7 @@ ${footerAndModals}
 }
 
 function buildSitemapXml(posts, comparisons) {
-  const today = "2026-12-03";
+  const today = "2026-12-10";
   const staticPages = [
     { loc: `${SITE_URL}/`, lastmod: today, priority: "1.0" },
     { loc: `${SITE_URL}/compare`, lastmod: today, priority: "0.9" },

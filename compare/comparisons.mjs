@@ -348,4 +348,248 @@ export const COMPARISONS = [
       },
     ],
   },
+  {
+    slug: "spliiit",
+    customCover: true,
+    competitor: "Spliiit",
+    title: "Duepad vs. Spliiit",
+    seoTitle: "Duepad vs Spliiit (2026): Private Manager vs. Co-Subscription Marketplace | Duepad",
+    subtitle:
+      "Spliiit is a popular European marketplace for filling empty family-plan slots with strangers. Duepad is a private shared subscription manager built for real households, friends, and teams—especially in Nigeria.",
+    metaDescription:
+      "Compare Duepad vs Spliiit for shared subscriptions. See when Spliiit's public marketplace wins vs. when Duepad's private check-ins and Paystack Naira splits fit better.",
+    keywords: [
+      "Duepad vs Spliiit",
+      "Spliiit alternative",
+      "Spliiit alternative Nigeria",
+      "shared subscription manager",
+      "private subscription sharing vs marketplace",
+    ],
+    publishedIso: "2026-12-10",
+    updatedIso: "2026-12-10",
+    displayDate: "10 Dec 2026",
+    readTime: "6 min read",
+    coverAlt:
+      "Side-by-side comparison showing Duepad for private family and team subscription management versus Spliiit for public European co-subscription sharing",
+    competitorWinsTitle: "Choose Spliiit when...",
+    competitorWins: [
+      "You live in Europe or the UK and want a public marketplace to find strangers to fill empty seats on a multi-user plan.",
+      "You want to browse and join someone else's existing European subscription in EUR or GBP via card auto-billing.",
+      "You don't already have a friend group, household, or team to split a plan with.",
+    ],
+    duepadWinsTitle: "Choose Duepad when...",
+    duepadWins: [
+      "You already share subscriptions with your real family, friends, or small team and want a private shared subscription manager.",
+      "You want to stay compliant with provider household and team rules rather than sharing logins with strangers.",
+      "You pay or collect in Nigeria (NGN bank transfers/cards via Paystack, plus locked USD-to-NGN FX rates for dollar-billed tools).",
+    ],
+    tableRows: [
+      {
+        feature: "Core model",
+        duepad: "Private shared subscription manager for people you know",
+        other: "Public co-subscription marketplace (+ private links)",
+      },
+      {
+        feature: "Finding strangers to fill empty seats",
+        duepad: "Not offered (invite-only for your real group)",
+        other: "Core feature (public catalog of open slots)",
+      },
+      {
+        feature: "Provider Terms & household compliance",
+        duepad: "Designed for legitimate household, family & team groups",
+        other: "Public sharing with strangers often conflicts with household rules",
+      },
+      {
+        feature: "Pre-renewal 'Still in?' check-in",
+        duepad: "Automated magic-link check-in 7 days before billing",
+        other: "Auto-charges co-subscribers until they manually leave",
+      },
+      {
+        feature: "Automatic split recalculation on opt-out",
+        duepad: "Recalculates remaining members' share before renewal",
+        other: "Fixed per-seat listing price; empty seat stays unpaid until refilled",
+      },
+      {
+        feature: "Payment rails & Nigeria support",
+        duepad: "Native Paystack NGN bank transfer & card (100% of share to admin)",
+        other: "Built around European EUR/GBP cards & SEPA payouts",
+      },
+      {
+        feature: "USD-to-NGN cycle FX lock",
+        duepad: "Included free (locks live FX + card buffer per cycle)",
+        other: "Not built for Naira or USD-to-NGN card spreads",
+      },
+      {
+        feature: "Platform fees",
+        duepad: "Free up to 3 workspaces for admins; small checkout fee for members (reducible via credits)",
+        other: "Co-subscribers pay 5% + €0.99/mo; public owners pay 25% (max €1) first-month fee",
+      },
+    ],
+    bodyHtml: `
+      <h2>Private group manager vs. public seat marketplace</h2>
+      <p>
+        People searching for a <a href="/">shared subscription manager</a> usually land on two very different categories of software: <strong>public co-subscription marketplaces</strong> like Spliiit and Together Price, or <strong>private group managers</strong> like Duepad.
+      </p>
+      <p>
+        Spliiit is built first and foremost as a matchmaking marketplace in Europe. If you have a French or UK family plan with three empty slots and nobody in your circle wants them, Spliiit lets strangers discover your listing, pay by card in euros, and claim a seat. That is genuinely useful if you are trying to monetize unused seats with people you don't know—and Duepad does not offer a public marketplace at all.
+      </p>
+
+      <h2>Why private groups run into friction on public marketplaces</h2>
+      <p>
+        If you are already splitting Spotify Family, YouTube Family, Apple One, Canva Teams, or ChatGPT Team with your siblings, roommates, or studio teammates, a public marketplace solves the wrong problem and introduces three real headaches:
+      </p>
+      <ol>
+        <li>
+          <strong>Household and Terms-of-Service risk:</strong> Streaming providers like Netflix, Spotify, and YouTube have tightened household verification aggressively (see our <a href="/blog/netflix-sharing-guide">Netflix sharing rules guide</a>). Sharing with strangers on a public marketplace increases the risk of verification lockouts and account flags, whereas private coordination keeps sharing inside your legitimate circle.
+        </li>
+        <li>
+          <strong>Currency and payout mismatch in Nigeria:</strong> Spliiit is built around European cards and SEPA bank withdrawals. For Nigerian organizers paying USD cards or local Naira plans, it doesn't solve Paystack bank transfers, Naira settlements, or <a href="/blog/split-usd-subscriptions-in-naira">locking buffered USD-to-NGN exchange rates</a>.
+        </li>
+        <li>
+          <strong>No flexible pre-renewal check-ins:</strong> In a real friend or team group, people occasionally pause a tool for a month. On a fixed-seat marketplace, an empty seat just goes uncollected. On Duepad, everyone gets a 1-tap "Still in?" check-in before renewal so the split recalculates cleanly across confirmed members before your card is charged.
+        </li>
+      </ol>
+
+      <h2>The honest verdict</h2>
+      <p>
+        Use <strong>Spliiit</strong> if you are in Europe and specifically want to join or list open seats with strangers on a public marketplace. Use <a href="/">Duepad</a> if you already have a trusted household, friend circle, or team and want automated check-ins, fair split recalculation, encrypted access notes, and direct Paystack Naira collection without chasing anyone. For a broader look at all options, read our <a href="/blog/best-apps-for-shared-subscriptions">7 best apps for managing shared subscriptions</a>.
+      </p>
+    `,
+    faqs: [
+      {
+        q: "Does Duepad let me share subscriptions with strangers like Spliiit?",
+        a: "No. Duepad is strictly a private, invite-only shared subscription manager for your real household, family, friends, or team. We do not operate a public seat marketplace or resell subscriptions.",
+      },
+      {
+        q: "Does Spliiit work with Nigerian bank accounts and Naira?",
+        a: "Spliiit is designed primarily for European currencies (EUR/GBP) and SEPA payouts. Duepad is built natively around Paystack Naira bank transfers and cards, routing 100% of each confirmed share to the organizer's Nigerian bank account.",
+      },
+      {
+        q: "How do Spliiit's fees compare to Duepad?",
+        a: "On Spliiit, co-subscribers pay a 5% + €0.99 monthly commission and public plan owners pay a first-month connection fee (25%, capped at €1). On Duepad, admins manage up to 3 workspaces free and receive 100% of every share, while members pay a small local checkout processing fee that can be reduced with Early-bird fee credits on Pro.",
+      },
+    ],
+  },
+  {
+    slug: "subtracker",
+    customCover: true,
+    competitor: "SubTracker",
+    title: "Duepad vs. SubTracker",
+    seoTitle: "Duepad vs SubTracker (2026): Tracking Subscriptions vs. Collecting Shares | Duepad",
+    subtitle:
+      "SubTracker is a clean, privacy-first tracker for seeing all your solo and household bills in one dashboard. Duepad goes a step further by running group check-ins, recalculating splits, and collecting payments before renewal.",
+    metaDescription:
+      "Honest comparison of Duepad vs SubTracker. See when SubTracker's privacy-first subscription tracker wins vs. when Duepad's group check-ins and payment collection win.",
+    keywords: [
+      "Duepad vs SubTracker",
+      "SubTracker alternative",
+      "shared subscription manager",
+      "SubTracker family plan vs Duepad",
+      "shared subscription tracker with payments",
+    ],
+    publishedIso: "2026-12-10",
+    updatedIso: "2026-12-10",
+    displayDate: "10 Dec 2026",
+    readTime: "6 min read",
+    coverAlt:
+      "Side-by-side comparison showing Duepad for automated group check-ins and payment collection versus SubTracker for privacy-first subscription tracking",
+    competitorWinsTitle: "Choose SubTracker when...",
+    competitorWins: [
+      "Your main goal is auditing all your personal subscriptions (180+ pre-loaded services) without linking a bank account.",
+      "You want calendar sync, yearly spend analytics, and price-hike alerts across 25+ currencies for your own budget.",
+      "Your household already pays from one joint bank account and only needs visibility to spot duplicate plans.",
+    ],
+    duepadWinsTitle: "Choose Duepad when...",
+    duepadWins: [
+      "Multiple people owe you a monthly share and you actually need to collect their money before renewal day.",
+      "You want automated 'Still in?' check-ins that recalculate everyone's split automatically if a member opts out.",
+      "You want built-in Paystack Naira collection, locked USD-to-NGN cycle FX rates, and encrypted workspace access notes.",
+    ],
+    tableRows: [
+      {
+        feature: "Core job",
+        duepad: "Group coordination, pre-renewal check-ins & payment collection",
+        other: "Privacy-first personal & household subscription visibility",
+      },
+      {
+        feature: "Solo subscription auditing & spend charts",
+        duepad: "Focused specifically on shared group plans",
+        other: "Excellent (unlimited free tracking, 180+ templates, calendar sync)",
+      },
+      {
+        feature: "Shared group workspaces",
+        duepad: "Free up to 3 managed workspaces (unlimited on Pro)",
+        other: "Requires Family Plan ($9.90/mo or $79/yr, up to 10 members)",
+      },
+      {
+        feature: "Pre-renewal 'Still in?' member check-ins",
+        duepad: "Automated magic-link poll 7 days before billing",
+        other: "Renewal alerts for the owner, no group opt-in/opt-out poll",
+      },
+      {
+        feature: "Auto-recalculating splits on opt-out",
+        duepad: "Updates per-person share instantly before payment",
+        other: "Manual updates only",
+      },
+      {
+        feature: "Built-in payment collection",
+        duepad: "Paystack bank transfer & card (100% of share to admin bank)",
+        other: "No payment collection (tracking only)",
+      },
+      {
+        feature: "USD-to-NGN cycle FX lock",
+        duepad: "Included free (locks cycle FX + card funding buffer)",
+        other: "Multi-currency display (25+ currencies), no local collection",
+      },
+      {
+        feature: "Encrypted access notes",
+        duepad: "AES-256-GCM encrypted notes for confirmed members only",
+        other: "Document attachments on Plus/Family, not confirmation-gated",
+      },
+    ],
+    bodyHtml: `
+      <h2>Visibility vs. collection: the real difference</h2>
+      <p>
+        Both SubTracker and Duepad show up when people search for a <a href="/">shared subscription manager</a>, because both help you stay on top of recurring bills without connecting invasive bank-scraping tools. The difference is what happens <em>after</em> the renewal reminder fires.
+      </p>
+      <p>
+        SubTracker is built like a clean personal finance cockpit. Its free plan lets you log unlimited solo subscriptions, sync them to your calendar, and see your annual spend at a glance. If you upgrade to its Family Plan ($9.90/month), up to 10 household members can share one dashboard to expose duplicate iCloud or streaming bills. If you and your partner already pay everything from a shared joint account and simply want a clean tracker, SubTracker is a genuinely great tool.
+      </p>
+
+      <h2>Where a tracker stops short for group organizers</h2>
+      <p>
+        The moment you are the unpaid admin fronting a Spotify Family, Netflix Extra Member, Canva Teams, or Claude Team plan for friends or teammates who each have their own bank accounts, a tracker only solves half the problem:
+      </p>
+      <ul>
+        <li>
+          <strong>Reminders without replies still leave you guessing:</strong> Knowing that Netflix renews in 5 days doesn't tell you whether Tunde and Lara are still in for next month. You still have to ask in WhatsApp.
+        </li>
+        <li>
+          <strong>A dashboard doesn't move money:</strong> SubTracker is strictly read-only on payments. You still have to paste your account number, chase late transfers, and check bank alerts by hand—which is the exact loop we unpacked in <a href="/blog/the-unpaid-admin-problem">The Unpaid Admin Problem</a>.
+        </li>
+        <li>
+          <strong>Dollar-billed tracker fees add up for small groups:</strong> SubTracker's shared Family tier starts at $9.90/month (~₦15,000+/month), which can cost more than the Naira subscriptions your group is trying to split. Duepad lets admins manage up to 3 active shared subscriptions completely free, with Duepad Pro at ₦2,500/month for unlimited workspaces.
+        </li>
+      </ul>
+
+      <h2>Can they complement each other?</h2>
+      <p>
+        Yes. Use <strong>SubTracker</strong> if you want a personal, no-bank-login ledger of every solo bill in your life (gym, domain renewals, phone plan, insurance). Use <a href="/">Duepad</a> for the subscriptions you share with other people—so check-ins, dynamic split recalculation, USD-to-NGN FX locking, and Paystack settlement happen automatically before your card gets charged.
+      </p>
+    `,
+    faqs: [
+      {
+        q: "Does SubTracker collect money from group members like Duepad?",
+        a: "No. SubTracker is a privacy-first tracking dashboard that shows renewal dates, spending totals, and household overlaps, but it does not process or collect payments between members. Duepad collects confirmed shares via Paystack and routes 100% of each share to the admin's bank account.",
+      },
+      {
+        q: "Is Duepad cheaper than SubTracker for shared family or team plans?",
+        a: "For shared groups, yes. SubTracker requires its Family Plan ($9.90/month or $79/year) for multi-member shared workspaces, whereas Duepad lets admins manage up to 3 active shared subscriptions for free (and unlimited workspaces on Duepad Pro at ₦2,500/month).",
+      },
+      {
+        q: "Which tool is better if I only want to track my own personal subscriptions?",
+        a: "SubTracker is better for solo subscription tracking—it offers unlimited free personal tracking, 180+ pre-loaded service templates, and calendar sync. Duepad is purpose-built for subscriptions shared across a group.",
+      },
+    ],
+  },
 ];
