@@ -692,6 +692,10 @@ export const COMPARISONS = [
       </p>
 
       <h2>Pricing &amp; organizer receipts: the ₦10,500 example</h2>
+      <figure class="article-figure">
+        <img src="/Assets/compare/subify-diagram.jpg" alt="Visual comparison of organizer payouts on ₦10,500 collected: Duepad settles ₦10,500 with ₦0 host fee versus Subify settling ₦8,400 after its 20% marketplace commission" width="1200" height="675" loading="lazy" />
+        <figcaption>Organizer receipts on ₦10,500 in group shares: ₦10,500 on Duepad (0% host commission) vs. ₦8,400 on Subify after its 20% marketplace fee.</figcaption>
+      </figure>
       <p>
         Because the two platforms solve different jobs, their fee models work very differently. On Duepad, admins manage up to 3 active shared subscriptions free (or unlimited on <a href="/#pricing">Duepad Pro</a> at ₦2,500/month) and receive <strong>100% of every member's share</strong>. Contributors pay a transparent checkout fee combining Paystack's standard local fee with Duepad's fee <strong>capped at ₦150</strong> (reducible with fee credits).
       </p>
