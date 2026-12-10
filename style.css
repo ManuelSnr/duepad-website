@@ -2084,16 +2084,16 @@ footer {
 }
 
 .footer-logo img {
-  height: 22px;
+  height: 32px;
   width: auto;
   transition: height 0.2s ease;
 }
 
 .footer-tagline {
   font-size: 13.5px;
-  line-height: 1.55;
+  line-height: 1.65;
   color: var(--muted);
-  max-width: 240px;
+  max-width: 300px;
   margin: 0;
 }
 

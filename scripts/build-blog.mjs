@@ -590,7 +590,7 @@ function navAndModalsHtml(activeSection = "blog") {
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="/" class="footer-logo"><img src="/Assets/Logo.svg" alt="Duepad logo"></a>
-          <p class="footer-tagline">Split subscriptions. Not friendships.</p>
+          <p class="footer-tagline">Split subscriptions. Not friendships. Duepad is the shared subscription manager that automates pre-renewal check-ins, fair cost splits, and Paystack collection for families, friends, and teams.</p>
           <div class="footer-socials">
             <a href="https://x.com/duepad" target="_blank" rel="noopener noreferrer" aria-label="Duepad on X" class="footer-social-link">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -836,7 +836,7 @@ function buildArticleHtml(post, allPosts) {
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/style.css?v=33" />
+  <link rel="stylesheet" href="/style.css?v=34" />
   <link rel="stylesheet" href="/blog/blog.css?v=10" />
   <link rel="icon" href="/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
@@ -889,7 +889,7 @@ ${post.bodyHtml}
     <div class="article-share-bar">
       <div class="article-share-prompt">
         <strong>Know a group chat that needs this?</strong>
-        <span>Send it over in one tap.</span>
+        <span>Send it over to them..</span>
       </div>
       ${buildShareButtonsHtml(post, canonical, false)}
     </div>
@@ -1018,7 +1018,7 @@ function buildBlogIndexHtml(posts, comparisons = []) {
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/style.css?v=33" />
+  <link rel="stylesheet" href="/style.css?v=34" />
   <link rel="stylesheet" href="/blog/blog.css?v=10" />
   <link rel="icon" href="/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
@@ -1236,7 +1236,7 @@ function buildComparePageHtml(comp, allComparisons) {
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/style.css?v=33" />
+  <link rel="stylesheet" href="/style.css?v=34" />
   <link rel="stylesheet" href="/blog/blog.css?v=10" />
   <link rel="icon" href="/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
@@ -1320,7 +1320,7 @@ ${comp.bodyHtml}
     <div class="article-share-bar">
       <div class="article-share-prompt">
         <strong>Deciding how to run your group's shared plans?</strong>
-        <span>Share this breakdown with your group in one tap.</span>
+        <span>Share this breakdown with your group.</span>
       </div>
       ${buildShareButtonsHtml(comp, canonical, false)}
     </div>
@@ -1446,7 +1446,7 @@ function buildCompareHubHtml(comparisons, posts) {
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/style.css?v=33" />
+  <link rel="stylesheet" href="/style.css?v=34" />
   <link rel="stylesheet" href="/blog/blog.css?v=10" />
   <link rel="icon" href="/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
