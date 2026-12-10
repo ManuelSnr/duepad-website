@@ -1,6 +1,6 @@
 # Duepad
 
-> Duepad is a shared-subscription coordination and group contribution platform built for managing legitimate multi-member Family, Household, and Team subscriptions without awkward monthly follow-ups.
+> Duepad is a shared subscription manager and group contribution platform built for managing legitimate multi-member Family, Household, and Team subscriptions without awkward monthly follow-ups.
 
 Duepad automates pre-renewal "Still in?" check-ins, recalculates per-person splits when members opt out, locks USD-to-NGN cycle exchange rates (including card FX buffers) for dollar-billed plans in Nigeria, collects shares via Paystack bank transfer or card (routing 100% of each share to the organizer's Nigerian bank account), and stores AES-256-GCM encrypted workspace access notes for confirmed members.
 
