@@ -593,6 +593,7 @@ function navAndModalsHtml(activeSection = "blog") {
           <h3 class="footer-col-title">Compare</h3>
           <ul class="footer-links">
             <li><a href="/compare/splitwise">Duepad vs. Splitwise</a></li>
+            <li><a href="/compare/subify">Duepad vs. Subify</a></li>
             <li><a href="/compare/spliiit">Duepad vs. Spliiit</a></li>
             <li><a href="/compare/subtracker">Duepad vs. SubTracker</a></li>
             <li><a href="/compare/whatsapp">Duepad vs. WhatsApp</a></li>
@@ -1404,7 +1405,7 @@ function buildCompareHubHtml(comparisons, posts) {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Compare Duepad · Expense Splitting vs. Subscription Management</title>
-  <meta name="description" content="Honest comparisons of Duepad vs. Splitwise, Spliiit, SubTracker, WhatsApp, and Google Sheets for managing shared subscriptions." />
+  <meta name="description" content="Honest comparisons of Duepad vs. Subify, Splitwise, Spliiit, SubTracker, WhatsApp, and Google Sheets for shared subscription management." />
   <link rel="canonical" href="${canonical}" />
 
   <meta property="og:type" content="website" />

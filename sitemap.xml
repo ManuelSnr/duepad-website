@@ -36,6 +36,11 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://duepad.com/compare/subify</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://duepad.com/blog</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.9</priority>

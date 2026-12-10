@@ -592,4 +592,170 @@ export const COMPARISONS = [
       },
     ],
   },
+  {
+    slug: "subify",
+    customCover: true,
+    competitor: "Subify",
+    title: "Duepad vs. Subify",
+    seoTitle: "Duepad vs Subify (2026): Private Manager vs. Subscription Marketplace | Duepad",
+    subtitle:
+      "Both platforms help Nigerians lower the cost of digital subscriptions. But finding strangers to share with and managing the friends, family, or team you already share with are two completely different jobs.",
+    metaDescription:
+      "Honest comparison of Duepad vs Subify in Nigeria. Compare subscription marketplace discovery (20% host fee) vs private shared subscription management with Paystack.",
+    keywords: [
+      "Duepad vs Subify",
+      "Subify alternative Nigeria",
+      "shared subscription management",
+      "shared subscription manager",
+      "Subify vs Duepad pricing",
+    ],
+    publishedIso: "2026-12-10",
+    updatedIso: "2026-12-10",
+    displayDate: "10 Dec 2026",
+    readTime: "6 min read",
+    coverAlt:
+      "Side-by-side comparison showing Duepad for private shared subscription management versus Subify for marketplace slot discovery and hosting in Nigeria",
+    competitorWinsTitle: "Choose Subify when...",
+    competitorWins: [
+      "You don't have a group yet and want a marketplace to discover open subscription slots or find strangers to share with.",
+      "You have unused seats on an eligible plan and want a hosting platform to list those slots and connect with paying members.",
+      "You also want general non-subscription expense splitting inside a marketplace-oriented app.",
+    ],
+    duepadWinsTitle: "Choose Duepad when...",
+    duepadWins: [
+      "You already share subscriptions with friends, family, or teammates and want a private shared subscription manager—not a public marketplace.",
+      "You want to keep 100% of every contribution (no 20% host commission) with Paystack settlement straight to your Nigerian bank account.",
+      "You want pre-renewal 'Still in?' check-ins, automatic split recalculation on opt-outs, locked USD-to-NGN FX rates, and encrypted access notes.",
+    ],
+    tableRows: [
+      {
+        feature: "Primary focus",
+        duepad: "Private shared subscription management for existing groups",
+        other: "Subscription-sharing marketplace & slot hosting",
+      },
+      {
+        feature: "Discover groups / list public slots",
+        duepad: "No (invite-only for people you already know)",
+        other: "Yes (browse open pools or list unused seats)",
+      },
+      {
+        feature: "Organizer earnings & commission",
+        duepad: "Admin keeps 100% of every share (no host commission)",
+        other: "Advertises a 20% platform fee on host earnings",
+      },
+      {
+        feature: "Checkout & platform fees",
+        duepad: "Paystack fee + Duepad fee capped at ₦150 (reducible via credits)",
+        other: "Marketplace listing pricing + 20% host commission",
+      },
+      {
+        feature: "Pre-renewal 'Still in?' check-ins",
+        duepad: "Automated magic-link check-in before every billing cycle",
+        other: "Automated billing; unpaid members removed so slots reopen",
+      },
+      {
+        feature: "Dynamic splits & cycle lock",
+        duepad: "Recalculates shares on opt-out, then locks shares once collection opens",
+        other: "Fixed per-slot marketplace listing price",
+      },
+      {
+        feature: "USD-to-NGN cycle FX pricing",
+        duepad: "Built-in (locks live FX rate + card buffer per renewal cycle)",
+        other: "Marketplace-focused (Naira slot listings)",
+      },
+      {
+        feature: "Payment rails & manual tracking",
+        duepad: "Paystack bank transfer/card + manual off-platform tracking",
+        other: "KoraPay and Flutterwave",
+      },
+      {
+        feature: "Encrypted workspace access notes",
+        duepad: "AES-256-GCM encrypted notes for confirmed members only",
+        other: "Marketplace hosting flow",
+      },
+    ],
+    bodyHtml: `
+      <h2>The short answer: same goal, different problems</h2>
+      <p>
+        <strong>Subify</strong> is a Nigerian subscription-sharing marketplace built to help people discover open groups and help hosts fill unused seats. <strong>Duepad</strong> is a private <a href="/">shared subscription manager</a> built for organizers who already have a group—family, friends, or a small team—and want to confirm who is still in, calculate fair splits, and collect shares via Paystack before renewal day.
+      </p>
+      <p>
+        If your biggest problem is <em>finding</em> people to split a plan with, Subify is built for discovery. If you already have a group and are tired of chasing transfers in WhatsApp every month, Duepad is built specifically for that recurring responsibility.
+      </p>
+
+      <h2>Pricing &amp; organizer receipts: the ₦10,500 example</h2>
+      <p>
+        Because the two platforms solve different jobs, their fee models work very differently. On Duepad, admins manage up to 3 active shared subscriptions free (or unlimited on <a href="/#pricing">Duepad Pro</a> at ₦2,500/month) and receive <strong>100% of every member's share</strong>. Contributors pay a transparent checkout fee combining Paystack's standard local fee with Duepad's fee <strong>capped at ₦150</strong> (reducible with fee credits).
+      </p>
+      <p>
+        Subify advertises a <strong>20% platform fee on host earnings</strong>—which makes sense when you are paying a marketplace to find strangers and keep empty seats occupied, but becomes expensive fast if you are only splitting with friends you already know.
+      </p>
+      <p>
+        Take a real example: <strong>three members contributing ₦3,500 each (₦10,500 total)</strong> toward an eligible shared subscription:
+      </p>
+      <ul>
+        <li><strong>On Duepad:</strong> The organizer receives the full <strong>₦10,500</strong> straight to their Nigerian bank account via Paystack (members pay checkout fees separately, with Duepad's cut capped at ₦150).</li>
+        <li><strong>On Subify:</strong> After the advertised 20% marketplace commission, host receipts come to <strong>₦8,400</strong>—a <strong>₦2,100 difference</strong> on every single billing cycle.</li>
+      </ul>
+      <p>
+        That gap isn't a flaw in Subify—it's the cost of marketplace discovery. The takeaway is simply about fit: don't pay a 20% discovery commission to collect money from people who are already in your contacts.
+      </p>
+
+      <h2>How renewals work when someone drops out</h2>
+      <p>
+        Managing a shared subscription gets messy when plans renew: people pause for a month, prices change, and transfers trickle in late. On Subify, automated billing removes non-paying members so their slot can be relisted to the marketplace.
+      </p>
+      <p>
+        On Duepad, renewal management is designed around keeping an existing circle aligned before your card gets charged:
+      </p>
+      <ol>
+        <li><strong>Pre-renewal check-in:</strong> Everyone receives a 1-tap "Still in?" email before billing day.</li>
+        <li><strong>Automatic recalculation:</strong> Suppose four friends split an eligible ₦12,000 plan (₦3,000 each). If one person opts out before collection opens, Duepad recalculates the remaining three shares to <strong>₦4,000 each</strong> automatically.</li>
+        <li><strong>Locked cycle shares:</strong> Once collection opens, confirmed shares and <a href="/blog/split-usd-subscriptions-in-naira">USD-to-NGN cycle FX rates</a> stay locked so late changes don't scramble everyone else's payment.</li>
+        <li><strong>Collect or record manually:</strong> Members pay in seconds via Paystack—or you can log off-platform transfers manually—and then you renew with the provider as usual.</li>
+      </ol>
+
+      <h2>Payments, privacy &amp; provider sharing rules</h2>
+      <p>
+        Both platforms rely on established Nigerian payment infrastructure: Duepad processes contributions through <strong>Paystack</strong>, while Subify advertises <strong>KoraPay and Flutterwave</strong>. Because Duepad is invite-only, your group stays private and shared access notes are stored with AES-256-GCM encryption visible only to confirmed members.
+      </p>
+      <p>
+        <strong>Important compliance note:</strong> Neither Duepad nor Subify overrides a subscription provider's household restrictions, team licensing terms, or account-sharing policies (for example, see our <a href="/blog/netflix-sharing-guide">Netflix Nigeria sharing rules guide</a>). Always share plans only with people who are eligible under the provider's terms.
+      </p>
+
+      <h2>The honest verdict</h2>
+      <p>
+        Duepad and Subify aren't direct one-to-one replacements. Use <strong>Subify</strong> when you want a public marketplace to join an open pool or fill empty seats with new people. Use <a href="/">Duepad</a> when you already have a household, friend circle, or team and want automated check-ins, fair splits, USD-to-NGN FX protection, and 100% of every share settled cleanly before renewal. Want to compare more tools? Read our <a href="/blog/best-apps-for-shared-subscriptions">7 best apps for managing shared subscriptions</a>.
+      </p>
+      <p style="font-size: 13px; color: var(--muted2); margin-top: 2rem;">
+        <em>Editorial note: Published by Duepad using publicly available product information and FAQs from Duepad and <a href="https://usesubify.com/" target="_blank" rel="noopener noreferrer nofollow">Subify</a> reviewed on December 10, 2026. Pricing and features may change—check each provider's website for current terms.</em>
+      </p>
+    `,
+    faqs: [
+      {
+        q: "Is Duepad a Subify alternative in Nigeria?",
+        a: "Yes, for organizers who already have a group of friends, family, or teammates and want to manage check-ins, fair splits, and Paystack collection. Unlike Subify, Duepad does not operate a public marketplace to match strangers into open slots.",
+      },
+      {
+        q: "Can I use Duepad to find strangers to share subscription slots with?",
+        a: "No. Duepad is strictly a private, invite-only shared subscription manager for people you already know. If you want to browse public pools or list empty seats to strangers, a marketplace like Subify is built for that.",
+      },
+      {
+        q: "How do Duepad and Subify fees compare?",
+        a: "Subify advertises a 20% platform fee on host earnings (for example, ₦2,100 on ₦10,500 collected). On Duepad, organizers keep 100% of every share and can manage up to 3 active workspaces free, while members pay standard Paystack fees plus Duepad's fee capped at ₦150 (reducible with fee credits).",
+      },
+      {
+        q: "Does Duepad pay Netflix, Spotify, or ChatGPT directly?",
+        a: "No. Duepad collects and tracks confirmed member contributions and routes 100% of each share to the organizer's Nigerian bank account via Paystack. The organizer pays the subscription provider directly as usual.",
+      },
+      {
+        q: "Can I use Duepad without collecting online payments?",
+        a: "Yes. Alongside built-in Paystack checkout, Duepad supports manual tracking so you can record contributions collected outside the platform while still keeping check-ins and split records organized.",
+      },
+      {
+        q: "Which platform is better for USD-billed subscriptions in Nigeria?",
+        a: "Duepad is built specifically for USD-to-NGN shared subscriptions like ChatGPT Team, Claude Team, and Canva Teams—locking a buffered cycle exchange rate before anyone pays so the organizer doesn't lose money to card FX spreads.",
+      },
+    ],
+  },
 ];
