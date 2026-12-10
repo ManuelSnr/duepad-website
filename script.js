@@ -217,13 +217,13 @@ if (chatMock) {
     chatMock.appendChild(typingEl);
 
     const pacing = [
-      { pause: 220, typing: 0 },   // you: Netflix renews in 3 days
-      { pause: 320, typing: 420 }, // Mike: Yeah, I'm in
-      { pause: 220, typing: 480 }, // Tunde: Me too. Can someone remind Kemi?
-      { pause: 500, typing: 0 },   // you: Kemi? You still want in?
-      { pause: 720, typing: 0 },   // you: @Kemi?? 👀
-      { pause: 480, typing: 640 }, // Mike: World Cup final derailment
-      { pause: 220, typing: 380 }, // Tunde: 2 in a row 💀
+      { pause: 220, typing: 0 },    // 10:41 AM — you: Netflix renews in 3 days
+      { pause: 420, typing: 450 },  // 10:43 AM — Mike: Yeah, I'm in
+      { pause: 260, typing: 520 },  // 10:44 AM — Tunde: Me too. Can someone remind Kemi?
+      { pause: 750, typing: 0 },    // 10:48 AM — you: Kemi? You still want in?
+      { pause: 1850, typing: 0 },   // 11:15 AM — you: @Kemi?? 👀 (awkward silence)
+      { pause: 1450, typing: 750 }, // 1:30 PM  — Mike: World Cup final derailment
+      { pause: 450, typing: 420 },  // 1:42 PM  — Tunde: 2 in a row 💀
     ];
 
     let hasPlayed = false;
@@ -238,24 +238,26 @@ if (chatMock) {
       const cursor = '<span class="chat-cursor"></span>';
       chatLabel.innerHTML = cursor;
 
-      const timer = setInterval(() => {
-        count += 1;
-        if (count < labelText.length) {
-          chatLabel.innerHTML = labelText.slice(0, count) + cursor;
-        } else {
-          clearInterval(timer);
-          chatLabel.innerHTML = labelText + cursor;
-          setTimeout(() => {
-            chatLabel.textContent = labelText;
-            typingEl.remove();
-          }, 450);
-        }
-      }, 28);
+      setTimeout(() => {
+        const timer = setInterval(() => {
+          count += 1;
+          if (count < labelText.length) {
+            chatLabel.innerHTML = labelText.slice(0, count) + cursor;
+          } else {
+            clearInterval(timer);
+            chatLabel.innerHTML = labelText + cursor;
+            setTimeout(() => {
+              chatLabel.textContent = labelText;
+              typingEl.remove();
+            }, 700);
+          }
+        }, 62);
+      }, 220);
     }
 
     function playBubble(i) {
       if (i >= bubbles.length) {
-        setTimeout(typeChatLabel, 350);
+        setTimeout(typeChatLabel, 500);
         return;
       }
 
