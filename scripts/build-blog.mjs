@@ -644,7 +644,7 @@ function navAndModalsHtml(activeSection = "blog") {
     </div>
   </div>
 
-  < script src = "/script.js?v=30" ></script > `,
+  <script src="/script.js?v=31"></script>`,
   };
 }
 

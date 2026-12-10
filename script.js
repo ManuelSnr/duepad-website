@@ -478,13 +478,13 @@ if (calcMembersInput) {
   const calcCurrBtns = document.querySelectorAll('.calc-curr-btn');
 
   // Matches Duepad's ngn-contribution-v1 quote & default USD/NGN FX settings
-  // Paystack local fee (1.5%, + ₦100 from ₦2,500+, capped at ₦2,000) + Duepad fee (1.5%, capped at ₦200)
+  // Paystack local fee (1.5%, + ₦100 from ₦2,500+, capped at ₦2,000) + Duepad fee (1.5%, capped at ₦150)
   const FLAT_FEE_THRESHOLD_KOBO = 250000; // ₦2,500
   const FLAT_FEE_KOBO = 10000;            // ₦100
   const PAYSTACK_BPS = 150;               // 1.5%
   const PAYSTACK_CAP_KOBO = 200000;       // ₦2,000
   const DUEPAD_BPS = 150;                 // 1.5%
-  const DUEPAD_CAP_KOBO = 20000;          // ₦200 cap on Duepad's fee
+  const DUEPAD_CAP_KOBO = 15000;          // ₦150 cap on Free (₦50 on Pro)
   const USD_NGN_BASE = 1400;
   const USD_NGN_MARKUP = 1.15;            // 15% card FX buffer
   const EFFECTIVE_USD_RATE = USD_NGN_BASE * USD_NGN_MARKUP;
@@ -694,7 +694,7 @@ if (calcMembersInput) {
     calcSubSummary.innerHTML =
       `That’s <strong>${formatShortNgn(yearlyCollectedNaira)}</strong> saved per year vs paying alone.`;
     calcFootnote.innerHTML =
-    'Est. based on 3% under ₦2,500 · ₦100 + 3% from ₦2,500+ (Duepad fee capped at ₦200)';
+      'Includes Paystack fee + Duepad fee capped at ₦150 (₦50 on Pro)';
   }
 
   calcMembersInput.addEventListener('input', () => {

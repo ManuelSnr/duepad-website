@@ -7,7 +7,7 @@ Duepad automates pre-renewal "Still in?" check-ins, recalculates per-person spli
 ## Core Product & Pricing
 
 - **Free Plan (₦0/month):** Manage up to 3 active shared workspaces as an admin and join unlimited workspaces as a member. Includes automated renewal reminders, participation check-ins, Paystack Naira & USD-to-NGN collection, encrypted access notes, and PDF receipts.
-- **Duepad Pro (₦2,500/month or ₦25,000/year):** Unlimited managed workspaces, reduced member processing fees, Early-bird fee-waiver credits (auto-applied to the first 3 members who pay each month), custom reminder schedules, instant email payment nudges, PDF cycle summaries, and CSV exports.
+- **Duepad Pro (₦2,500/month or ₦25,000/year):** Unlimited managed workspaces, lower member fees (Duepad fee capped at ₦50 instead of ₦150), Early-bird fee-waiver credits (auto-applied to the first 3 members who pay each month), custom reminder schedules, instant email payment nudges, PDF cycle summaries, and CSV exports.
 - **Compliance note:** Duepad is an independent coordination tool, not a subscription reseller. Users share plans in accordance with each provider's terms and household/team eligibility requirements.
 
 ## Key Pages
