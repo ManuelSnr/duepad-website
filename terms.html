@@ -108,15 +108,37 @@
   <nav id="nav">
     <a href="/" class="nav-logo"><img src="Assets/Logo.svg" alt="Duepad logo"></a>
     <div class="nav-links">
-      <a href="index.html#problem">Problem</a>
-      <a href="index.html#how">How it works</a>
-      <a href="index.html#features">Features</a>
-      <a href="index.html#calculator">Calculator</a>
-      <a href="index.html#pricing">Pricing</a>
+      <a href="/#how">How it works</a>
+      <a href="/#features">Features</a>
+      <a href="/#calculator">Calculator</a>
+      <a href="/#pricing">Pricing</a>
       <a href="/blog">Blog</a>
+      <div class="nav-dropdown">
+        <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+          Compare
+          <svg class="nav-dropdown-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M2.5 4.5L6 8l3.5-3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="/compare/subify" class="nav-compare-item" role="menuitem">
+            <img src="/Assets/compare/subify.jpg" alt="Duepad vs. Subify" class="nav-compare-thumb" width="76" height="40" loading="lazy" />
+            <span class="nav-compare-title">Duepad vs. Subify</span>
+          </a>
+          <a href="/compare/whatsapp" class="nav-compare-item" role="menuitem">
+            <img src="/Assets/compare/whatsapp.jpg" alt="Duepad vs. WhatsApp Group Chats" class="nav-compare-thumb" width="76" height="40" loading="lazy" />
+            <span class="nav-compare-title">Duepad vs. WhatsApp Group Chats</span>
+          </a>
+          <a href="/compare/splitwise" class="nav-compare-item" role="menuitem">
+            <img src="/Assets/compare/splitwise.webp" alt="Duepad vs. Splitwise" class="nav-compare-thumb" width="76" height="40" loading="lazy" />
+            <span class="nav-compare-title">Duepad vs. Splitwise</span>
+          </a>
+          <a href="/compare" class="nav-compare-all" role="menuitem">All comparisons →</a>
+        </div>
+      </div>
     </div>
     <div class="nav-actions">
-      <a href="index.html#waitlist" class="nav-cta">Get early access</a>
+      <a href="/#waitlist" class="nav-cta">Get early access</a>
       <button type="button" class="nav-burger" aria-label="Toggle navigation menu" aria-expanded="false">
         <span class="nav-burger-bars" aria-hidden="true"><span></span><span></span><span></span></span>
       </button>
@@ -218,8 +240,10 @@
       <ul>
         <li>
           <strong>Payment processing:</strong> Member contributions are
-          processed by Paystack via bank transfer or card. All payments are
-          verified server-side before being marked as paid.
+          processed by Paystack via bank transfer or card. All Paystack payments
+          are verified server-side before being marked as paid. Admins may also
+          manually record payments received outside Duepad; Duepad does not
+          verify or settle manual payments.
         </li>
         <li>
           <strong>Processing fees:</strong> Contributors pay a transparent
@@ -229,7 +253,7 @@
           prior notice.
         </li>
         <li>
-          <strong>Payouts to organizers:</strong> 100% of each confirmed
+          <strong>Payouts to admins:</strong> 100% of each confirmed
           member's share routes to the subscription admin's verified Nigerian
           bank account via Paystack. Payouts typically reach your bank on the
           next working day, subject to Paystack and banking settlement
@@ -242,7 +266,7 @@
           duration of that renewal cycle.
         </li>
         <li>
-          <strong>Organizer responsibility to renew:</strong> Duepad does not
+          <strong>Admin responsibility to renew:</strong> Duepad does not
           pay third-party subscription providers on your behalf. As the
           subscription admin, you remain solely responsible for renewing and
           paying the underlying service provider on time, and confirming
@@ -257,8 +281,8 @@
         </li>
         <li>
           <strong>Refunds and disputes:</strong> Because contributions route
-          directly to the group organizer's payout account, disputes between
-          group members and organizers regarding shared access or
+          directly to the group admin's payout account, disputes between
+          group members and admins regarding shared access or
           reimbursements must be resolved directly between the parties. If you
           experience a duplicate charge, payment verification error, Duepad Pro
           billing issue, or suspected unauthorised transaction, contact
@@ -368,7 +392,7 @@
         be liable for any indirect, incidental, special, consequential, or
         punitive damages arising from your use of, or inability to use, the
         Service, including loss of data, loss of revenue, failed renewals by
-        an organizer, or unauthorised access to stored credentials.
+        an admin, or unauthorised access to stored credentials.
       </p>
       <p>
         Our total liability to you for any claim arising out of these Terms
